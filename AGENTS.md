@@ -1,45 +1,50 @@
-# AGENTS.md — Guidance for AI agents
+# AGENTS.md
 
-This file is for **AI agents** (Claude Code, Cursor, Copilot, Codex, and similar) working on this repository. If you are a human, read [`CONTRIBUTING.md`](CONTRIBUTING.md) instead.
+Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) working on this repository. Humans should read [`CONTRIBUTING.md`](CONTRIBUTING.md) instead.
 
 ## What this repo is
 
-`awesome-ai-math` is a curated list of **formal mathematics and theorem-proving research produced by frontier AI systems** — OpenAI, Anthropic, Google DeepMind, and Chinese labs. It is a single [`README.md`](README.md) with per-lab markdown tables, plus this guide and the contributing guide.
+`awesome-ai-math` is a curated list of formal mathematics and theorem-proving research produced by frontier AI systems: OpenAI, Anthropic, Google DeepMind, and Chinese labs. It is a single [`README.md`](README.md) with per-lab markdown tables.
 
-## When asked to add or update a result
+## Adding or updating a result
 
-1. **Verify against a primary source first.** Check the arXiv abstract page, the Nature article, or the lab's own announcement. Confirm the title, arXiv ID / DOI, date, and authors *before* adding anything.
-2. **Never fabricate.** Do not invent a paper, arXiv ID, DOI, date, or result. If you cannot find a real, reachable source, do **not** add the entry — report that you could not verify it instead.
-3. Confirm it is **research mathematics** — an open problem or a significant formalization — not a benchmark or competition score.
-4. Add exactly one row to the correct lab's table in `README.md`, preserving the format:
-   ```
-   | Result | Date | System / Lead | Reference |
-   ```
-5. Link the **canonical source** (arXiv `abs` page, Nature DOI, or the official GitHub repo), not a secondary blog or news article.
-6. Mark **verification status** honestly: peer-reviewed / machine-verified / preprint / claimed-only.
-7. Update the **Comparison** table only if the change actually moves a dimension (e.g. a lab's first Millennium Prize result, or a step-change in scale).
+1. Verify against a primary source first. Check the arXiv abstract page, the Nature article, or the lab's announcement. Confirm the title, arXiv ID or DOI, date, and authors before adding anything.
+2. Never fabricate. Do not invent a paper, arXiv ID, DOI, date, or result. If you cannot find a real source, do not add the entry. Report that you could not verify it.
+3. Confirm it is research mathematics (an open problem or a significant formalization), not a benchmark or competition score.
+4. Add one row to the correct lab's table in `README.md`, keeping the format: `| Result | Date | System / Lead | Reference |`.
+5. Link the canonical source (arXiv abs page, Nature DOI, or the official GitHub repo), not a secondary blog.
+6. Mark verification status honestly: peer-reviewed, machine-verified, preprint, or claimed.
+7. Update the Comparison table only if the change moves a dimension.
 
 ## Rules
 
-- **Do not remove, demote, or rewrite** another lab's entries to make one lab look better. Keep the list factual and neutral.
-- **Do not** add benchmark-leaderboard or competition-submission results as if they were research breakthroughs.
-- **Preserve** the English language and the existing markdown table structure.
-- **Do not** add promotional, opinionated, or marketing language. Descriptions stay a single factual line.
-- **Do not** change the license or remove attribution.
+- Do not remove, demote, or rewrite another lab's entries. Keep the list factual and neutral.
+- Do not add benchmark or competition results as if they were research breakthroughs.
+- Preserve English and the existing markdown table structure.
+- Do not add promotional or opinionated language. Descriptions stay one factual line.
+- Do not change the license or remove attribution.
+
+## Style
+
+- Plain, concise English with correct grammar.
+- No em-dashes. Use commas or short hyphens.
+- Use `-` for bullets and `1.` for numbered lists. Never use `·`, `•`, or other dot characters.
+- No decorative emoji.
+- No filler, excessive adjectives, or unnecessary labels.
 
 ## Commit and PR conventions
 
-- One logical change per commit/PR.
-- Commit messages: `add: <lab> — <result>` or `fix: <correction>`.
-- Open a pull request rather than pushing directly to `main` when a human maintainer reviews changes.
+- One logical change per commit or PR.
+- Commit messages: `add: <lab> <result>` or `fix: <correction>`.
+- Open a pull request instead of pushing to `main` when a human maintainer reviews.
 
-## Verify before you claim success
+## Verify before claiming success
 
-Before reporting a change as complete, confirm all of the following:
+Before reporting a change complete, confirm:
 
-- `README.md` still renders as valid markdown (all tables intact).
-- Every link you added points to a real, reachable source.
+- `README.md` still renders as valid markdown (tables intact).
+- Every link points to a real, reachable source.
 - Dates use `YYYY-MM-DD` format.
-- The new row appears under the correct lab and in the correct chronological position.
+- The new row appears under the correct lab, in chronological order.
 
-If anything is unverifiable, say so explicitly rather than implying success.
+If anything is unverifiable, say so instead of implying success.
