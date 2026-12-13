@@ -4,7 +4,7 @@ Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) workin
 
 ## What this repo is
 
-`awesome-ai-math` is a curated list of formal mathematics and theorem-proving research produced by frontier AI systems: OpenAI, Anthropic, Google DeepMind, and Chinese labs. It is a single [`README.md`](README.md) with per-lab markdown tables.
+`awesome-ai-math` is a curated index of AI-assisted mathematical discovery and formal proofs by frontier AI systems. It consists of [`README.md`](README.md) (the index), [`METHODOLOGY.md`](METHODOLOGY.md) (classification), and [`CORRECTIONS.md`](CORRECTIONS.md) (corrections).
 
 ## Adding or updating a result
 
@@ -13,7 +13,7 @@ Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) workin
 3. Confirm it is research mathematics (an open problem or a significant formalization), not a benchmark or competition score.
 4. Add one row to the correct lab's table in `README.md`, keeping the format: `| Result | Date | System / Lead | Reference |`.
 5. Link the canonical source (arXiv abs page, Nature DOI, or the official GitHub repo), not a secondary blog.
-6. Mark verification status honestly: peer-reviewed, machine-verified, preprint, or claimed.
+6. Mark verification status honestly using the four dimensions in [`METHODOLOGY.md`](METHODOLOGY.md): publication, formal verification, mathematical contribution, and human involvement.
 7. Update the Comparison table only if the change moves a dimension.
 
 ## Rules

@@ -19,12 +19,7 @@ A benchmark score or competition-problem solution on its own does not belong her
 
 ## Verification status
 
-| Status | Meaning |
-|---|---|
-| Peer-reviewed | Published in a journal after formal review |
-| Machine-verified | Proof checked by Lean, Coq, or Isabelle |
-| Preprint | Posted but not yet peer-reviewed |
-| Claimed | Announced, no proof released |
+See [`METHODOLOGY.md`](METHODOLOGY.md) for the full framework. Results are assessed across four independent dimensions: publication status, formal verification, mathematical contribution, and human involvement.
 
 Most 2026 results are still preprints. Mark them as such rather than implying certainty.
 

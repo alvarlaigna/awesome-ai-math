@@ -1,0 +1,39 @@
+# Corrections and disputed results
+
+This file tracks corrections, rediscoveries, retractions, and disputes. Most AI achievement lists celebrate successes; this one also records what changed.
+
+## Entries
+
+### Google DeepMind, Gemini Erdős survey
+
+- Original claim: 700 problems surveyed, 4 proved.
+- Correction: the revised paper (arXiv v3) reports 5 seemingly novel autonomous solutions and 8 previously existing solutions identified.
+- Reason: the authors revised their classification after identifying an independent rediscovery.
+- Source: [arXiv:2601.22401 v3](https://arxiv.org/abs/2601.22401)
+
+### Anthropic, abc / Vojta / ERH (December 2026)
+
+- Status: statements only. Alpöge released formal problem statements, not proofs.
+- Why it matters: the announcement should not be read as a published proof.
+- Source: Alpöge's announcement and the Lean statements.
+
+### OpenAI, October 2026 retractions
+
+- OpenAI withdrew three papers on October 7, 2026 due to a sign error in Weil classes.
+- Source: [openai/math history.md](https://github.com/openai/math/blob/main/history.md)
+
+### Millennium Prize Problems
+
+- The Clay Mathematics Institute still lists the Riemann Hypothesis and Navier-Stokes as active problems, and the Poincare conjecture as solved.
+- Proposed AI solutions to RH and Navier-Stokes are not yet official Millennium Prize recognition.
+- Source: [Clay Mathematics Institute](https://www.claymath.org/millennium-problems/)
+
+## Categories tracked
+
+- Rediscoveries: results already established in obscure literature.
+- Retractions: withdrawn papers and invalidated proofs.
+- Statement mismatches: formal proofs that establish a different proposition than intended.
+- Partial solutions presented too broadly.
+- Attribution corrections: previously uncredited human contributions.
+- Verification changes: results subsequently independently checked or challenged.
+- Superseded results: stronger bounds or more general proofs.
