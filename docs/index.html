@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Awesome AI Math</title>
+<meta name="description" content="A searchable index of AI-assisted mathematical discovery, formal proofs, and open problem resolutions by frontier AI systems.">
+<style>
+  :root {
+    --bg: #f6f8fa;
+    --card: #ffffff;
+    --border: #d0d7de;
+    --text: #1f2328;
+    --muted: #59636e;
+    --accent: #0b6bcb;
+    --green: #1a7f37;
+    --amber: #9a6700;
+    --red: #cf222e;
+    --blue: #0b6bcb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+  }
+  header {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 24px 16px;
+  }
+  header h1 { margin: 0 0 4px; font-size: 24px; }
+  header p { margin: 0; color: var(--muted); font-size: 15px; }
+  .stats { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .controls {
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    padding: 12px 24px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    z-index: 10;
+  }
+  .controls input, .controls select {
+    padding: 8px 10px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 14px;
+    background: var(--card);
+    color: var(--text);
+  }
+  .controls input { flex: 1; min-width: 220px; }
+  .controls select { min-width: 160px; }
+  main { max-width: 900px; margin: 0 auto; padding: 20px 24px 60px; }
+  .result {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 10px;
+  }
+  .result h3 { margin: 0 0 4px; font-size: 16px; }
+  .result .meta { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .badge {
+    font-size: 12px;
+    padding: 2px 8px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    background: #f6f8fa;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .badge.verified { background: #dafbe1; border-color: #aceebb; color: var(--green); }
+  .badge.partial { background: #fff8c5; border-color: #d4a72c; color: var(--amber); }
+  .badge.none { background: #ffebe9; border-color: #ffcecb; color: var(--red); }
+  .badge.statement { background: #fff8c5; border-color: #d4a72c; color: var(--amber); }
+  .badge.discovery { background: #ddf4ff; border-color: #54aeff; color: var(--blue); }
+  .org { font-weight: 600; }
+  .sources a { color: var(--accent); text-decoration: none; margin-right: 10px; font-size: 13px; }
+  .sources a:hover { text-decoration: underline; }
+  .notes { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .empty { color: var(--muted); text-align: center; padding: 40px; }
+  a.gh-link { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Awesome AI Math</h1>
+  <p>AI-assisted mathematical discovery, formal proofs, and open problem resolutions by frontier AI systems.</p>
+  <div class="stats" id="stats"></div>
+</header>
+
+<div class="controls">
+  <input id="search" type="text" placeholder="Search results, fields, labs, models, contributors">
+  <select id="org-filter"><option value="">All labs</option></select>
+  <select id="category-filter">
+    <option value="">All categories</option>
+    <option value="DISCOVERY">Discovery</option>
+    <option value="FORMALIZATION">Formalization</option>
+    <option value="BENCHMARK">Benchmark</option>
+    <option value="INFRASTRUCTURE">Infrastructure</option>
+  </select>
+  <select id="verification-filter">
+    <option value="">All verification</option>
+    <option value="FORMALLY_VERIFIED">Formally verified</option>
+    <option value="PARTIAL">Partial</option>
+    <option value="STATEMENT_ONLY">Statement only</option>
+    <option value="NONE">None</option>
+  </select>
+</div>
+
+<main id="results"></main>
+
+<script>
+const DATA_URL = "https://raw.githubusercontent.com/alvarlaigna/awesome-ai-math/main/data/results.json";
+let allResults = [];
+
+const $ = (id) => document.getElementById(id);
+
+function label(enumValue) {
+  return (enumValue || "")
+    .toLowerCase()
+    .split("_")
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+function verificationClass(value) {
+  if (value === "FORMALLY_VERIFIED" || value === "INDEPENDENTLY_RECHECKED") return "verified";
+  if (value === "PARTIAL" || value === "STATEMENT_ONLY") return "partial";
+  return "none";
+}
+
+async function load() {
+  try {
+    const res = await fetch(DATA_URL);
+    if (!res.ok) throw new Error(res.status);
+    allResults = await res.json();
+    populateFilters();
+    render();
+  } catch (err) {
+    $("results").innerHTML = '<div class="empty">Could not load data. Check the console for details.</div>';
+    console.error("Failed to load data:", err);
+  }
+}
+
+function populateFilters() {
+  const orgs = [...new Set(allResults.flatMap((r) => r.organizations || []))].sort();
+  const orgSel = $("org-filter");
+  orgs.forEach((o) => {
+    const opt = document.createElement("option");
+    opt.value = o;
+    opt.textContent = o;
+    orgSel.appendChild(opt);
+  });
+}
+
+function matches(r, query) {
+  const hay = [
+    r.title, r.field, r.notes,
+    ...(r.organizations || []),
+    ...(r.systems || []),
+    ...(r.human_contributors || []),
+  ].join(" ").toLowerCase();
+  return hay.includes(query.toLowerCase());
+}
+
+function render() {
+  const q = $("search").value.trim();
+  const org = $("org-filter").value;
+  const cat = $("category-filter").value;
+  const ver = $("verification-filter").value;
+
+  const filtered = allResults.filter((r) => {
+    if (q && !matches(r, q)) return false;
+    if (org && !(r.organizations || []).includes(org)) return false;
+    if (cat && r.category !== cat) return false;
+    if (ver && r.formal_verification !== ver) return false;
+    return true;
+  });
+
+  filtered.sort((a, b) => b.publication_date.localeCompare(a.publication_date));
+
+  const stats = `${allResults.length} results, ${new Set(allResults.map((r) => r.organizations[0])).size} labs, ` +
+    `${allResults.filter((r) => r.formal_verification === "FORMALLY_VERIFIED").length} formally verified`;
+  $("stats").textContent = stats;
+
+  const resultsEl = $("results");
+  if (filtered.length === 0) {
+    resultsEl.innerHTML = '<div class="empty">No results match your filters.</div>';
+    return;
+  }
+
+  resultsEl.innerHTML = filtered.map((r) => {
+    const badges = [];
+    if (r.category === "DISCOVERY") badges.push('<span class="badge discovery">Discovery</span>');
+    if (r.category === "FORMALIZATION") badges.push('<span class="badge discovery">Formalization</span>');
+    if (r.category === "BENCHMARK") badges.push('<span class="badge">Benchmark</span>');
+    if (r.category === "INFRASTRUCTURE") badges.push('<span class="badge">Infrastructure</span>');
+    badges.push(`<span class="badge ${verificationClass(r.formal_verification)}">${label(r.formal_verification)}</span>`);
+    badges.push(`<span class="badge">${label(r.contribution)}</span>`);
+    if (r.autonomy && r.autonomy !== "UNDISCLOSED") {
+      badges.push(`<span class="badge">${label(r.autonomy)}</span>`);
+    }
+
+    const orgs = (r.organizations || []).map((o) => `<span class="org">${o}</span>`).join(", ");
+    const systems = (r.systems || []).length ? ` - ${r.systems.join(", ")}` : "";
+    const contributors = (r.human_contributors || []).length
+      ? ` - ${r.human_contributors.join(", ")}` : "";
+    const sources = (r.sources || []).map((s, i) => `<a href="${s}" target="_blank" rel="noopener">source ${i + 1}</a>`).join("");
+    const notes = r.notes ? `<div class="notes">${r.notes}</div>` : "";
+
+    return `
+      <div class="result">
+        <h3>${r.title}</h3>
+        <div class="meta">${r.publication_date}${r.field ? " - " + r.field : ""}</div>
+        <div class="badges">${badges.join("")}</div>
+        <div class="meta">${orgs}${systems}${contributors}</div>
+        <div class="sources">${sources}</div>
+        ${notes}
+      </div>`;
+  }).join("");
+}
+
+$("search").addEventListener("input", render);
+$("org-filter").addEventListener("change", render);
+$("category-filter").addEventListener("change", render);
+$("verification-filter").addEventListener("change", render);
+
+load();
+</script>
+</body>
+</html>

@@ -6,6 +6,8 @@
 
 See [`METHODOLOGY.md`](METHODOLOGY.md) for how results are classified and [`CORRECTIONS.md`](CORRECTIONS.md) for corrections and disputed results.
 
+Live searchable index: https://alvarlaigna.github.io/awesome-ai-math/
+
 ## Contents
 
 - [OpenAI](#openai)
