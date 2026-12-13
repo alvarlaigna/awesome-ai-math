@@ -1,0 +1,65 @@
+[
+  {
+    "id": "openai",
+    "name": "OpenAI",
+    "type": "lab",
+    "website": "https://openai.com",
+    "note": "openai/math repository"
+  },
+  {
+    "id": "anthropic",
+    "name": "Anthropic",
+    "type": "lab",
+    "website": "https://anthropic.com",
+    "note": "Claude"
+  },
+  {
+    "id": "google-deepmind",
+    "name": "Google DeepMind",
+    "type": "lab",
+    "website": "https://deepmind.google",
+    "note": "AlphaProof, AlphaGeometry, Gemini"
+  },
+  {
+    "id": "axiom-math",
+    "name": "Axiom Math",
+    "type": "lab",
+    "website": "https://axiommath.ai",
+    "note": "CFSG formalization"
+  },
+  {
+    "id": "harmonic",
+    "name": "Harmonic",
+    "type": "lab",
+    "website": "https://harmonic.fun",
+    "note": "Aristotle"
+  },
+  {
+    "id": "shanghai-ai-lab",
+    "name": "Shanghai AI Laboratory",
+    "type": "lab",
+    "website": "https://www.shlab.org.cn",
+    "note": "Intern-S2"
+  },
+  {
+    "id": "deepseek",
+    "name": "DeepSeek",
+    "type": "lab",
+    "website": "https://deepseek.com",
+    "note": "DeepSeek-Prover"
+  },
+  {
+    "id": "rethlas",
+    "name": "Rethlas",
+    "type": "lab",
+    "website": "",
+    "note": "Commutative algebra"
+  },
+  {
+    "id": "archon",
+    "name": "Archon",
+    "type": "lab",
+    "website": "",
+    "note": "Commutative algebra"
+  }
+]

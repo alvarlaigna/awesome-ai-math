@@ -113,6 +113,8 @@ Note: Millennium Prize entries reflect proposed solutions, not official Clay Mat
 
 Results are classified across four independent dimensions: publication status, formal verification, mathematical contribution, and human involvement. See [`METHODOLOGY.md`](METHODOLOGY.md).
 
+The machine-readable dataset lives in [`data/results.json`](data/results.json), with the schema in [`data/schema.json`](data/schema.json) and a validator in [`scripts/validate_results.py`](scripts/validate_results.py).
+
 ## Corrections
 
 Corrections, rediscoveries, retractions, and disputed results are tracked in [`CORRECTIONS.md`](CORRECTIONS.md).

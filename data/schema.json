@@ -1,0 +1,102 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "AI Math Result",
+  "description": "A structured record of a mathematical result produced with a frontier AI system.",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "category",
+    "organizations",
+    "contribution",
+    "publication_status",
+    "formal_verification",
+    "autonomy",
+    "publication_date",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Stable slug, lowercase, no spaces."
+    },
+    "title": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": ["DISCOVERY", "FORMALIZATION", "BENCHMARK", "INFRASTRUCTURE"]
+    },
+    "field": {
+      "type": "string",
+      "description": "Mathematical field, e.g. Number theory."
+    },
+    "organizations": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    },
+    "systems": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "AI systems or models involved."
+    },
+    "human_contributors": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "contribution": {
+      "type": "string",
+      "enum": [
+        "NEW_THEOREM",
+        "OPEN_PROBLEM_RESOLUTION",
+        "COUNTEREXAMPLE",
+        "IMPROVED_BOUND",
+        "NEW_PROOF",
+        "FORMALIZATION",
+        "REDISCOVERY",
+        "ALGORITHMIC_DISCOVERY"
+      ]
+    },
+    "publication_status": {
+      "type": "string",
+      "enum": ["ANNOUNCED", "PREPRINT", "UNDER_REVIEW", "PEER_REVIEWED", "WITHDRAWN"]
+    },
+    "formal_verification": {
+      "type": "string",
+      "enum": ["NONE", "STATEMENT_ONLY", "PARTIAL", "FORMALLY_VERIFIED", "INDEPENDENTLY_RECHECKED"]
+    },
+    "proof_assistant": {
+      "type": "string",
+      "description": "Lean, Coq, Isabelle, etc. Optional."
+    },
+    "autonomy": {
+      "type": "string",
+      "enum": [
+        "AI_AUTONOMOUS",
+        "AI_LED",
+        "HUMAN_AI_COLLABORATION",
+        "HUMAN_LED_AI_ASSISTED",
+        "AI_FORMALIZATION_ONLY",
+        "UNDISCLOSED"
+      ]
+    },
+    "autonomy_basis": {
+      "type": "string",
+      "description": "How autonomy was determined, e.g. Author-reported."
+    },
+    "publication_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "sources": {
+      "type": "array",
+      "items": { "type": "string", "format": "uri" },
+      "minItems": 1
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

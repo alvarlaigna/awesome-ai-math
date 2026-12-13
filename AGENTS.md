@@ -4,14 +4,14 @@ Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) workin
 
 ## What this repo is
 
-`awesome-ai-math` is a curated index of AI-assisted mathematical discovery and formal proofs by frontier AI systems. It consists of [`README.md`](README.md) (the index), [`METHODOLOGY.md`](METHODOLOGY.md) (classification), and [`CORRECTIONS.md`](CORRECTIONS.md) (corrections).
+`awesome-ai-math` is a curated index of AI-assisted mathematical discovery and formal proofs by frontier AI systems. The source of truth is [`data/results.json`](data/results.json), validated by [`scripts/validate_results.py`](scripts/validate_results.py). Human-readable output lives in [`README.md`](README.md), [`METHODOLOGY.md`](METHODOLOGY.md), and [`CORRECTIONS.md`](CORRECTIONS.md).
 
 ## Adding or updating a result
 
 1. Verify against a primary source first. Check the arXiv abstract page, the Nature article, or the lab's announcement. Confirm the title, arXiv ID or DOI, date, and authors before adding anything.
 2. Never fabricate. Do not invent a paper, arXiv ID, DOI, date, or result. If you cannot find a real source, do not add the entry. Report that you could not verify it.
 3. Confirm it is research mathematics (an open problem or a significant formalization), not a benchmark or competition score.
-4. Add one row to the correct lab's table in `README.md`, keeping the format: `| Result | Date | System / Lead | Reference |`.
+4. Add one entry to [`data/results.json`](data/results.json), matching the schema in [`data/schema.json`](data/schema.json), then regenerate tables with `python3 scripts/generate_readme.py`.
 5. Link the canonical source (arXiv abs page, Nature DOI, or the official GitHub repo), not a secondary blog.
 6. Mark verification status honestly using the four dimensions in [`METHODOLOGY.md`](METHODOLOGY.md): publication, formal verification, mathematical contribution, and human involvement.
 7. Update the Comparison table only if the change moves a dimension.
@@ -42,6 +42,7 @@ Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) workin
 
 Before reporting a change complete, confirm:
 
+- `python3 scripts/validate_results.py` passes.
 - `README.md` still renders as valid markdown (tables intact).
 - Every link points to a real, reachable source.
 - Dates use `YYYY-MM-DD` format.

@@ -11,8 +11,8 @@ A benchmark score or competition-problem solution on its own does not belong her
 ## How to contribute
 
 1. Fork the repository and create a branch.
-2. Add or edit the relevant lab's table in [`README.md`](README.md).
-3. Keep the format: `| Result | Date | System / Lead | Reference |`.
+2. Add or edit an entry in [`data/results.json`](data/results.json), matching [`data/schema.json`](data/schema.json).
+3. Run `python3 scripts/validate_results.py` and confirm it passes.
 4. Link a primary source: arXiv, Nature, the lab's own blog, or an official GitHub repository.
 5. Mark the verification status honestly.
 6. Open a pull request with a short description.
