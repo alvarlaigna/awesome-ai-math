@@ -1,5 +1,9 @@
 # Awesome AI Math
 
+[![Validate data](https://github.com/alvarlaigna/awesome-ai-math/actions/workflows/validate.yml/badge.svg)](https://github.com/alvarlaigna/awesome-ai-math/actions/workflows/validate.yml)
+[![Website](https://img.shields.io/badge/website-live-0b6bcb)](https://alvarlaigna.github.io/awesome-ai-math/)
+[![License](https://img.shields.io/badge/license-MIT-1a7f37)](LICENSE)
+
 > A curated, evidence-based index of AI-assisted mathematical discovery, formal proofs, and open problem resolutions by frontier AI systems.
 
 2026 marked an inflection point for AI-assisted mathematics. Beyond competition mathematics, frontier AI systems began producing proposed solutions to longstanding open research problems, including Millennium Prize Problems, alongside large-scale machine-verified formalizations. This repository tracks these developments, their supporting evidence, verification status, and independent assessment.
