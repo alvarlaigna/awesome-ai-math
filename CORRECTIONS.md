@@ -27,7 +27,7 @@ This file tracks corrections, rediscoveries, retractions, and disputes. Most AI 
 - The Clay Mathematics Institute still lists the Riemann Hypothesis and Navier-Stokes as active problems, and the Poincare conjecture as solved.
 - Proposed AI solutions to RH and Navier-Stokes are not yet official Millennium Prize recognition.
 - CMI issued official statements on September 10 and 11, 2026 (Navier-Stokes) and December 4, 2026, calling Alpöge's RH announcement "a moment of enormous historic significance" while reaffirming that formal verification does not bypass CMI's requirement for rigorous human understanding and unhurried evaluation.
-- Source: [Clay Mathematics Institute](https://www.claymath.org/millennium-problems/)
+- Sources: [CMI update (Dec 4)](https://www.claymath.org/news/millennium-prize-problems-update/), [Navier-Stokes announcement (Sep 11)](https://www.claymath.org/news/navier-stokes-announcement/), [Millennium Prize Problems](https://www.claymath.org/millennium-problems/)
 
 ### Harmonic, Erdős problem #124
 

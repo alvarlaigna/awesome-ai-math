@@ -44,7 +44,7 @@ The complete, machine-readable dataset (48 results) lives in [`data/results.json
 | VP ≠ VNP | 2026-11-23 | [paper](https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf) |
 | ETH is false | 2026-10-26 | [paper](https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf) |
 | Zero-free region Re(s) > 11/12 for the zeta function | 2026-10-05 | [paper](https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf) |
-| Navier-Stokes (Millennium Prize) | 2026-09-08 | [OpenAI announcement](https://openai.com/index/on-the-navier-stokes-millennium-prize-problem/) |
+| Navier-Stokes (Millennium Prize) | 2026-09-08 | [announcement](https://openai.com/index/navier-stokes-solution/), [Lean repo](https://github.com/openai/NavierStokesAndEuler) |
 | Erdős unit distance conjecture, disproved | 2026-05-20 | [announcement](https://openai.com/index/model-disproves-discrete-geometry-conjecture/), [arXiv:2605.20695](https://arxiv.org/abs/2605.20695) |
 
 Additional results documented in the repository include the Hodge conjecture for CM abelian varieties, Kakeya and Stein restriction conjecture results, and an improved prime gap bound of 186.
@@ -83,9 +83,9 @@ A neuro-symbolic approach (RL + Lean; LLM + symbolic engine), spanning both form
 | 9 of 353 open Erdős problems resolved, 44 of 492 OEIS conjectures proved | 2026-05 | AlphaProof Nexus | [arXiv:2605.22763](https://arxiv.org/abs/2605.22763) |
 | Erdős problems survey (700 surveyed; 5 novel solutions, 8 rediscoveries) | 2026-02 | Gemini | [arXiv:2601.22401](https://arxiv.org/abs/2601.22401) |
 | Aletheia agent and Gemini Deep Think research papers | 2026-02 | Gemini Deep Think | [arXiv:2602.10177](https://arxiv.org/abs/2602.10177) |
-| Formal Papers and PaperLib (tens of thousands of Lean formalizations) | 2026-12 | Gemini | [repo](https://github.com/google-deepmind/formal-conjectures) |
+| Formal Papers and PaperLib (tens of thousands of Lean formalizations) | 2026-12 | Gemini | [repo](https://github.com/google-deepmind/formal-papers) |
 
-Repositories: [`google-deepmind/alphatensor`](https://github.com/google-deepmind/alphatensor), [`google-deepmind/funsearch`](https://github.com/google-deepmind/funsearch), [`google-deepmind/alphageometry`](https://github.com/google-deepmind/alphageometry), [`google-deepmind/alphaevolve`](https://github.com/google-deepmind/alphaevolve)
+Repositories: [`google-deepmind/alphatensor`](https://github.com/google-deepmind/alphatensor), [`google-deepmind/funsearch`](https://github.com/google-deepmind/funsearch), [`google-deepmind/alphageometry`](https://github.com/google-deepmind/alphageometry), [`google-deepmind/alphaevolve`](https://github.com/google-deepmind/alphaevolve), [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers)
 
 ## Axiom Math
 
@@ -129,12 +129,12 @@ Repositories: [`deepseek-ai/DeepSeek-Prover-V1.5`](https://github.com/deepseek-a
 
 ## Comparison
 
-| Dimension | OpenAI | Anthropic | Google DeepMind | Axiom Math |
-|---|---|---|---|---|
-| Style | LLM depth + scale | LLM depth, verified | Neuro-symbolic breadth | Formalization at scale |
-| Headline | ERH, abc, Poincare | GRH (verified), FLT | AlphaProof Nexus, Erdős | CFSG |
-| Millennium Prize | Navier-Stokes (proposed) | RH (proposed) | - | - |
-| Lean formalized | ~42% of results | FLT + GRH | AlphaProof, Nexus | CFSG |
+| Dimension | OpenAI | Anthropic | Google DeepMind | Axiom Math | Meta |
+|---|---|---|---|---|---|
+| Style | LLM depth + scale | LLM depth, verified | Neuro-symbolic breadth | Formalization at scale | Human-AI collaboration |
+| Headline | ERH, abc, Poincare | GRH (verified), FLT | AlphaProof Nexus, Erdős | CFSG | Muse Spark papers |
+| Millennium Prize | Navier-Stokes (proposed) | RH (proposed) | - | - | - |
+| Lean formalized | ~42% of results | FLT + GRH | AlphaProof, Nexus, Formal Papers | CFSG | AutoformBot, Atlas |
 
 Note: Millennium Prize entries reflect proposed solutions, not official Clay Mathematics Institute recognition. See [`CORRECTIONS.md`](CORRECTIONS.md).
 

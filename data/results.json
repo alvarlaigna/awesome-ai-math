@@ -218,7 +218,8 @@
     "autonomy": "AI_AUTONOMOUS",
     "publication_date": "2026-12-05",
     "sources": [
-      "https://github.com/google-deepmind/formal-conjectures"
+      "https://github.com/google-deepmind/formal-papers",
+      "https://google-deepmind.github.io/formal-papers/"
     ],
     "notes": "25k to 28k AI-generated Lean formalizations of published papers; uses megatheorem axioms for unproved background."
   },
@@ -486,13 +487,15 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
+    "formal_verification": "FORMALLY_VERIFIED",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-09-08",
     "sources": [
-      "https://openai.com/index/on-the-navier-stokes-millennium-prize-problem/"
+      "https://openai.com/index/navier-stokes-solution/",
+      "https://github.com/openai/NavierStokesAndEuler"
     ],
-    "notes": "166-page proof; priority controversy with Alpoge and Buckmaster."
+    "notes": "166-page proof; priority controversy with Alpoge and Buckmaster.",
+    "proof_assistant": "Lean"
   },
   {
     "id": "flt-formalization",
@@ -537,7 +540,7 @@
     "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2026-09-01",
+    "publication_date": "2026-09-07",
     "sources": [
       "https://github.com/alunik/kourovka-lean"
     ],
@@ -821,8 +824,7 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
-    "proof_assistant": "Lean",
+    "formal_verification": "NONE",
     "autonomy": "AI_AUTONOMOUS",
     "publication_date": "2026-02-11",
     "sources": [
@@ -870,11 +872,11 @@
     "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-02-01",
+    "publication_date": "2026-02-05",
     "sources": [
       "https://axiommath.ai/research/proof-of-concept/"
     ],
-    "notes": "Announced February 2026 (date approximate)."
+    "notes": "Announced February 2026."
   },
   {
     "id": "erdos-728",

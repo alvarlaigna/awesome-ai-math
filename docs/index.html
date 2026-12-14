@@ -108,6 +108,7 @@
   <select id="verification-filter">
     <option value="">All verification</option>
     <option value="FORMALLY_VERIFIED">Formally verified</option>
+    <option value="INDEPENDENTLY_RECHECKED">Independently rechecked</option>
     <option value="PARTIAL">Partial</option>
     <option value="STATEMENT_ONLY">Statement only</option>
     <option value="NONE">None</option>
@@ -160,14 +161,18 @@ function populateFilters() {
   });
 }
 
+function norm(s) {
+  return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+
 function matches(r, query) {
   const hay = [
     r.title, r.field, r.notes,
     ...(r.organizations || []),
     ...(r.systems || []),
     ...(r.human_contributors || []),
-  ].join(" ").toLowerCase();
-  return hay.includes(query.toLowerCase());
+  ].join(" ");
+  return norm(hay).includes(norm(query));
 }
 
 function render() {
@@ -187,7 +192,7 @@ function render() {
   filtered.sort((a, b) => b.publication_date.localeCompare(a.publication_date));
 
   const stats = `${allResults.length} results, ${new Set(allResults.map((r) => r.organizations[0])).size} labs, ` +
-    `${allResults.filter((r) => r.formal_verification === "FORMALLY_VERIFIED").length} formally verified`;
+    `${allResults.filter((r) => r.formal_verification === "FORMALLY_VERIFIED" || r.formal_verification === "INDEPENDENTLY_RECHECKED").length} machine-verified`;
   $("stats").textContent = stats;
 
   const resultsEl = $("results");
