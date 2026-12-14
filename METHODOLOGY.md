@@ -11,6 +11,8 @@ A result qualifies if it was produced with a frontier AI system and it either:
 
 Benchmark scores and competition-problem solutions on their own do not qualify. This list is about frontier research mathematics.
 
+Note on categories: the dataset also carries `BENCHMARK` and `INFRASTRUCTURE` entries (for example, IMO results and theorem-proving systems). These are context, not discoveries. The core index is the `DISCOVERY` and `FORMALIZATION` entries; benchmarks and infrastructure are kept for completeness and are marked as such.
+
 ## Verification dimensions
 
 Each result is assessed along four independent dimensions. A single label such as "verified" is not enough, because publication, formalization, novelty, and autonomy are separate questions.

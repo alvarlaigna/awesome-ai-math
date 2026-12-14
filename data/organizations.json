@@ -61,5 +61,33 @@
     "type": "lab",
     "website": "",
     "note": "Commutative algebra"
+  },
+  {
+    "id": "meta",
+    "name": "Meta",
+    "type": "lab",
+    "website": "https://ai.meta.com",
+    "note": "Muse Spark, AutoformBot"
+  },
+  {
+    "id": "nilradical",
+    "name": "Nilradical",
+    "type": "independent",
+    "website": "",
+    "note": "Kourovka Notebook"
+  },
+  {
+    "id": "tau-ceti",
+    "name": "Tau Ceti",
+    "type": "independent",
+    "website": "",
+    "note": "AI-written Lean library"
+  },
+  {
+    "id": "ias-princeton",
+    "name": "IAS / Princeton (anonymous)",
+    "type": "independent",
+    "website": "",
+    "note": "Resolution of singularities"
   }
 ]
