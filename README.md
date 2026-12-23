@@ -121,11 +121,12 @@ Results from additional organizations, and collaborations spanning multiple comp
 | Commutative algebra (Anderson 2014), automated resolution | 2026-04 | Rethlas + Archon | [arXiv:2604.03789](https://arxiv.org/abs/2604.03789) |
 | Ghys conjecture (complex dim 3) | 2026-10 | Shanghai AI Lab (Intern-S2) | [arXiv:2609.37695](https://arxiv.org/abs/2609.37695) |
 | Resolution of singularities in positive and mixed characteristic | 2026-12 | IAS / Princeton (anonymous) | [IAS page](https://www.math.ias.edu/~bhatt/resolutions/index.html) |
+| Division-free resultants, all-density modular subset-sum, and elliptic-curve syzygies | 2026-12-17 | DX Research Group (Amnesic Orchestration) | [arXiv:2612.29654](https://arxiv.org/abs/2612.29654), [arXiv:2612.29781](https://arxiv.org/abs/2612.29781), [repo](https://github.com/ProjectDXAI/math) |
 | Kourovka Notebook open problems in group theory | 2026 | Nilradical | [repo](https://github.com/alunik/kourovka-lean) |
 | Tau Ceti (AI-written Lean 4 library) | 2026 | Tau Ceti | [repo](https://github.com/TauCetiProject/TauCeti) |
 | DeepSeek-Prover V1 / V2 / DeepSeek-Math | 2024-2025 | DeepSeek | [V1](https://arxiv.org/abs/2405.14333), [V2](https://arxiv.org/abs/2504.21801), [Math](https://arxiv.org/abs/2402.03300) |
 
-Repositories: [`deepseek-ai/DeepSeek-Prover-V1.5`](https://github.com/deepseek-ai/DeepSeek-Prover-V1.5), [`deepseek-ai/DeepSeek-Prover-V2`](https://github.com/deepseek-ai/DeepSeek-Prover-V2), [`frenzymath/HolomorphicAnosov`](https://github.com/frenzymath/HolomorphicAnosov)
+Repositories: [`deepseek-ai/DeepSeek-Prover-V1.5`](https://github.com/deepseek-ai/DeepSeek-Prover-V1.5), [`deepseek-ai/DeepSeek-Prover-V2`](https://github.com/deepseek-ai/DeepSeek-Prover-V2), [`frenzymath/HolomorphicAnosov`](https://github.com/frenzymath/HolomorphicAnosov), [`ProjectDXAI/math`](https://github.com/ProjectDXAI/math)
 
 ## Excluded
 

@@ -89,5 +89,12 @@
     "type": "independent",
     "website": "",
     "note": "Resolution of singularities"
+  },
+  {
+    "id": "dx-research-group",
+    "name": "DX Research Group",
+    "type": "lab",
+    "website": "https://dxrg.ai",
+    "note": "ProjectDXAI/math, Amnesic Orchestration"
   }
 ]
