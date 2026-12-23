@@ -1,5 +1,59 @@
 [
   {
+    "id": "dxrg-resultants-subset-sum-lean",
+    "title": "Division-free resultants, all-density modular subset-sum, and elliptic-curve syzygies",
+    "category": "DISCOVERY",
+    "field": "Computational algebra and combinatorics",
+    "organizations": [
+      "DX Research Group"
+    ],
+    "systems": [
+      "Amnesic Orchestration"
+    ],
+    "human_contributors": [
+      "T.J. Barton"
+    ],
+    "contribution": "ALGORITHMIC_DISCOVERY",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-12-17",
+    "sources": [
+      "https://arxiv.org/abs/2612.29654",
+      "https://github.com/ProjectDXAI/math"
+    ],
+    "notes": "12-mul cubic resultant over any commutative ring and sub-meet-in-the-middle modular subset-sum across all densities; zero-import Lean 4 modules in ProjectDXAI/math."
+  },
+  {
+    "id": "dxrg-amnesic-orchestration",
+    "title": "Amnesic Orchestration for multi-model mathematical discovery",
+    "category": "INFRASTRUCTURE",
+    "field": "Automated reasoning",
+    "organizations": [
+      "DX Research Group"
+    ],
+    "systems": [
+      "Amnesic Orchestration"
+    ],
+    "human_contributors": [
+      "T.J. Barton"
+    ],
+    "contribution": "FORMALIZATION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-12-17",
+    "sources": [
+      "https://arxiv.org/abs/2612.29781",
+      "https://github.com/ProjectDXAI/math"
+    ],
+    "notes": "Context-shedding multi-model agent workflow studied across 1,916 mathematical discovery episodes paired with zero-import Lean 4 verification."
+  },
+  {
     "id": "erh-dedekind-zeta",
     "title": "Extended Riemann Hypothesis for Dedekind zeta functions",
     "category": "DISCOVERY",
