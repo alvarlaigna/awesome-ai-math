@@ -385,6 +385,57 @@
     "notes": "Family 382."
   },
   {
+    "id": "anthropic-yang-mills-su2",
+    "title": "SU(2) Yang-Mills continuum limit in four dimensions (no mass gap)",
+    "category": "DISCOVERY",
+    "field": "Mathematical physics",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude",
+      "Codex"
+    ],
+    "human_contributors": [
+      "Ethan Sussman",
+      "Levent Alpoge"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "publication_date": "2026-11-20",
+    "sources": [
+      "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment"
+    ],
+    "notes": "Follows Balaban's program; Lean covers one observable. The authors describe the manuscripts as unvetted work in progress."
+  },
+  {
+    "id": "anthropic-eth-3sat",
+    "title": "A 2^o(n) time algorithm for 3-SAT (refutes ETH)",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "autonomy_basis": "Author-reported; researchers helped with the presentation",
+    "publication_date": "2026-10-27",
+    "sources": [
+      "https://github.com/anthropics/formal-math/tree/main/eth",
+      "https://hexagonmath.org/2610.00577"
+    ],
+    "notes": "Concurrent with OpenAI's refutation; also counts satisfying assignments. Asymptotic only, no practical speedup."
+  },
+  {
     "id": "abc-vojta-statements",
     "title": "abc, Vojta, Zilber-Pink, and ERH (41 statements, Lean proofs)",
     "category": "DISCOVERY",
