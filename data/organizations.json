@@ -70,6 +70,13 @@
     "note": "Muse Spark, AutoformBot"
   },
   {
+    "id": "math-inc",
+    "name": "Math, Inc.",
+    "type": "lab",
+    "website": "https://math.inc",
+    "note": "Gauss autoformalization agent"
+  },
+  {
     "id": "nilradical",
     "name": "Nilradical",
     "type": "independent",
