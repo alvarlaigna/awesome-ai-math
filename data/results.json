@@ -1190,7 +1190,7 @@
       "https://www.anthropic.com/research/riemann-zeta",
       "https://github.com/anthropics/formal-math/tree/main/zeta23"
     ],
-    "notes": "Improved the lower bound on zeros on the critical line. A later independent proof by Lamzouri is arXiv:2609.02882."
+    "notes": "Improved the lower bound on zeros on the critical line. Lamzouri gives a different proof in arXiv:2609.02882."
   },
   {
     "id": "jacobian-counterexample",
