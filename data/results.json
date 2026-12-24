@@ -12,12 +12,13 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-12-12",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+      "https://math.mit.edu/~drew/erh/"
     ],
     "notes": "Family 384; implies RH over the rationals."
   },
@@ -34,12 +35,13 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-12-12",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "https://math.mit.edu/~drew/abc/"
     ],
     "notes": "Family 383."
   },
@@ -56,12 +58,13 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-12-12",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+      "https://math.mit.edu/~drew/vojta/"
     ],
     "notes": "Family 383."
   },
@@ -78,12 +81,13 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-12-12",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
+      "https://math.mit.edu/~drew/zilber-pink/"
     ],
     "notes": "Family 383."
   },
@@ -100,12 +104,13 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-11",
+    "publication_date": "2026-12-12",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "https://math.mit.edu/~drew/schanuel/"
     ],
     "notes": "Family 382."
   },
@@ -122,14 +127,13 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
-    "proof_assistant": "Lean",
+    "formal_verification": "NONE",
     "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-11",
+    "publication_date": "2026-12-12",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf"
     ],
-    "notes": "Family 382."
+    "notes": "Family 382. OpenAI's scope note states that the Lean formalization does not cover this result."
   },
   {
     "id": "odd-zeta-values",
@@ -144,10 +148,10 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-11",
+    "publication_date": "2026-12-12",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
     ],
@@ -155,7 +159,7 @@
   },
   {
     "id": "abc-vojta-statements",
-    "title": "abc / Vojta / ERH (statements only)",
+    "title": "abc, Vojta, Zilber-Pink, and ERH (41 statements, Lean proofs)",
     "category": "DISCOVERY",
     "field": "Number theory",
     "organizations": [
@@ -165,18 +169,21 @@
       "Claude"
     ],
     "human_contributors": [
-      "Levent Alpoge"
+      "Levent Alpoge",
+      "anonymous colleague"
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "ANNOUNCED",
-    "formal_verification": "STATEMENT_ONLY",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "HUMAN_AI_COLLABORATION",
     "publication_date": "2026-12-07",
     "sources": [
-      "https://github.com/lsernau/grh-lean"
+      "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+      "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      "https://github.com/lsernau/abc-lean"
     ],
-    "notes": "Formal statements released, no proofs."
+    "notes": "Statements announced Dec 7, Lean proofs released Dec 12. Sutherland (MIT) reports all 41 proved; whether the statements say what is intended is left open. No manuscript."
   },
   {
     "id": "ias-resolution-singularities",
@@ -237,14 +244,15 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-12-04",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "https://math.mit.edu/~drew/exotic4sphere/"
     ],
-    "notes": "Family 381. Constructing an exotic four-sphere disproves the 4D smooth Poincare conjecture, which asserts that none exist."
+    "notes": "Family 381. Constructing an exotic four-sphere disproves the 4D smooth Poincare conjecture, which asserts that none exist. The Lean proof differs from the papers' arguments."
   },
   {
     "id": "axiom-erh-totally-real",
@@ -288,7 +296,7 @@
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
     ],
-    "notes": "Breaks Strassen's barrier; equality over every field."
+    "notes": "Upper bound 9/4 released Oct 6 (family 107); the Nov 24 paper proves equality over every field."
   },
   {
     "id": "strongly-polynomial-lp",
@@ -310,7 +318,7 @@
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf"
     ],
-    "notes": "Resolves Smale's 9th problem."
+    "notes": "Resolves Smale's 9th problem. Lean covers rational data; the paper also treats real coefficients."
   },
   {
     "id": "vp-vnp",
@@ -325,14 +333,15 @@
     ],
     "contribution": "NEW_THEOREM",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-11-23",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf"
     ],
-    "notes": "Algebraic analogue of P vs NP."
+    "notes": "Algebraic analogue of P vs NP. First released Nov 23; subsumed by the Nov 24 paper. Explicit lower bounds are not formalized."
   },
   {
     "id": "grh-dirichlet",
@@ -376,14 +385,14 @@
     ],
     "contribution": "NEW_THEOREM",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-10-26",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
     ],
-    "notes": "Subexponential 3-SAT algorithm."
+    "notes": "Subexponential 3-SAT algorithm. Lean proves a slightly weaker time bound than the paper, sufficient to refute ETH."
   },
   {
     "id": "cfsg",
