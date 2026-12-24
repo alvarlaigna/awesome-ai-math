@@ -553,7 +553,8 @@
     "sources": [
       "https://github.com/AndrewVSutherland/alpoge-anon-claude",
       "https://math.mit.edu/~drew/alpoge-anon-claude/",
-      "https://github.com/lsernau/abc-lean"
+      "https://github.com/lsernau/abc-lean",
+      "https://x.com/__alpoge__/status/2130080183470411888"
     ],
     "notes": "Statements announced Dec 7, Lean proofs released Dec 12. Sutherland (MIT) reports all 41 proved; whether the statements say what is intended is left open. No manuscript."
   },
@@ -1192,7 +1193,8 @@
     "sources": [
       "https://alpo.ge/s6.pdf",
       "https://github.com/plby/HopfProblem",
-      "https://arxiv.org/abs/2609.38442"
+      "https://arxiv.org/abs/2609.38442",
+      "https://x.com/__alpoge__/status/2091639597193368014"
     ],
     "notes": "100-page claimed positive solution; third-party Lean formalization by Alexeev; independent exposition by Engel."
   },
@@ -1218,7 +1220,7 @@
     "publication_date": "2026-08-19",
     "sources": [
       "https://arxiv.org/abs/2610.34036",
-      "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
+      "https://x.com/__alpoge__/status/2089971359921156203"
     ],
     "notes": "Explicit C-infinity counterexample; Ando and Umehara give a simpler independent construction."
   },
@@ -1250,7 +1252,7 @@
       "https://arxiv.org/abs/2611.26772",
       "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
     ],
-    "notes": "Euler blow-up announced Aug 15; unforced Navier-Stokes preprint and Lean released Nov 20; Euler paper with Coiculescu on arXiv Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate."
+    "notes": "Forced Euler blow-up obtained Aug 15; unforced Navier-Stokes preprint and Lean released Nov 20; Euler paper with Coiculescu on arXiv Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate."
   },
   {
     "id": "hadamard-matrices",
@@ -1275,7 +1277,7 @@
     "publication_date": "2026-08-12",
     "sources": [
       "https://arxiv.org/abs/2610.27175",
-      "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
+      "https://x.com/__alpoge__/status/2087504785952182273"
     ],
     "notes": "Computer-verified constructions; independently verified and analyzed by Egan, Kotsireas, London, and O Cathain (no proof assistant)."
   },
@@ -1331,7 +1333,7 @@
     "sources": [
       "https://www.isa-afp.org/entries/Jacobian_Counterexample.html",
       "https://arxiv.org/abs/2609.17795",
-      "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
+      "https://x.com/__alpoge__/status/2079028340955197566"
     ],
     "notes": "Independent Isabelle/HOL verification in the Archive of Formal Proofs; elementary derivation by van den Essen."
   },
