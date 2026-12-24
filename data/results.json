@@ -196,9 +196,10 @@
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-12-06",
     "sources": [
-      "https://www.math.ias.edu/~bhatt/resolutions/index.html"
+      "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "https://arxiv.org/abs/2612.13506"
     ],
-    "notes": "4.5M-line Lean proof submitted anonymously; 60-year open problem; provenance unaudited."
+    "notes": "4.5M-line Lean proof submitted anonymously; 60-year open problem; provenance unaudited. Related human work by Belotto da Silva and Spicer posted Dec 17."
   },
   {
     "id": "deepmind-formal-papers",
@@ -335,7 +336,7 @@
   },
   {
     "id": "grh-dirichlet",
-    "title": "Generalized Riemann Hypothesis for Dirichlet L-functions",
+    "title": "Riemann Hypothesis and GRH for Dirichlet L-functions",
     "category": "DISCOVERY",
     "field": "Number theory",
     "organizations": [
@@ -350,14 +351,17 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "ANNOUNCED",
-    "formal_verification": "FORMALLY_VERIFIED",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "HUMAN_AI_COLLABORATION",
     "publication_date": "2026-11-20",
     "sources": [
-      "https://github.com/lsernau/grh-lean"
+      "https://github.com/lsernau/grh-lean",
+      "https://alpo.ge/remark.pdf",
+      "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "https://math.mit.edu/~drew/grh/"
     ],
-    "notes": "17.4M lines, reduced to 76K/300K; verified by Lean FRO."
+    "notes": "17.4M lines, reduced to 76K/300K; confirmed by the Lean FRO and Mathlib Initiative, and rechecked by Sutherland (MIT)."
   },
   {
     "id": "eth-false",
@@ -562,14 +566,16 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
+    "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "HUMAN_AI_COLLABORATION",
     "publication_date": "2026-08-23",
     "sources": [
-      "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
+      "https://alpo.ge/s6.pdf",
+      "https://github.com/plby/HopfProblem",
+      "https://arxiv.org/abs/2609.38442"
     ],
-    "notes": "100-page claimed positive solution; third-party Lean formalizations by Cureton and Alexeev."
+    "notes": "100-page claimed positive solution; third-party Lean formalization by Alexeev; independent exposition by Engel."
   },
   {
     "id": "caratheodory-counterexample",
@@ -592,9 +598,10 @@
     "autonomy": "HUMAN_AI_COLLABORATION",
     "publication_date": "2026-08-19",
     "sources": [
+      "https://arxiv.org/abs/2610.34036",
       "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
     ],
-    "notes": "Explicit C-infinity counterexample."
+    "notes": "Explicit C-infinity counterexample; Ando and Umehara give a simpler independent construction."
   },
   {
     "id": "alpoge-buckmaster-navier-stokes",
@@ -610,18 +617,21 @@
     ],
     "human_contributors": [
       "Levent Alpoge",
-      "Tristan Buckmaster"
+      "Tristan Buckmaster",
+      "Matei P. Coiculescu"
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
+    "formal_verification": "PARTIAL",
     "proof_assistant": "Lean",
     "autonomy": "HUMAN_AI_COLLABORATION",
     "publication_date": "2026-08-15",
     "sources": [
+      "https://github.com/tristanbuckmaster/navier-stokes",
+      "https://arxiv.org/abs/2611.26772",
       "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
     ],
-    "notes": "Forced Euler blow-up (Aug 15); unforced finite-time blow-up preprint released Nov 20, 2026 with a companion Euler paper."
+    "notes": "Euler blow-up announced Aug 15; unforced Navier-Stokes preprint and Lean released Nov 20; Euler paper with Coiculescu on arXiv Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate."
   },
   {
     "id": "hadamard-matrices",
@@ -645,9 +655,10 @@
     "autonomy": "AI_LED",
     "publication_date": "2026-08-12",
     "sources": [
+      "https://arxiv.org/abs/2610.27175",
       "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
     ],
-    "notes": "Computer-verified constructions."
+    "notes": "Computer-verified constructions; independently verified and analyzed by Egan, Kotsireas, London, and O Cathain (no proof assistant)."
   },
   {
     "id": "riemann-zeta-bound",
@@ -661,6 +672,8 @@
       "Claude"
     ],
     "human_contributors": [
+      "Levent Alpoge",
+      "Ralph Furman",
       "Jarred Sumner"
     ],
     "contribution": "IMPROVED_BOUND",
@@ -670,10 +683,11 @@
     "autonomy": "AI_LED",
     "publication_date": "2026-08-10",
     "sources": [
-      "https://arxiv.org/abs/2609.02882",
-      "https://www.anthropic.com/research/riemann-zeta"
+      "https://arxiv.org/abs/2608.13637",
+      "https://www.anthropic.com/research/riemann-zeta",
+      "https://github.com/anthropics/formal-math/tree/main/zeta23"
     ],
-    "notes": "Improved the lower bound on zeros on the critical line."
+    "notes": "Improved the lower bound on zeros on the critical line. A later independent proof by Lamzouri is arXiv:2609.02882."
   },
   {
     "id": "jacobian-counterexample",
@@ -691,13 +705,16 @@
     ],
     "contribution": "COUNTEREXAMPLE",
     "publication_status": "ANNOUNCED",
-    "formal_verification": "NONE",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Isabelle",
     "autonomy": "AI_LED",
     "publication_date": "2026-07-19",
     "sources": [
+      "https://www.isa-afp.org/entries/Jacobian_Counterexample.html",
+      "https://arxiv.org/abs/2609.17795",
       "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
     ],
-    "notes": "Independently verified by other mathematicians."
+    "notes": "Independent Isabelle/HOL verification in the Archive of Formal Proofs; elementary derivation by van den Essen."
   },
   {
     "id": "tau-ceti",
