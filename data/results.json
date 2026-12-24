@@ -1,5 +1,232 @@
 [
   {
+    "id": "bsd-rank",
+    "title": "Birch and Swinnerton-Dyer rank conjecture over Q",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-19",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+      "https://math.mit.edu/~drew/openai-bsd/"
+    ],
+    "notes": "Family 386. Rank equality only; the leading coefficient is left undetermined in general."
+  },
+  {
+    "id": "sha-finiteness",
+    "title": "Finiteness of Tate-Shafarevich groups over number fields",
+    "category": "DISCOVERY",
+    "field": "Arithmetic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-19",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+      "https://math.mit.edu/~drew/openai-bsd/"
+    ],
+    "notes": "Family 386; covers all abelian varieties over number fields."
+  },
+  {
+    "id": "rh-elliptic-curves",
+    "title": "Riemann hypothesis for elliptic curves over Q and their symmetric powers",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-19",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+      "https://math.mit.edu/~drew/openai-bsd/"
+    ],
+    "notes": "Family 386. Lean covers the elliptic curve case, not higher symmetric powers."
+  },
+  {
+    "id": "tate-divisors-char-p",
+    "title": "Tate conjecture for divisors in positive characteristic",
+    "category": "DISCOVERY",
+    "field": "Arithmetic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-19",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+      "https://math.mit.edu/~drew/openai-bsd/"
+    ],
+    "notes": "Family 386. Lean covers dimension at most two over finite fields; the paper is more general."
+  },
+  {
+    "id": "beal-conjecture",
+    "title": "Beal's conjecture",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-14",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "https://math.mit.edu/~drew/beal/"
+    ],
+    "notes": "Family 385; gives a new proof of Fermat's Last Theorem. The Lean proof differs from the paper's proof."
+  },
+  {
+    "id": "erdos-mollin-walsh",
+    "title": "Erdős-Mollin-Walsh conjecture on powerful integers",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-14",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"
+    ],
+    "notes": "Family 385; no three consecutive positive integers are powerful. The small cases use a computer search."
+  },
+  {
+    "id": "openai-yang-mills",
+    "title": "Construction of four-dimensional Yang-Mills theory (no mass gap)",
+    "category": "DISCOVERY",
+    "field": "Mathematical physics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-10",
+    "sources": [
+      "https://github.com/yang-mills-group/OpenAI-YM-20261028",
+      "https://github.com/yang-mills-group/YM"
+    ],
+    "notes": "Existence part of the Millennium problem only; the mass gap and uniqueness of the limit are not claimed. Assessed by the Yang-Mills group."
+  },
+  {
+    "id": "local-smoothing",
+    "title": "Local smoothing, Kakeya, and Fourier restriction in all dimensions",
+    "category": "DISCOVERY",
+    "field": "Harmonic analysis",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-26",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
+    ],
+    "notes": "Family 079. Restriction and Bochner-Riesz bounds hold in the interior of the conjectured ranges."
+  },
+  {
+    "id": "hodge-cm-abelian",
+    "title": "Rational Hodge conjecture for CM abelian varieties",
+    "category": "DISCOVERY",
+    "field": "Algebraic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
+    ],
+    "notes": "Family 032; Lean formalization added Oct 26. The consequences for the Tate and Hodge standard conjectures are not formalized."
+  },
+  {
+    "id": "prime-gaps-186",
+    "title": "Bounded gaps between primes, bound of 186",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "GPT-6 Astra"
+    ],
+    "contribution": "IMPROVED_BOUND",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-09-03",
+    "sources": [
+      "https://github.com/openai/PrimeGaps186",
+      "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf"
+    ],
+    "notes": "Improves the bound of 240 by Stadlmann. The Lean proof is conditional on three explicit input axioms."
+  },
+  {
     "id": "erh-dedekind-zeta",
     "title": "Extended Riemann Hypothesis for Dedekind zeta functions",
     "category": "DISCOVERY",
