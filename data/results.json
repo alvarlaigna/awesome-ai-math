@@ -533,6 +533,222 @@
     "notes": "Family 381. Constructing an exotic four-sphere disproves the 4D smooth Poincare conjecture, which asserts that none exist. The Lean proof differs from the papers' arguments."
   },
   {
+    "id": "axiom-partition-parity",
+    "title": "Prescribing the parity of partition numbers",
+    "category": "FORMALIZATION",
+    "field": "Number theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Ken Ono"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_FORMALIZATION_ONLY",
+    "autonomy_basis": "Repository README",
+    "publication_date": "2026-12-15",
+    "sources": [
+      "https://arxiv.org/abs/2612.23506",
+      "https://github.com/AxiomMath/NewmanParity"
+    ],
+    "notes": "Answers a 1960 question of Newman; does not prove equidistribution of parity."
+  },
+  {
+    "id": "axiom-effective-que",
+    "title": "Effective quantum unique ergodicity for the modular surface",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Jesse Thorner"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-12-14",
+    "sources": [
+      "https://hexagonmath.org/2612.02139"
+    ],
+    "notes": "Effective rate of convergence for Hecke-Maass cusp forms; Lean formalization in progress."
+  },
+  {
+    "id": "axiom-band-matrices",
+    "title": "Quantum unique ergodicity for 1-d Gaussian band matrices",
+    "category": "FORMALIZATION",
+    "field": "Probability",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Promit Ghosal",
+      "Guillaume Remy"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_FORMALIZATION_ONLY",
+    "autonomy_basis": "arXiv abstract",
+    "publication_date": "2026-11-12",
+    "sources": [
+      "https://arxiv.org/abs/2611.15085",
+      "https://github.com/AxiomMath/BandMatrixQUE"
+    ],
+    "notes": "Confirms a Fyodorov-Mirlin prediction at the critical bandwidth for this model."
+  },
+  {
+    "id": "axiom-stack-sorting",
+    "title": "Log-concavity of stack-sorting fibers",
+    "category": "FORMALIZATION",
+    "field": "Combinatorics",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Colin Defant"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_FORMALIZATION_ONLY",
+    "autonomy_basis": "arXiv abstract",
+    "publication_date": "2026-11-11",
+    "sources": [
+      "https://arxiv.org/abs/2611.13479",
+      "https://github.com/AxiomMath/LogNarayana"
+    ],
+    "notes": "Proves log-concavity and refutes the conjecture that the descent polynomials are always real-rooted."
+  },
+  {
+    "id": "axiom-unbalanced-group",
+    "title": "Unbalanced Group Theorem, alternative proof",
+    "category": "DISCOVERY",
+    "field": "Group theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Colin Defant",
+      "Ken Ono"
+    ],
+    "contribution": "NEW_PROOF",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-27",
+    "sources": [
+      "https://hexagonmath.org/2610.00575",
+      "https://github.com/AxiomMath/CFSG"
+    ],
+    "notes": "Gives counterexamples to an assertion used in one published route; the theorem has other proofs."
+  },
+  {
+    "id": "axiom-collatz-density",
+    "title": "Explicit positive lower density for the Collatz conjecture",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Kenny Lau"
+    ],
+    "contribution": "IMPROVED_BOUND",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-10-14",
+    "sources": [
+      "https://hexagonmath.org/2610.00249",
+      "https://github.com/AxiomMath/CollatzPositiveDensity"
+    ],
+    "notes": "Quantitative refinement of a theorem of Mazur; does not prove the Collatz conjecture."
+  },
+  {
+    "id": "axiom-bachmann-van-ittersum",
+    "title": "Bachmann-van Ittersum conjecture on ternary polynomial relations",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Vasily Ilin",
+      "Ken Ono"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "publication_date": "2026-10-13",
+    "sources": [
+      "https://arxiv.org/abs/2610.19309",
+      "https://github.com/AxiomMath/TernaryPoly"
+    ],
+    "notes": "Proved over every field of characteristic zero, with a classification via cusp forms."
+  },
+  {
+    "id": "axiom-quasi-rh-dedekind",
+    "title": "Zero-free region Re(s) > 31/32 for Dedekind zeta functions",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "human_contributors": [
+      "Dean Cureton",
+      "Jesse Thorner"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "autonomy_basis": "Repository README",
+    "publication_date": "2026-10-12",
+    "sources": [
+      "https://hexagonmath.org/2610.00200v1",
+      "https://github.com/AxiomMath/DedekindZetaZeroFree"
+    ],
+    "notes": "Uniform over all number fields; the bound is weaker than the December ERH results."
+  },
+  {
     "id": "axiom-erh-totally-real",
     "title": "Extended Riemann Hypothesis for totally real and CM fields",
     "category": "DISCOVERY",
