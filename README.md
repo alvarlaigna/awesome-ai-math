@@ -86,6 +86,8 @@ Claude is used for both formalization (machine-checking existing proofs) and nov
 | [Riemann zeta zero bound 41.6% to 67.2%](https://www.anthropic.com/research/riemann-zeta) | 2026-08-10 | Alpöge, Furman, Sumner / Claude | Lean-verified, [arXiv:2608.13637](https://arxiv.org/abs/2608.13637) |
 | [Jacobian conjecture counterexample (dim 3)](https://x.com/__alpoge__/status/2079028340955197566) | 2026-07-19 | Alpöge / Claude Fable 5 | Independent [Isabelle proof](https://www.isa-afp.org/entries/Jacobian_Counterexample.html) |
 
+Note: Buckmaster describes the Navier-Stokes and Euler work with Alpöge as a personal collaboration without employer involvement ([statement](https://cims.nyu.edu/~tristanb/statement.pdf)). It is listed here because Alpöge works at Anthropic and Claude was used.
+
 Repositories: [`anthropics/fermats-last-theorem`](https://github.com/anthropics/fermats-last-theorem), [`anthropics/formal-math`](https://github.com/anthropics/formal-math), [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean), [`rh-lean-roadmap/rh-lean-roadmap`](https://github.com/rh-lean-roadmap/rh-lean-roadmap)
 
 Key figure: [Levent Alpöge](https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge) (Anthropic since 2024), credited with GRH, FLT, Jacobian, Hadamard, Hopf, Carathéodory, and Navier-Stokes (with Tristan Buckmaster).
