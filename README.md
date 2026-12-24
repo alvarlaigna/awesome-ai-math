@@ -12,7 +12,7 @@ See [`METHODOLOGY.md`](METHODOLOGY.md) for how results are classified and [`CORR
 
 Live searchable index: https://alvarlaigna.github.io/awesome-ai-math/
 
-The complete, machine-readable dataset (69 results) lives in [`data/results.json`](data/results.json). This README is a curated summary.
+The complete, machine-readable dataset (74 results) lives in [`data/results.json`](data/results.json). This README is a curated summary.
 
 ## Contents
 
@@ -56,6 +56,7 @@ The complete, machine-readable dataset (69 results) lives in [`data/results.json
 | Local smoothing, Kakeya, and Fourier restriction | 2026-10-26 | [paper](https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf) |
 | ETH is false | 2026-10-26 | [paper](https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf) |
 | Rational Hodge conjecture for CM abelian varieties | 2026-10-06 | [paper](https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf) |
+| Quasi-Riemann hypothesis, zero-free region Re(s) > 7/8 | 2026-10-06 | [paper](https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf) |
 | Zero-free region Re(s) > 11/12 for the zeta function | 2026-10-05 | [paper](https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf) |
 | Navier-Stokes (Millennium Prize) | 2026-09-08 | [announcement](https://openai.com/index/navier-stokes-solution/), [Lean repo](https://github.com/openai/NavierStokesAndEuler) |
 | Bounded gaps between primes, bound of 186 | 2026-09-03 | [Lean repo](https://github.com/openai/PrimeGaps186), [paper](https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf) |
@@ -70,6 +71,10 @@ Claude is used for both formalization (machine-checking existing proofs) and nov
 | Result | Date | Lead / Model | Verification |
 |---|---|---|---|
 | [abc, Vojta, Zilber-Pink, and ERH (41 statements)](https://github.com/AndrewVSutherland/alpoge-anon-claude) | 2026-12-07 | Alpöge, anonymous colleague / Claude | Lean proofs released Dec 12, [rechecked](https://math.mit.edu/~drew/alpoge-anon-claude/) |
+| [Exotic four-sphere, second construction](https://github.com/manolesc/ExoticFourSphere) | 2026-12-06 | Alpöge / Claude | Lean-verified, [rechecked](https://math.mit.edu/~drew/exotic4sphere/) |
+| [Invariant subspace problem, counterexample](https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces) | 2026-12-02 | Claude | Lean-verified |
+| [Four papers on lattice problems](https://github.com/anthropics/formal-math/tree/main/lattices) | 2026-11-30 | Claude | Lean-verified |
+| [VP ≠ VNP over every field](https://github.com/anthropics/formal-math/tree/main/vp-vnp) | 2026-11-23 | Claude | Lean-verified |
 | [Riemann Hypothesis and GRH for Dirichlet L-functions](https://github.com/lsernau/grh-lean) | 2026-11-20 | Levent Alpöge / Claude | Confirmed by [Lean FRO and Mathlib Initiative](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) |
 | [SU(2) Yang-Mills continuum limit (no mass gap)](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment) | 2026-11-20 | Sussman, Alpöge / Claude + Codex | Lean-verified, one observable |
 | [3-SAT in time 2^o(n), refuting ETH](https://github.com/anthropics/formal-math/tree/main/eth) | 2026-10-27 | Claude | Lean-verified |

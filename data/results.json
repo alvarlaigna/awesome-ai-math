@@ -385,6 +385,100 @@
     "notes": "Family 382."
   },
   {
+    "id": "anthropic-exotic-four-sphere",
+    "title": "Exotic four-sphere, second construction",
+    "category": "DISCOVERY",
+    "field": "Topology",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "human_contributors": [
+      "Levent Alpoge"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-06",
+    "sources": [
+      "https://github.com/manolesc/ExoticFourSphere",
+      "https://math.mit.edu/~drew/exotic4sphere/"
+    ],
+    "notes": "Different construction from OpenAI's. Posted by a group of topologists, who state that they do not yet claim to understand the documents."
+  },
+  {
+    "id": "anthropic-invariant-subspace",
+    "title": "Counterexample to the invariant subspace problem on Hilbert space",
+    "category": "DISCOVERY",
+    "field": "Functional analysis",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported; researchers read and confirmed the argument",
+    "publication_date": "2026-12-02",
+    "sources": [
+      "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+    ],
+    "notes": "Bounded operator on l^2 with no non-trivial closed invariant subspace. The paper credits inspiration from an OpenAI construction."
+  },
+  {
+    "id": "anthropic-lattices",
+    "title": "Four papers on lattice problems and lattice-based cryptography",
+    "category": "DISCOVERY",
+    "field": "Cryptography",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "ALGORITHMIC_DISCOVERY",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-30",
+    "sources": [
+      "https://github.com/anthropics/formal-math/tree/main/lattices"
+    ],
+    "notes": "Includes quasi-polynomial quantum algorithms for integral and module lattices; not practical for ML-KEM or ML-DSA parameters."
+  },
+  {
+    "id": "anthropic-vp-vnp",
+    "title": "VP differs from VNP over every field",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-11-23",
+    "sources": [
+      "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
+    ],
+    "notes": "Released the same day as OpenAI's result. The authors state that no human mathematician has checked the proof."
+  },
+  {
     "id": "anthropic-yang-mills-su2",
     "title": "SU(2) Yang-Mills continuum limit in four dimensions (no mass gap)",
     "category": "DISCOVERY",
@@ -910,6 +1004,28 @@
       "https://axiommath.ai/research/the-enormous-theorem-formalized/"
     ],
     "notes": "43.1M lines, no sorry placeholders."
+  },
+  {
+    "id": "quasi-rh-7-8",
+    "title": "Quasi-Riemann hypothesis, zero-free region Re(s) > 7/8",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf"
+    ],
+    "notes": "Family 003; covers all Dirichlet L-functions. Main result of the family, stronger than the alternate 11/12 proof."
   },
   {
     "id": "re-s-11-12",
