@@ -38,7 +38,8 @@ def group_by_org(results):
 def render(results, orgs):
     grouped = group_by_org(results)
     lines = []
-    for org_name in ORG_ORDER:
+    # Orgs missing from ORG_ORDER are appended alphabetically, never dropped.
+    for org_name in ORG_ORDER + sorted(set(grouped) - set(ORG_ORDER)):
         entries = grouped.get(org_name, [])
         if not entries:
             continue
