@@ -1246,13 +1246,13 @@
     "formal_verification": "PARTIAL",
     "proof_assistant": "Lean",
     "autonomy": "HUMAN_AI_COLLABORATION",
-    "publication_date": "2026-08-15",
+    "publication_date": "2026-09-08",
     "sources": [
       "https://github.com/tristanbuckmaster/navier-stokes",
       "https://arxiv.org/abs/2611.26772",
-      "https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge"
+      "https://cims.nyu.edu/~tristanb/statement.pdf"
     ],
-    "notes": "Forced Euler blow-up obtained Aug 15; unforced Navier-Stokes preprint and Lean released Nov 20; Euler paper with Coiculescu on arXiv Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate."
+    "notes": "Forced blow-up for porous media, Boussinesq, and Euler made public Sep 8 (Boussinesq and Euler obtained Aug 15); unforced Navier-Stokes preprint and Lean Nov 20; Euler paper with Coiculescu Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate. Buckmaster describes the work as a personal collaboration without employer involvement."
   },
   {
     "id": "hadamard-matrices",

@@ -78,10 +78,10 @@ Claude is used for both formalization (machine-checking existing proofs) and nov
 | [Riemann Hypothesis and GRH for Dirichlet L-functions](https://github.com/lsernau/grh-lean) | 2026-11-20 | Levent Alpöge / Claude | Confirmed by [Lean FRO and Mathlib Initiative](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) |
 | [SU(2) Yang-Mills continuum limit (no mass gap)](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment) | 2026-11-20 | Sussman, Alpöge / Claude + Codex | Lean-verified, one observable |
 | [3-SAT in time 2^o(n), refuting ETH](https://github.com/anthropics/formal-math/tree/main/eth) | 2026-10-27 | Claude | Lean-verified |
+| [Navier-Stokes](https://github.com/tristanbuckmaster/navier-stokes) and [3D Euler](https://arxiv.org/abs/2611.26772) blow-up | 2026-09-08 | Alpöge, Buckmaster / Claude + Codex | Lean, except the numerical certificate |
 | [Fermat's Last Theorem, formalized](https://www.anthropic.com/research/formalizing-fermats-last-theorem) | 2026-09-04 | Tianyi Peng / Claude | 13M lines of Lean |
 | [Hopf's problem (complex structure on S6)](https://alpo.ge/s6.pdf) | 2026-08-23 | Alpöge / Claude | Third-party [Lean proof](https://github.com/plby/HopfProblem) |
 | [Carathéodory conjecture counterexample](https://x.com/__alpoge__/status/2089971359921156203) | 2026-08-19 | Alpöge, John-Paul Smith / Claude | Explicit counterexample, [simpler construction](https://arxiv.org/abs/2610.34036) |
-| [Navier-Stokes](https://github.com/tristanbuckmaster/navier-stokes) and [3D Euler](https://arxiv.org/abs/2611.26772) blow-up | 2026-08-15 | Alpöge, Buckmaster / Claude + Codex | Lean, except the numerical certificate |
 | [Hadamard matrices (12 new orders below 2000)](https://x.com/__alpoge__/status/2087504785952182273) | 2026-08-12 | Alpöge, Voinov, Reynolds-Haertle / Claude | Computer-verified, [independent check](https://arxiv.org/abs/2610.27175) |
 | [Riemann zeta zero bound 41.6% to 67.2%](https://www.anthropic.com/research/riemann-zeta) | 2026-08-10 | Alpöge, Furman, Sumner / Claude | Lean-verified, [arXiv:2608.13637](https://arxiv.org/abs/2608.13637) |
 | [Jacobian conjecture counterexample (dim 3)](https://x.com/__alpoge__/status/2079028340955197566) | 2026-07-19 | Alpöge / Claude Fable 5 | Independent [Isabelle proof](https://www.isa-afp.org/entries/Jacobian_Counterexample.html) |
