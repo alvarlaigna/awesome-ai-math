@@ -15,6 +15,8 @@ One listed result, the resolution of singularities, has no documented AI origin.
 
 Note on categories: the dataset also carries `BENCHMARK` and `INFRASTRUCTURE` entries (for example, IMO results and theorem-proving systems). These are context, not discoveries. The core index is the `DISCOVERY` and `FORMALIZATION` entries; benchmarks and infrastructure are kept for completeness and are marked as such.
 
+Records are not a count of distinct discoveries. Independent solutions of the same problem and alternative proofs have their own records, and one record can cover a study with several results.
+
 ## Verification dimensions
 
 Each result is assessed along four independent dimensions. A single label such as "verified" is not enough, because publication, formalization, novelty, and autonomy are separate questions.
@@ -31,11 +33,17 @@ Papers by other people never change this status. An independent exposition of an
 
 ### Formal verification
 
-- `NONE` - no machine-checked proof
+- `NONE` - no proof in a general-purpose proof assistant
 - `STATEMENT_ONLY` - the statement is formalized, the proof is not
 - `PARTIAL` - part of the result is machine-checked, or the proof assumes other mathematical results
 - `FORMALLY_VERIFIED` - a proof assistant checks the full proof
 - `INDEPENDENTLY_RECHECKED` - the full proof was also checked by a second, independent group
+
+Other kinds of machine checking do not count here, but the notes mention them: exhaustive computer searches, interval arithmetic, and the symbolic engines of AlphaGeometry. `NONE` therefore does not mean unchecked.
+
+A collection is `PARTIAL` if any part of it is not fully formalized. If a record is about an alternative proof, `PARTIAL` can also mean that the statement is formalized through a different argument; the notes then say so.
+
+An independent recheck covers the formal statements that were checked. Where the paper or the authors' own formalization goes further, the notes name the part that was not rechecked.
 
 The field `verification_scope` says how much of the result named in the title is covered:
 
@@ -72,8 +80,9 @@ Notes list parts of a paper that go beyond the title and are not formalized. Non
 
 - `organizations` lists the lab that released the result. For work by individuals, it lists the lab that employs an author or whose system was central, and the notes say if the work was personal.
 - `systems` lists AI systems, not organizations.
-- `publication_date` is the first public release by the authors, not the date of a later version or journal issue.
+- `publication_date` is the first public release by the authors, not the date of a later version or journal issue. If the authors date the release themselves, that date is used. Otherwise it is the UTC date of the first public post or of arXiv version 1.
 - `autonomy_basis` says who reported the division of labor. It is almost always the authors.
+- If a record covers papers with different levels of autonomy, it gets the least autonomous level that applies to a main part of the work, and `autonomy_basis` says that it varies.
 
 ## Important distinction
 

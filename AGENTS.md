@@ -12,9 +12,10 @@ Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) workin
 2. Never fabricate. Do not invent a paper, arXiv ID, DOI, date, or result. If you cannot find a real source, do not add the entry. Report that you could not verify it.
 3. Confirm it is research mathematics (an open problem or a significant formalization), not a benchmark or competition score.
 4. Add one entry to [`data/results.json`](data/results.json), matching the schema in [`data/schema.json`](data/schema.json), then regenerate the README tables with `python3 scripts/generate_readme.py`. Do not edit text between `begin:` and `end:` markers by hand.
-5. Link the canonical source (arXiv abs page, Nature DOI, or the official GitHub repo), not a secondary blog. Give each reference a `type` and a `role`, and copy its URL to `sources`. References with a DOI also need the registered `title`.
-6. Mark verification status honestly using the four dimensions in [`METHODOLOGY.md`](METHODOLOGY.md): publication, formal verification, mathematical contribution, and human involvement.
-7. Update the Comparison table only if the change moves a dimension.
+5. Use the date rule in [`METHODOLOGY.md`](METHODOLOGY.md): the authors' own release date, otherwise the UTC date of the first post or of arXiv version 1. Read the arXiv date from the submission history, not from a search result.
+6. Link the canonical source (arXiv abs page, Nature DOI, or the official GitHub repo), not a secondary blog. Give each reference a `type` and a `role`, and copy its URL to `sources`. References with a DOI also need the registered `title`. Every arXiv ID in the notes needs its own reference.
+7. Mark verification status honestly using the four dimensions in [`METHODOLOGY.md`](METHODOLOGY.md): publication, formal verification, mathematical contribution, and human involvement.
+8. Update the Comparison table only if the change moves a dimension.
 
 ## Rules
 
