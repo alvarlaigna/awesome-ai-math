@@ -463,7 +463,7 @@
         "role": "INDEPENDENT_VERIFICATION"
       }
     ],
-    "notes": "Family 383."
+    "notes": "Family 383. Comparator first rejected one challenge file; OpenAI adjusted that file, not the proof, and every check then passed."
   },
   {
     "id": "vojta-bombieri-lang",
@@ -508,7 +508,7 @@
         "role": "INDEPENDENT_VERIFICATION"
       }
     ],
-    "notes": "Family 383."
+    "notes": "Family 383. Comparator first rejected the challenge files; OpenAI adjusted three of them without changing statements or proofs, and every check then passed."
   },
   {
     "id": "zilber-pink",
@@ -598,7 +598,7 @@
         "role": "INDEPENDENT_VERIFICATION"
       }
     ],
-    "notes": "Family 382; complex and p-adic forms. One full replay with Lean's own kernel ran out of memory; all other checks by Sutherland passed."
+    "notes": "Family 382. Sutherland's recheck covers the complex conjecture; the p-adic form is formalized by OpenAI only. One full replay with Lean's own kernel ran out of memory; all other checks passed."
   },
   {
     "id": "mumford-tate",
@@ -852,7 +852,7 @@
         "role": "SUPPORTING_EVIDENCE"
       }
     ],
-    "notes": "25k to 28k AI-generated Lean formalizations of published papers; uses megatheorem axioms for unproved background."
+    "notes": "About 25,000 AI-generated formalizations of published papers at release; uses megatheorem axioms for unproved background."
   },
   {
     "id": "exotic-four-spheres",
@@ -1172,7 +1172,7 @@
         "role": "FORMAL_PROOF"
       }
     ],
-    "notes": "Algebraic analogue of P vs NP. First released Nov 23; subsumed by the Nov 24 paper. Explicit lower bounds are not formalized."
+    "notes": "Algebraic analogue of P vs NP. First released Nov 23; subsumed by the Nov 24 paper. The paper's explicit lower bound for the n x n grid is not formalized."
   },
   {
     "id": "anthropic-yang-mills-su2",
@@ -1295,7 +1295,7 @@
     "proof_assistant": "Lean",
     "autonomy": "AI_FORMALIZATION_ONLY",
     "autonomy_basis": "arXiv abstract",
-    "publication_date": "2026-11-12",
+    "publication_date": "2026-11-11",
     "sources": [
       "https://arxiv.org/abs/2611.15085",
       "https://github.com/AxiomMath/BandMatrixQUE"
@@ -1320,7 +1320,7 @@
   },
   {
     "id": "axiom-stack-sorting",
-    "title": "Log-concavity of stack-sorting fibers",
+    "title": "Log-concavity and failure of real-rootedness in stack-sorting fibers",
     "category": "FORMALIZATION",
     "field": "Combinatorics",
     "organizations": [
@@ -1332,14 +1332,14 @@
     "human_contributors": [
       "Colin Defant"
     ],
-    "contribution": "COUNTEREXAMPLE",
+    "contribution": "MIXED",
     "publication_status": "PREPRINT",
     "formal_verification": "PARTIAL",
     "verification_scope": "CONDITIONAL",
     "proof_assistant": "Lean",
     "autonomy": "AI_FORMALIZATION_ONLY",
     "autonomy_basis": "arXiv abstract",
-    "publication_date": "2026-11-11",
+    "publication_date": "2026-11-10",
     "sources": [
       "https://arxiv.org/abs/2611.13479",
       "https://github.com/AxiomMath/LogNarayana"
@@ -1360,7 +1360,7 @@
         "role": "FORMAL_PROOF"
       }
     ],
-    "notes": "The Lean proof of log-concavity assumes published results of Brändén and Huh. The counterexample to real-rootedness of the descent polynomials is unconditional."
+    "notes": "The Lean proof of log-concavity assumes published results of Brändén and Huh. The counterexample to real-rootedness, added in v2 on December 9, is unconditional."
   },
   {
     "id": "openai-yang-mills",
@@ -1398,7 +1398,7 @@
         "role": "INDEPENDENT_VERIFICATION"
       }
     ],
-    "notes": "Existence part of the Millennium problem only; the mass gap and uniqueness of the limit are not claimed. The Yang-Mills group ran its own builds and checks of the Lean code."
+    "notes": "Existence only; no mass gap or uniqueness is claimed. The Yang-Mills group found OpenAI's first formal statement slightly too weak; the code later passed the group's own stronger tests. See CORRECTIONS.md."
   },
   {
     "id": "anthropic-eth-3sat",
@@ -1802,7 +1802,7 @@
   },
   {
     "id": "re-s-11-12",
-    "title": "Zero-free region Re(s) > 11/12 for the zeta function",
+    "title": "Zero-free region Re(s) > 11/12 for the zeta function, alternative proof",
     "category": "DISCOVERY",
     "field": "Number theory",
     "organizations": [
@@ -1836,7 +1836,7 @@
         "role": "FORMAL_PROOF"
       }
     ],
-    "notes": "Alternate proof in family 003, edited by humans for readability. The bound follows from the 7/8 result, which is formalized; this proof itself is not."
+    "notes": "Second proof in family 003, edited by humans for readability. The statement follows from the formalized 7/8 result; this argument itself is not formalized."
   },
   {
     "id": "meta-muse-spark",
@@ -2029,7 +2029,7 @@
         "role": "ORIGINAL_ANNOUNCEMENT"
       }
     ],
-    "notes": "Forced blow-up for porous media, Boussinesq, and Euler made public Sep 8 (Boussinesq and Euler obtained Aug 15); unforced Navier-Stokes preprint and Lean Nov 20; Euler paper with Coiculescu Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate. Buckmaster describes the work as a personal collaboration without employer involvement."
+    "notes": "Forced blow-up for porous media, Boussinesq, and Euler made public Sep 8 (Boussinesq and Euler obtained Aug 15); unforced Navier-Stokes preprint and Lean Nov 20; Euler paper with Coiculescu Nov 19. The Lean proof does not cover the interval-arithmetic check of the certificate. Buckmaster describes the work as a personal collaboration without employer involvement."
   },
   {
     "id": "nilradical-kourovka",
@@ -2044,8 +2044,8 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "ANNOUNCED",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "verification_scope": "FULL",
+    "formal_verification": "PARTIAL",
+    "verification_scope": "PARTIAL",
     "proof_assistant": "Lean",
     "autonomy": "AI_AUTONOMOUS",
     "publication_date": "2026-09-07",
@@ -2060,7 +2060,7 @@
         "role": "FORMAL_PROOF"
       }
     ],
-    "notes": "Standalone Lean projects, 100 of them added in December 2026. The result for Problem 21.35 is conditional, and the audits are run by the project itself."
+    "notes": "Standalone Lean projects, 100 of them added in December 2026. The project names one exception to its full proofs: Problem 21.35 assumes two published theorems. The audits are run by the project itself."
   },
   {
     "id": "flt-formalization",
@@ -2132,7 +2132,8 @@
     "publication_date": "2026-09-03",
     "sources": [
       "https://github.com/openai/PrimeGaps186",
-      "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf"
+      "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf",
+      "https://openai.com/blog/gpt-6-astra/"
     ],
     "references": [
       {
@@ -2146,6 +2147,12 @@
         "url": "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf",
         "type": "PREPRINT",
         "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "model announcement",
+        "url": "https://openai.com/blog/gpt-6-astra/",
+        "type": "ANNOUNCEMENT",
+        "role": "SUPPORTING_EVIDENCE"
       }
     ],
     "notes": "Improves the bound of 240 by Stadlmann. The Lean proof is conditional on three explicit input axioms."
@@ -2290,7 +2297,7 @@
         "role": "ORIGINAL_ANNOUNCEMENT"
       }
     ],
-    "notes": "Computer-verified constructions; independently verified and analyzed by Egan, Kotsireas, London, and Ó Catháin (no proof assistant)."
+    "notes": "Computer-verified constructions; independently verified and analyzed by Egan, Kotsireas, London, and Ó Catháin (no proof assistant). The general conjecture remains open."
   },
   {
     "id": "riemann-zeta-bound",
@@ -2318,7 +2325,8 @@
     "sources": [
       "https://arxiv.org/abs/2608.13637",
       "https://www.anthropic.com/research/riemann-zeta",
-      "https://github.com/anthropics/formal-math/tree/main/zeta23"
+      "https://github.com/anthropics/formal-math/tree/main/zeta23",
+      "https://arxiv.org/abs/2609.02882"
     ],
     "references": [
       {
@@ -2340,9 +2348,17 @@
         "url": "https://github.com/anthropics/formal-math/tree/main/zeta23",
         "type": "REPOSITORY",
         "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "different proof by Lamzouri, arXiv:2609.02882",
+        "url": "https://arxiv.org/abs/2609.02882",
+        "type": "PREPRINT",
+        "role": "RELATED_WORK",
+        "doi": "10.48550/arXiv.2609.02882",
+        "title": "A new proof that more than $2/3$ of the zeros of the Riemann zeta function are simple and on the critical line"
       }
     ],
-    "notes": "Improved the lower bound on zeros on the critical line. Lamzouri gives a different proof in arXiv:2609.02882."
+    "notes": "Improved the lower bound on zeros on the critical line. Lamzouri later gave a different proof."
   },
   {
     "id": "jacobian-counterexample",
@@ -2364,7 +2380,7 @@
     "verification_scope": "FULL",
     "proof_assistant": "Isabelle",
     "autonomy": "AI_LED",
-    "publication_date": "2026-07-19",
+    "publication_date": "2026-07-20",
     "sources": [
       "https://www.isa-afp.org/entries/Jacobian_Counterexample.html",
       "https://arxiv.org/abs/2609.17795",
@@ -2410,7 +2426,8 @@
     "formal_verification": "FORMALLY_VERIFIED",
     "verification_scope": "FULL",
     "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Repository README; AI writes the library, humans own the roadmap",
     "publication_date": "2026-06-01",
     "sources": [
       "https://github.com/TauCetiProject/TauCeti"
@@ -2444,7 +2461,8 @@
     "autonomy": "AI_AUTONOMOUS",
     "publication_date": "2026-05-27",
     "sources": [
-      "https://arxiv.org/abs/2605.29955"
+      "https://arxiv.org/abs/2605.29955",
+      "https://ai.meta.com/research/publications/autoformbot-formalizing-mathematics-at-scale/"
     ],
     "references": [
       {
@@ -2454,6 +2472,12 @@
         "role": "PRIMARY_RESEARCH",
         "doi": "10.48550/arXiv.2605.29955",
         "title": "Formalizing Mathematics at Scale"
+      },
+      {
+        "label": "publication page",
+        "url": "https://ai.meta.com/research/publications/autoformbot-formalizing-mathematics-at-scale/",
+        "type": "ANNOUNCEMENT",
+        "role": "ORIGINAL_ANNOUNCEMENT"
       }
     ],
     "notes": "Atlas is a machine-checked Lean 4 library of 45,000+ declarations autoformalized from 26 textbooks."
@@ -2640,18 +2664,21 @@
       "Aletheia",
       "Gemini Deep Think"
     ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "contribution": "MIXED",
     "publication_status": "PREPRINT",
     "formal_verification": "NONE",
-    "autonomy": "AI_AUTONOMOUS",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "autonomy_basis": "Author-reported; ranges from autonomous to interactive, by paper",
     "publication_date": "2026-02-10",
     "sources": [
       "https://arxiv.org/abs/2602.10177",
-      "https://arxiv.org/abs/2602.03837"
+      "https://arxiv.org/abs/2602.03837",
+      "https://arxiv.org/abs/2601.23245",
+      "https://arxiv.org/abs/2602.02450"
     ],
     "references": [
       {
-        "label": "arXiv:2602.10177",
+        "label": "agent paper, arXiv:2602.10177",
         "url": "https://arxiv.org/abs/2602.10177",
         "type": "PREPRINT",
         "role": "PRIMARY_RESEARCH",
@@ -2659,15 +2686,31 @@
         "title": "Towards Autonomous Mathematics Research"
       },
       {
-        "label": "arXiv:2602.03837",
+        "label": "case studies, arXiv:2602.03837",
         "url": "https://arxiv.org/abs/2602.03837",
         "type": "PREPRINT",
         "role": "PRIMARY_RESEARCH",
         "doi": "10.48550/arXiv.2602.03837",
         "title": "Accelerating Scientific Research with Gemini: Case Studies and Common Techniques"
+      },
+      {
+        "label": "eigenweights, arXiv:2601.23245",
+        "url": "https://arxiv.org/abs/2601.23245",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH",
+        "doi": "10.48550/arXiv.2601.23245",
+        "title": "Eigenweights for arithmetic Hirzebruch Proportionality"
+      },
+      {
+        "label": "independence polynomials, arXiv:2602.02450",
+        "url": "https://arxiv.org/abs/2602.02450",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH",
+        "doi": "10.48550/arXiv.2602.02450",
+        "title": "Lower bounds for multivariate independence polynomials and their generalisations"
       }
     ],
-    "notes": "Umbrella agent paper, eigenweights (2601.23245), independence polynomials (2602.02450), and an 18-problem study disproving a 2015 conjecture."
+    "notes": "The authors report the eigenweights paper as autonomous, the independence polynomials paper as collaborative, and the case studies as mostly interactive work with researchers. The Erdős survey is listed separately."
   },
   {
     "id": "fel-conjecture",
@@ -2746,12 +2789,12 @@
     "autonomy_basis": "Author-reported; human expert evaluation",
     "publication_date": "2026-01-29",
     "sources": [
-      "https://arxiv.org/abs/2601.22401"
+      "https://arxiv.org/abs/2601.22401v3"
     ],
     "references": [
       {
-        "label": "arXiv:2601.22401",
-        "url": "https://arxiv.org/abs/2601.22401",
+        "label": "arXiv:2601.22401v3",
+        "url": "https://arxiv.org/abs/2601.22401v3",
         "type": "PREPRINT",
         "role": "PRIMARY_RESEARCH",
         "doi": "10.48550/arXiv.2601.22401",
@@ -2798,7 +2841,7 @@
         "title": "Resolution of Erdős Problem #728: a writeup of Aristotle's Lean proof"
       }
     ],
-    "notes": "GPT-5.2 Pro and Aristotle, operated by Barreto, produced the Lean proof; Sothanaphan translated it into a paper."
+    "notes": "GPT-5.2 Pro and Aristotle, operated by Barreto, produced the final Lean proof on January 6; Sothanaphan translated it into the paper dated here."
   },
   {
     "id": "harmonic-erdos-124",
@@ -2811,15 +2854,19 @@
     "systems": [
       "Aristotle"
     ],
+    "human_contributors": [
+      "Boris Alexeev"
+    ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "ANNOUNCED",
     "formal_verification": "FORMALLY_VERIFIED",
     "verification_scope": "FULL",
     "proof_assistant": "Lean",
     "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2025-12-01",
+    "publication_date": "2025-11-29",
     "sources": [
-      "https://www.erdosproblems.com/124"
+      "https://www.erdosproblems.com/124",
+      "https://www.erdosproblems.com/forum/thread/124"
     ],
     "references": [
       {
@@ -2827,6 +2874,12 @@
         "url": "https://www.erdosproblems.com/124",
         "type": "ARCHIVE",
         "role": "SUPPORTING_EVIDENCE"
+      },
+      {
+        "label": "announcement",
+        "url": "https://www.erdosproblems.com/forum/thread/124",
+        "type": "ANNOUNCEMENT",
+        "role": "ORIGINAL_ANNOUNCEMENT"
       }
     ],
     "notes": "Kernel-verified proof of the first of two questions. The problem page lists the problem as open and notes ambiguity about the intended statement."
@@ -2940,7 +2993,7 @@
         "role": "ORIGINAL_ANNOUNCEMENT"
       }
     ],
-    "notes": "AlphaProof solved three problems with Lean proofs; AlphaGeometry 2 solved the geometry problem with its own symbolic engine."
+    "notes": "AlphaProof solved three problems with Lean proofs; AlphaGeometry 2 solved the geometry problem with its own symbolic engine. The problems were translated into formal language by hand."
   },
   {
     "id": "deepseek-prover-v1",
@@ -3034,7 +3087,7 @@
         "title": "Solving olympiad geometry without human demonstrations"
       }
     ],
-    "notes": "Proofs are generated and checked by a symbolic geometry engine, not by a proof assistant."
+    "notes": "Proofs come from a symbolic geometry engine. No general-purpose proof assistant is involved, hence no formal verification status."
   },
   {
     "id": "funsearch",

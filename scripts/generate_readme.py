@@ -49,9 +49,8 @@ def credit(result, with_organizations):
 
 def reference(ref):
     link = f"[{ref['label']}]({ref['url']})"
-    if "doi" in ref:
-        link += f" ([DOI](https://doi.org/{ref['doi']}))"
-    return link
+    doi_url = f"https://doi.org/{ref['doi']}" if "doi" in ref else ref["url"]
+    return link if doi_url == ref["url"] else f"{link} ([DOI]({doi_url}))"
 
 
 def table(results, with_organizations=False):

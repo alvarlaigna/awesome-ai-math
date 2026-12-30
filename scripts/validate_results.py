@@ -74,8 +74,14 @@ def check_result(item, organizations):
         date.fromisoformat(item.get("publication_date", ""))
     except ValueError:
         yield "publication_date is not a calendar date"
-    if item.get("sources") != [r.get("url") for r in refs]:
+    urls = [r.get("url", "") for r in refs]
+    if item.get("sources") != urls:
         yield "sources must list the reference URLs in the same order"
+    if len(set(urls)) != len(urls):
+        yield "the same URL is listed twice"
+    for arxiv in re.findall(r"\b\d{4}\.\d{5}\b", item.get("notes", "")):
+        if not any(arxiv in url for url in urls):
+            yield f"arXiv:{arxiv} is in the notes but not in references"
 
     if formal in SCOPES and item.get("verification_scope") not in SCOPES[formal]:
         yield f"verification_scope '{item.get('verification_scope')}' does not fit {formal}"
