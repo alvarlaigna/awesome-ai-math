@@ -2,6 +2,12 @@ name: Check DOIs
 
 on:
   push:
+    branches: [main]
+    paths:
+      - "data/results.json"
+      - "scripts/check_dois.py"
+      - ".github/workflows/dois.yml"
+  pull_request:
     paths:
       - "data/results.json"
       - "scripts/check_dois.py"
