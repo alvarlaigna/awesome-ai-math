@@ -18,14 +18,28 @@ Two external audits and a follow-up review were checked against primary sources.
 - SU(2) Yang-Mills (Sussman and Alpöge) and the IMO 2024 result (Google DeepMind): changed from formally verified to partial. Lean covers one observable in the first and three of the four solved problems in the second.
 - Exponential Time Hypothesis, VP and VNP, matrix multiplication, and exotic four-spheres: the contribution type now matches across labs.
 
+### Follow-up audit, December 31, 2026
+
+A second audit covered all 75 records and was checked against primary sources again. Changes:
+
+- Kourovka Notebook (Nilradical): changed from formally verified to partial. Problem 21.35 assumes two published theorems.
+- Schanuel's conjecture (OpenAI): the independent recheck covers the complex conjecture, not the p-adic form.
+- Stack-sorting fibers (Axiom Math): the record holds a conditional theorem and an unconditional counterexample. Title and contribution type now say so.
+- Aletheia and Gemini Deep Think papers (Google DeepMind): no longer marked as autonomous as a whole. The authors describe one autonomous paper, one collaborative paper, and mostly interactive case studies.
+- Tau Ceti: changed from autonomous to AI-led, because humans own the roadmap.
+- Dates: Jacobian counterexample July 20 (UTC), Erdős #124 November 29, 2025, band matrices November 11, stack-sorting November 10, and the Euler paper by Alpöge, Buckmaster, and Coiculescu November 19.
+- Gemini Erdős survey: the link now points to version 3, where the listed counts come from.
+- Sources: [21.35 formalization](https://github.com/alunik/kourovka-lean/blob/main/docs/nilradical-21.35/README.md), [Schanuel recheck](https://math.mit.edu/~drew/schanuel/), [arXiv:2602.10177](https://arxiv.org/abs/2602.10177), [arXiv:2602.03837](https://arxiv.org/abs/2602.03837), [Erdős #124 thread](https://www.erdosproblems.com/forum/thread/124)
+
 ### Conditional formal proofs
 
-These Lean proofs are complete, but only relative to mathematical results that they assume. This list previously marked the last three as formally verified.
+These Lean proofs are complete, but only relative to mathematical results that they assume. This list previously marked the last four as formally verified.
 
 - Bounded gaps between primes (OpenAI): three explicit input axioms.
 - Extended Riemann Hypothesis for totally real and CM fields (Axiom Math): three published theorems, on the averaged Colmez and Brumer-Stark conjectures.
 - Log-concavity of stack-sorting fibers (Axiom Math): results of Brändén and Huh, among others. The counterexample in the same paper is unconditional.
 - Ghys conjecture (Zhang, Peking University): homotopy torus rigidity, proved by Hsiang and Wall in 1969.
+- Kourovka Problem 21.35 (Nilradical): Thompson's classification of minimal simple groups, and a statement on commutators in finite quasisimple groups.
 - Sources: [PrimeGaps186](https://github.com/openai/PrimeGaps186), [erh-totally-real](https://github.com/AxiomMath/erh-totally-real), [LogNarayana](https://github.com/AxiomMath/LogNarayana), [HolomorphicAnosov](https://github.com/frenzymath/HolomorphicAnosov)
 
 ### Google DeepMind, Gemini Erdős survey
@@ -64,7 +78,8 @@ These Lean proofs are complete, but only relative to mathematical results that t
 ### Yang-Mills constructions (OpenAI, Sussman and Alpöge)
 
 - Status: existence results only. Neither construction claims a mass gap, so neither solves the Millennium problem.
-- Correction: the review group found OpenAI's first public Lean theorem too weak to establish that the constructed theory is Yang-Mills theory. OpenAI submitted further code in November.
+- Correction: the review group found OpenAI's own formal statement slightly too weak at first to establish that the constructed theory is Yang-Mills theory. The code later passed the group's stronger tests.
+- Still under review: whether the perturbative matching in OpenAI's November code is standard Yang-Mills perturbation theory.
 - Sources: [Yang-Mills group](https://github.com/yang-mills-group), [status summary, November 30](https://ncatlab.org/nlab/files/YM-Mass-Gap-Status_2026-11-30.pdf)
 
 ### Riemann zeta zero bound, wrong paper linked
@@ -89,6 +104,11 @@ These Lean proofs are complete, but only relative to mathematical results that t
 - On December 25, 2026 OpenAI corrected one sentence, a generator count in the proof of Proposition 18.3. The theorem is unchanged.
 - Source: [openai/math history.md](https://github.com/openai/math/blob/main/history.md)
 
+### Challenge files changed after a first rejection
+
+- abc and Vojta (OpenAI): on December 12, Comparator rejected one abc challenge and three Vojta challenges, because the same auxiliary terms were generated differently in the challenge and in the solution. OpenAI adjusted the challenge files. The proofs are unchanged, and every check then passed.
+- Sources: [abc](https://math.mit.edu/~drew/abc/), [Vojta](https://math.mit.edu/~drew/vojta/)
+
 ### Kernel checks that did not finish
 
 - Birch and Swinnerton-Dyer over number fields (OpenAI): on the published commit, Lean's own kernel ran out of memory on nine of eleven challenges. With two author patches to solution files all 88 checks passed. The statements are the same.
@@ -99,8 +119,8 @@ These Lean proofs are complete, but only relative to mathematical results that t
 
 - The Clay Mathematics Institute still lists the Riemann Hypothesis and Navier-Stokes as active problems, and the Poincaré conjecture as solved.
 - Proposed AI solutions to RH, Navier-Stokes, and the Birch and Swinnerton-Dyer conjecture do not have official Millennium Prize recognition.
-- CMI issued official statements on September 10 and 11, 2026 (Navier-Stokes) and December 4, 2026, calling Alpöge's RH announcement "a moment of enormous historic significance" while reaffirming that formal verification does not bypass CMI's requirement for rigorous human understanding and unhurried evaluation.
-- Sources: [CMI update (Dec 4)](https://www.claymath.org/news/millennium-prize-problems-update/), [Navier-Stokes announcement (Sep 11)](https://www.claymath.org/news/navier-stokes-announcement/), [Millennium Prize Problems](https://www.claymath.org/millennium-problems/)
+- CMI issued statements on September 10 and 11, 2026 (Navier-Stokes) and an update now dated December 23, 2026. The update calls Alpöge's RH announcement "a moment of enormous historic significance" and OpenAI's December 19 BSD release comparable in importance. It says that rigorous human understanding still has to be established. It predates OpenAI's December 25 release of the full BSD formula.
+- Sources: [CMI update (Dec 23)](https://www.claymath.org/news/millennium-prize-problems-update/), [Navier-Stokes announcement (Sep 11)](https://www.claymath.org/news/navier-stokes-announcement/), [Millennium Prize Problems](https://www.claymath.org/millennium-problems/)
 
 ### Harmonic, Erdős problem #124
 
