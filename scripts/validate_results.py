@@ -16,8 +16,10 @@ ENUMS = {
     "contribution": [
         "NEW_THEOREM", "OPEN_PROBLEM_RESOLUTION", "COUNTEREXAMPLE",
         "IMPROVED_BOUND", "NEW_PROOF", "FORMALIZATION", "REDISCOVERY",
-        "ALGORITHMIC_DISCOVERY",
+        "ALGORITHMIC_DISCOVERY", "REASONING_MODEL", "THEOREM_PROVER",
+        "FORMAL_LIBRARY", "MIXED",
     ],
+    "provenance": ["UNCONFIRMED"],
     "publication_status": [
         "ANNOUNCED", "PREPRINT", "UNDER_REVIEW", "PEER_REVIEWED", "WITHDRAWN",
     ],

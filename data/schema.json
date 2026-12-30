@@ -46,6 +46,11 @@
       "type": "array",
       "items": { "type": "string" }
     },
+    "provenance": {
+      "type": "string",
+      "enum": ["UNCONFIRMED"],
+      "description": "Set only when no source documents that an AI system produced the result. Such entries are left out of discovery counts."
+    },
     "contribution": {
       "type": "string",
       "enum": [
@@ -56,7 +61,11 @@
         "NEW_PROOF",
         "FORMALIZATION",
         "REDISCOVERY",
-        "ALGORITHMIC_DISCOVERY"
+        "ALGORITHMIC_DISCOVERY",
+        "REASONING_MODEL",
+        "THEOREM_PROVER",
+        "FORMAL_LIBRARY",
+        "MIXED"
       ]
     },
     "publication_status": {

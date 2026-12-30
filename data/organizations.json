@@ -49,20 +49,6 @@
     "note": "DeepSeek-Prover"
   },
   {
-    "id": "rethlas",
-    "name": "Rethlas",
-    "type": "lab",
-    "website": "",
-    "note": "Commutative algebra"
-  },
-  {
-    "id": "archon",
-    "name": "Archon",
-    "type": "lab",
-    "website": "",
-    "note": "Commutative algebra"
-  },
-  {
     "id": "meta",
     "name": "Meta",
     "type": "lab",
@@ -80,21 +66,35 @@
     "id": "nilradical",
     "name": "Nilradical",
     "type": "independent",
-    "website": "",
+    "website": "https://nilradical.ai",
     "note": "Kourovka Notebook"
   },
   {
     "id": "tau-ceti",
     "name": "Tau Ceti",
     "type": "independent",
-    "website": "",
+    "website": "https://github.com/TauCetiProject/TauCeti",
     "note": "AI-written Lean library"
   },
   {
-    "id": "ias-princeton",
-    "name": "IAS / Princeton (anonymous)",
+    "id": "anonymous-ias",
+    "name": "Anonymous (hosted at IAS)",
     "type": "independent",
-    "website": "",
+    "website": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
     "note": "Resolution of singularities"
+  },
+  {
+    "id": "peking-university",
+    "name": "Peking University",
+    "type": "university",
+    "website": "https://www.pku.edu.cn",
+    "note": "Rethlas, Archon, SHEAF"
+  },
+  {
+    "id": "iquest-research",
+    "name": "IQuest Research",
+    "type": "lab",
+    "website": "",
+    "note": "Rethlas and Archon"
   }
 ]

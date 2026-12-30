@@ -1,5 +1,29 @@
 [
   {
+    "id": "bsd-number-fields",
+    "title": "Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-25",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/387.md",
+      "https://math.mit.edu/~drew/full-bsd/"
+    ],
+    "notes": "Family 387, eight manuscripts: rank equality and the leading coefficient. All of Sutherland's checks passed; nine of eleven challenges needed two author patches to solution files, with the statements unchanged."
+  },
+  {
     "id": "bsd-rank",
     "title": "Birch and Swinnerton-Dyer rank conjecture over Q",
     "category": "DISCOVERY",
@@ -18,9 +42,10 @@
     "publication_date": "2026-12-19",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/386.md",
       "https://math.mit.edu/~drew/openai-bsd/"
     ],
-    "notes": "Family 386. Rank equality only; the leading coefficient is left undetermined in general."
+    "notes": "Family 386. Rank equality only; the full formula followed on December 25 (family 387)."
   },
   {
     "id": "sha-finiteness",
@@ -41,9 +66,10 @@
     "publication_date": "2026-12-19",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/386.md",
       "https://math.mit.edu/~drew/openai-bsd/"
     ],
-    "notes": "Family 386; covers all abelian varieties over number fields."
+    "notes": "Family 386; covers all abelian varieties over number fields. A generator count in the proof of Proposition 18.3 was corrected on December 25; the theorem is unchanged."
   },
   {
     "id": "rh-elliptic-curves",
@@ -64,6 +90,7 @@
     "publication_date": "2026-12-19",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/386.md",
       "https://math.mit.edu/~drew/openai-bsd/"
     ],
     "notes": "Family 386. Lean covers the elliptic curve case, not higher symmetric powers."
@@ -87,545 +114,10 @@
     "publication_date": "2026-12-19",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/The-Tate-conjecture-for-divisors-in-positive-characteristic-December-19-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/386.md",
       "https://math.mit.edu/~drew/openai-bsd/"
     ],
     "notes": "Family 386. Lean covers dimension at most two over finite fields; the paper is more general."
-  },
-  {
-    "id": "beal-conjecture",
-    "title": "Beal's conjecture",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-14",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-      "https://math.mit.edu/~drew/beal/"
-    ],
-    "notes": "Family 385; gives a new proof of Fermat's Last Theorem. The Lean proof differs from the paper's proof."
-  },
-  {
-    "id": "erdos-mollin-walsh",
-    "title": "Erdős-Mollin-Walsh conjecture on powerful integers",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-14",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"
-    ],
-    "notes": "Family 385; no three consecutive positive integers are powerful. The small cases use a computer search."
-  },
-  {
-    "id": "openai-yang-mills",
-    "title": "Construction of four-dimensional Yang-Mills theory (no mass gap)",
-    "category": "DISCOVERY",
-    "field": "Mathematical physics",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "NEW_THEOREM",
-    "publication_status": "ANNOUNCED",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-11-10",
-    "sources": [
-      "https://github.com/yang-mills-group/OpenAI-YM-20261028",
-      "https://github.com/yang-mills-group/YM"
-    ],
-    "notes": "Existence part of the Millennium problem only; the mass gap and uniqueness of the limit are not claimed. Assessed by the Yang-Mills group."
-  },
-  {
-    "id": "local-smoothing",
-    "title": "Local smoothing, Kakeya, and Fourier restriction in all dimensions",
-    "category": "DISCOVERY",
-    "field": "Harmonic analysis",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-10-26",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf"
-    ],
-    "notes": "Family 079. Restriction and Bochner-Riesz bounds hold in the interior of the conjectured ranges."
-  },
-  {
-    "id": "hodge-cm-abelian",
-    "title": "Rational Hodge conjecture for CM abelian varieties",
-    "category": "DISCOVERY",
-    "field": "Algebraic geometry",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-10-06",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf"
-    ],
-    "notes": "Family 032; Lean formalization added Oct 26. The consequences for the Tate and Hodge standard conjectures are not formalized."
-  },
-  {
-    "id": "prime-gaps-186",
-    "title": "Bounded gaps between primes, bound of 186",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "GPT-6 Astra"
-    ],
-    "contribution": "IMPROVED_BOUND",
-    "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_LED",
-    "autonomy_basis": "Author-reported",
-    "publication_date": "2026-09-03",
-    "sources": [
-      "https://github.com/openai/PrimeGaps186",
-      "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf"
-    ],
-    "notes": "Improves the bound of 240 by Stadlmann. The Lean proof is conditional on three explicit input axioms."
-  },
-  {
-    "id": "erh-dedekind-zeta",
-    "title": "Extended Riemann Hypothesis for Dedekind zeta functions",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-12",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
-      "https://math.mit.edu/~drew/erh/"
-    ],
-    "notes": "Family 384; implies RH over the rationals."
-  },
-  {
-    "id": "abc-conjecture",
-    "title": "abc conjecture (explicit bound)",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-12",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "https://math.mit.edu/~drew/abc/"
-    ],
-    "notes": "Family 383."
-  },
-  {
-    "id": "vojta-bombieri-lang",
-    "title": "Vojta's conjecture / Bombieri-Lang",
-    "category": "DISCOVERY",
-    "field": "Diophantine geometry",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-12",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
-      "https://math.mit.edu/~drew/vojta/"
-    ],
-    "notes": "Family 383."
-  },
-  {
-    "id": "zilber-pink",
-    "title": "Effective Zilber-Pink for mixed Shimura varieties",
-    "category": "DISCOVERY",
-    "field": "Diophantine geometry",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-12",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
-      "https://math.mit.edu/~drew/zilber-pink/"
-    ],
-    "notes": "Family 383."
-  },
-  {
-    "id": "schanuel",
-    "title": "Schanuel's conjecture",
-    "category": "DISCOVERY",
-    "field": "Transcendence",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-12",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "https://math.mit.edu/~drew/schanuel/"
-    ],
-    "notes": "Family 382."
-  },
-  {
-    "id": "mumford-tate",
-    "title": "Mumford-Tate for abelian varieties",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-12",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf"
-    ],
-    "notes": "Family 382. OpenAI's scope note states that the Lean formalization does not cover this result."
-  },
-  {
-    "id": "odd-zeta-values",
-    "title": "Independence of odd zeta values",
-    "category": "DISCOVERY",
-    "field": "Transcendence",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-12",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
-    ],
-    "notes": "Family 382."
-  },
-  {
-    "id": "anthropic-exotic-four-sphere",
-    "title": "Exotic four-sphere, second construction",
-    "category": "DISCOVERY",
-    "field": "Topology",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude"
-    ],
-    "human_contributors": [
-      "Levent Alpoge"
-    ],
-    "contribution": "COUNTEREXAMPLE",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-06",
-    "sources": [
-      "https://github.com/manolesc/ExoticFourSphere",
-      "https://math.mit.edu/~drew/exotic4sphere/"
-    ],
-    "notes": "Different construction from OpenAI's. Posted by a group of topologists, who state that they do not yet claim to understand the documents."
-  },
-  {
-    "id": "anthropic-invariant-subspace",
-    "title": "Counterexample to the invariant subspace problem on Hilbert space",
-    "category": "DISCOVERY",
-    "field": "Functional analysis",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude"
-    ],
-    "contribution": "COUNTEREXAMPLE",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_LED",
-    "autonomy_basis": "Author-reported; researchers read and confirmed the argument",
-    "publication_date": "2026-12-02",
-    "sources": [
-      "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
-    ],
-    "notes": "Bounded operator on l^2 with no non-trivial closed invariant subspace. The paper credits inspiration from an OpenAI construction."
-  },
-  {
-    "id": "anthropic-lattices",
-    "title": "Four papers on lattice problems and lattice-based cryptography",
-    "category": "DISCOVERY",
-    "field": "Cryptography",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude"
-    ],
-    "contribution": "ALGORITHMIC_DISCOVERY",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-11-30",
-    "sources": [
-      "https://github.com/anthropics/formal-math/tree/main/lattices"
-    ],
-    "notes": "Includes quasi-polynomial quantum algorithms for integral and module lattices; not practical for ML-KEM or ML-DSA parameters."
-  },
-  {
-    "id": "anthropic-vp-vnp",
-    "title": "VP differs from VNP over every field",
-    "category": "DISCOVERY",
-    "field": "Computational complexity",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude"
-    ],
-    "contribution": "NEW_THEOREM",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_LED",
-    "autonomy_basis": "Author-reported",
-    "publication_date": "2026-11-23",
-    "sources": [
-      "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
-    ],
-    "notes": "Released the same day as OpenAI's result. The authors state that no human mathematician has checked the proof."
-  },
-  {
-    "id": "anthropic-yang-mills-su2",
-    "title": "SU(2) Yang-Mills continuum limit in four dimensions (no mass gap)",
-    "category": "DISCOVERY",
-    "field": "Mathematical physics",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude",
-      "Codex"
-    ],
-    "human_contributors": [
-      "Ethan Sussman",
-      "Levent Alpoge"
-    ],
-    "contribution": "NEW_THEOREM",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "HUMAN_AI_COLLABORATION",
-    "publication_date": "2026-11-20",
-    "sources": [
-      "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment"
-    ],
-    "notes": "Follows Balaban's program; Lean covers one observable. The authors describe the manuscripts as unvetted work in progress."
-  },
-  {
-    "id": "anthropic-eth-3sat",
-    "title": "A 2^o(n) time algorithm for 3-SAT (refutes ETH)",
-    "category": "DISCOVERY",
-    "field": "Computational complexity",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude"
-    ],
-    "contribution": "NEW_THEOREM",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
-    "autonomy_basis": "Author-reported; researchers helped with the presentation",
-    "publication_date": "2026-10-27",
-    "sources": [
-      "https://github.com/anthropics/formal-math/tree/main/eth",
-      "https://hexagonmath.org/2610.00577"
-    ],
-    "notes": "Concurrent with OpenAI's refutation; also counts satisfying assignments. Asymptotic only, no practical speedup."
-  },
-  {
-    "id": "abc-vojta-statements",
-    "title": "abc, Vojta, Zilber-Pink, and ERH (41 statements, Lean proofs)",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude"
-    ],
-    "human_contributors": [
-      "Levent Alpoge",
-      "anonymous colleague"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "ANNOUNCED",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "HUMAN_AI_COLLABORATION",
-    "publication_date": "2026-12-07",
-    "sources": [
-      "https://github.com/AndrewVSutherland/alpoge-anon-claude",
-      "https://math.mit.edu/~drew/alpoge-anon-claude/",
-      "https://github.com/lsernau/abc-lean",
-      "https://x.com/__alpoge__/status/2130080183470411888"
-    ],
-    "notes": "Statements announced Dec 7, Lean proofs released Dec 12. Sutherland (MIT) reports all 41 proved; whether the statements say what is intended is left open. No manuscript."
-  },
-  {
-    "id": "ias-resolution-singularities",
-    "title": "Resolution of singularities in positive and mixed characteristic",
-    "category": "FORMALIZATION",
-    "field": "Algebraic geometry",
-    "organizations": [
-      "IAS / Princeton (anonymous)"
-    ],
-    "systems": [
-      "undisclosed"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "ANNOUNCED",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-06",
-    "sources": [
-      "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-      "https://arxiv.org/abs/2612.13506"
-    ],
-    "notes": "4.5M-line Lean proof submitted anonymously; 60-year open problem; provenance unaudited. Related work by Belotto da Silva and Spicer posted Dec 17."
-  },
-  {
-    "id": "deepmind-formal-papers",
-    "title": "Formal Papers and PaperLib (tens of thousands of Lean formalizations)",
-    "category": "INFRASTRUCTURE",
-    "field": "Formal verification",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "Gemini"
-    ],
-    "contribution": "FORMALIZATION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2026-12-05",
-    "sources": [
-      "https://github.com/google-deepmind/formal-papers",
-      "https://google-deepmind.github.io/formal-papers/"
-    ],
-    "notes": "25k to 28k AI-generated Lean formalizations of published papers; uses megatheorem axioms for unproved background."
-  },
-  {
-    "id": "exotic-four-spheres",
-    "title": "Exotic four-spheres (disproves the smooth Poincare conjecture)",
-    "category": "DISCOVERY",
-    "field": "Topology",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-12-04",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "https://math.mit.edu/~drew/exotic4sphere/"
-    ],
-    "notes": "Family 381. Constructing an exotic four-sphere disproves the 4D smooth Poincare conjecture, which asserts that none exist. The Lean proof differs from the papers' arguments."
   },
   {
     "id": "axiom-partition-parity",
@@ -655,6 +147,51 @@
     "notes": "Answers a 1960 question of Newman; does not prove equidistribution of parity."
   },
   {
+    "id": "beal-conjecture",
+    "title": "Beal's conjecture",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-14",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/385.md",
+      "https://math.mit.edu/~drew/beal/"
+    ],
+    "notes": "Family 385; gives a new proof of Fermat's Last Theorem. The Lean proof differs from the paper's proof."
+  },
+  {
+    "id": "erdos-mollin-walsh",
+    "title": "Erdős-Mollin-Walsh conjecture on powerful integers",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-14",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"
+    ],
+    "notes": "Family 385; no three consecutive positive integers are powerful. The small cases use a computer search."
+  },
+  {
     "id": "axiom-effective-que",
     "title": "Effective quantum unique ergodicity for the modular surface",
     "category": "DISCOVERY",
@@ -678,6 +215,519 @@
       "https://hexagonmath.org/2612.02139"
     ],
     "notes": "Effective rate of convergence for Hecke-Maass cusp forms; Lean formalization in progress."
+  },
+  {
+    "id": "erh-dedekind-zeta",
+    "title": "Extended Riemann Hypothesis for Dedekind zeta functions",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/384.md",
+      "https://math.mit.edu/~drew/erh/"
+    ],
+    "notes": "Family 384; implies RH over the rationals."
+  },
+  {
+    "id": "abc-conjecture",
+    "title": "abc conjecture (explicit bound)",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/383.md",
+      "https://math.mit.edu/~drew/abc/"
+    ],
+    "notes": "Family 383."
+  },
+  {
+    "id": "vojta-bombieri-lang",
+    "title": "Vojta's conjecture / Bombieri-Lang",
+    "category": "DISCOVERY",
+    "field": "Diophantine geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/383.md",
+      "https://math.mit.edu/~drew/vojta/"
+    ],
+    "notes": "Family 383."
+  },
+  {
+    "id": "zilber-pink",
+    "title": "Effective Zilber-Pink for mixed Shimura varieties",
+    "category": "DISCOVERY",
+    "field": "Diophantine geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/383.md",
+      "https://math.mit.edu/~drew/zilber-pink/"
+    ],
+    "notes": "Family 383. One full replay with Lean's own kernel was interrupted after 7 hours; the same replay with lean4lean passed."
+  },
+  {
+    "id": "schanuel",
+    "title": "Schanuel's conjecture",
+    "category": "DISCOVERY",
+    "field": "Transcendence",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/382.md",
+      "https://math.mit.edu/~drew/schanuel/"
+    ],
+    "notes": "Family 382; complex and p-adic forms. One full replay with Lean's own kernel ran out of memory; all other checks by Sutherland passed."
+  },
+  {
+    "id": "mumford-tate",
+    "title": "Mumford-Tate for abelian varieties",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/382.md"
+    ],
+    "notes": "Family 382. OpenAI's scope note states that the Lean formalization does not cover this result."
+  },
+  {
+    "id": "odd-zeta-values",
+    "title": "Independence of odd zeta values",
+    "category": "DISCOVERY",
+    "field": "Transcendence",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/382.md"
+    ],
+    "notes": "Family 382; pi and the odd zeta values are shown to be jointly algebraically independent."
+  },
+  {
+    "id": "abc-vojta-statements",
+    "title": "abc, Vojta, Zilber-Pink, and ERH (41 statements, Lean proofs)",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "human_contributors": [
+      "Levent Alpöge",
+      "anonymous colleague"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "publication_date": "2026-12-07",
+    "sources": [
+      "https://github.com/AndrewVSutherland/alpoge-anon-claude",
+      "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      "https://github.com/lsernau/abc-lean",
+      "https://x.com/__alpoge__/status/2130080183470411888"
+    ],
+    "notes": "Statements announced Dec 7, Lean proofs released Dec 12. Sutherland (MIT) reports all 41 proved; whether the statements say what is intended is left open. No manuscript."
+  },
+  {
+    "id": "anthropic-exotic-four-sphere",
+    "title": "Exotic four-sphere, second construction",
+    "category": "DISCOVERY",
+    "field": "Topology",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "human_contributors": [
+      "Levent Alpöge"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-06",
+    "sources": [
+      "https://github.com/manolesc/ExoticFourSphere/blob/main/exotic4sphere.pdf",
+      "https://github.com/manolesc/ExoticFourSphere",
+      "https://math.mit.edu/~drew/exotic4sphere/"
+    ],
+    "notes": "Different construction from OpenAI's. Posted by a group of topologists, who state that they do not yet claim to understand the documents."
+  },
+  {
+    "id": "ias-resolution-singularities",
+    "title": "Resolution of singularities in positive and mixed characteristic",
+    "category": "DISCOVERY",
+    "field": "Algebraic geometry",
+    "organizations": [
+      "Anonymous (hosted at IAS)"
+    ],
+    "systems": [
+      "undisclosed"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-06",
+    "sources": [
+      "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "https://arxiv.org/abs/2612.13506"
+    ],
+    "notes": "Anonymous 4.5M-line Lean proof, compiled by Bhatt and Kollár. The project page does not say whether AI found the proof. Belotto da Silva and Spicer posted related work on December 8 and 17.",
+    "provenance": "UNCONFIRMED"
+  },
+  {
+    "id": "deepmind-formal-papers",
+    "title": "Formal Papers and PaperLib (tens of thousands of Lean formalizations)",
+    "category": "INFRASTRUCTURE",
+    "field": "Formal verification",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "Gemini"
+    ],
+    "contribution": "FORMAL_LIBRARY",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2026-12-05",
+    "sources": [
+      "https://github.com/google-deepmind/formal-papers",
+      "https://google-deepmind.github.io/formal-papers/"
+    ],
+    "notes": "25k to 28k AI-generated Lean formalizations of published papers; uses megatheorem axioms for unproved background."
+  },
+  {
+    "id": "exotic-four-spheres",
+    "title": "Exotic four-spheres (disproves the smooth Poincaré conjecture)",
+    "category": "DISCOVERY",
+    "field": "Topology",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-04",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/381.md",
+      "https://math.mit.edu/~drew/exotic4sphere/"
+    ],
+    "notes": "Family 381. Constructing an exotic four-sphere disproves the 4D smooth Poincaré conjecture, which asserts that none exist. The Lean proof differs from the papers' arguments."
+  },
+  {
+    "id": "anthropic-invariant-subspace",
+    "title": "Counterexample to the invariant subspace problem on Hilbert space",
+    "category": "DISCOVERY",
+    "field": "Functional analysis",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported; researchers read and confirmed the argument",
+    "publication_date": "2026-12-02",
+    "sources": [
+      "https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf",
+      "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"
+    ],
+    "notes": "Bounded operator on l^2 with no non-trivial closed invariant subspace. The paper credits inspiration from an OpenAI construction."
+  },
+  {
+    "id": "anthropic-lattices",
+    "title": "Four papers on lattice problems and lattice-based cryptography",
+    "category": "DISCOVERY",
+    "field": "Cryptography",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "ALGORITHMIC_DISCOVERY",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-30",
+    "sources": [
+      "https://github.com/anthropics/formal-math/tree/main/lattices/papers",
+      "https://github.com/anthropics/formal-math/tree/main/lattices"
+    ],
+    "notes": "Includes quasi-polynomial quantum algorithms for integral and module lattices; not practical for ML-KEM or ML-DSA parameters."
+  },
+  {
+    "id": "axiom-erh-totally-real",
+    "title": "Extended Riemann Hypothesis for totally real and CM fields",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-29",
+    "sources": [
+      "https://hexagonmath.org/2611.01389",
+      "https://github.com/AxiomMath/erh-totally-real"
+    ],
+    "notes": "Conditional on three published theorems, stated as axioms in Lean; builds on Alpöge's GRH formalization."
+  },
+  {
+    "id": "matrix-multiplication-9-4",
+    "title": "Matrix multiplication exponent = 9/4",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-24",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/107.md"
+    ],
+    "notes": "Family 107. Equality over every field, for division-free programs that compute formal polynomial identities. The upper bound was released on October 6."
+  },
+  {
+    "id": "strongly-polynomial-lp",
+    "title": "Strongly polynomial linear programming",
+    "category": "DISCOVERY",
+    "field": "Optimization",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-24",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/380.md"
+    ],
+    "notes": "Resolves Smale's 9th problem. Lean covers rational data; the paper also treats real coefficients."
+  },
+  {
+    "id": "anthropic-vp-vnp",
+    "title": "VP differs from VNP over every field",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-11-23",
+    "sources": [
+      "https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf",
+      "https://github.com/anthropics/formal-math/tree/main/vp-vnp"
+    ],
+    "notes": "Released the same day as OpenAI's result. The authors state that no human mathematician has checked the proof."
+  },
+  {
+    "id": "vp-vnp",
+    "title": "VP differs from VNP",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-23",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/379.md"
+    ],
+    "notes": "Algebraic analogue of P vs NP. First released Nov 23; subsumed by the Nov 24 paper. Explicit lower bounds are not formalized."
+  },
+  {
+    "id": "anthropic-yang-mills-su2",
+    "title": "SU(2) Yang-Mills continuum limit in four dimensions (no mass gap)",
+    "category": "DISCOVERY",
+    "field": "Mathematical physics",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude",
+      "Codex"
+    ],
+    "human_contributors": [
+      "Ethan Sussman",
+      "Levent Alpöge"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "publication_date": "2026-11-20",
+    "sources": [
+      "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/main/YM4/YM4_1400.pdf",
+      "https://github.com/ethanwsussman/Yang--Mills-LLM-experiment"
+    ],
+    "notes": "Follows Balaban's program; Lean covers one observable. The authors describe the repository as tentative work in progress that has not been satisfactorily vetted."
+  },
+  {
+    "id": "grh-dirichlet",
+    "title": "Riemann Hypothesis and GRH for Dirichlet L-functions",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "human_contributors": [
+      "Levent Alpöge",
+      "Luke Sernau"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "publication_date": "2026-11-20",
+    "sources": [
+      "https://github.com/lsernau/grh-lean",
+      "https://alpo.ge/remark.pdf",
+      "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "https://math.mit.edu/~drew/grh/"
+    ],
+    "notes": "17.4M lines, reduced to 76K/300K. The Lean FRO and Mathlib Initiative confirmed the Riemann hypothesis statement and proof; Sutherland (MIT) rechecked the Dirichlet case."
   },
   {
     "id": "axiom-band-matrices",
@@ -723,7 +773,7 @@
     ],
     "contribution": "COUNTEREXAMPLE",
     "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
+    "formal_verification": "PARTIAL",
     "proof_assistant": "Lean",
     "autonomy": "AI_FORMALIZATION_ONLY",
     "autonomy_basis": "arXiv abstract",
@@ -732,7 +782,54 @@
       "https://arxiv.org/abs/2611.13479",
       "https://github.com/AxiomMath/LogNarayana"
     ],
-    "notes": "Proves log-concavity and refutes the conjecture that the descent polynomials are always real-rooted."
+    "notes": "The Lean proof of log-concavity assumes published results of Brändén and Huh. The counterexample to real-rootedness of the descent polynomials is unconditional."
+  },
+  {
+    "id": "openai-yang-mills",
+    "title": "Construction of four-dimensional Yang-Mills theory (no mass gap)",
+    "category": "DISCOVERY",
+    "field": "Mathematical physics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "NEW_THEOREM",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-11-10",
+    "sources": [
+      "https://github.com/yang-mills-group/OpenAI-YM-20261028",
+      "https://github.com/yang-mills-group/YM"
+    ],
+    "notes": "Existence part of the Millennium problem only; the mass gap and uniqueness of the limit are not claimed. The Yang-Mills group ran its own builds and checks of the Lean code."
+  },
+  {
+    "id": "anthropic-eth-3sat",
+    "title": "A 2^o(n) time algorithm for 3-SAT (refutes ETH)",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "autonomy_basis": "Author-reported; researchers helped with the presentation",
+    "publication_date": "2026-10-27",
+    "sources": [
+      "https://hexagonmath.org/2610.00577",
+      "https://github.com/anthropics/formal-math/tree/main/eth"
+    ],
+    "notes": "Concurrent with OpenAI's refutation; also counts satisfying assignments. Asymptotic only, no practical speedup."
   },
   {
     "id": "axiom-unbalanced-group",
@@ -760,6 +857,75 @@
       "https://github.com/AxiomMath/CFSG"
     ],
     "notes": "Gives counterexamples to an assertion used in one published route; the theorem has other proofs."
+  },
+  {
+    "id": "local-smoothing",
+    "title": "Local smoothing, Kakeya, and Fourier restriction in all dimensions",
+    "category": "DISCOVERY",
+    "field": "Harmonic analysis",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-26",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/079.md"
+    ],
+    "notes": "Family 079. Restriction and Bochner-Riesz bounds hold in the interior of the conjectured ranges."
+  },
+  {
+    "id": "eth-false",
+    "title": "Exponential Time Hypothesis is false",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-26",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/378.md"
+    ],
+    "notes": "Subexponential 3-SAT algorithm. Lean proves a slightly weaker time bound than the paper, sufficient to refute ETH."
+  },
+  {
+    "id": "cfsg",
+    "title": "Classification of Finite Simple Groups, formalized",
+    "category": "FORMALIZATION",
+    "field": "Group theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "contribution": "FORMALIZATION",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-26",
+    "sources": [
+      "https://github.com/AxiomMath/CFSG",
+      "https://axiommath.ai/research/the-enormous-theorem-formalized/"
+    ],
+    "notes": "43.1M lines, no sorry placeholders."
   },
   {
     "id": "axiom-collatz-density",
@@ -844,54 +1010,10 @@
     "notes": "Uniform over all number fields; the bound is weaker than the December ERH results."
   },
   {
-    "id": "axiom-erh-totally-real",
-    "title": "Extended Riemann Hypothesis for totally real and CM fields",
+    "id": "hodge-cm-abelian",
+    "title": "Rational Hodge conjecture for CM abelian varieties",
     "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "Axiom Math"
-    ],
-    "systems": [
-      "Axiom"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-11-29",
-    "sources": [
-      "https://github.com/AxiomMath/erh-totally-real"
-    ],
-    "notes": "Conditional on three explicitly axiomatized published theorems; builds on Alpoge's GRH formalization."
-  },
-  {
-    "id": "matrix-multiplication-9-4",
-    "title": "Matrix multiplication exponent = 9/4",
-    "category": "DISCOVERY",
-    "field": "Computational complexity",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "IMPROVED_BOUND",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-11-24",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
-    ],
-    "notes": "Upper bound 9/4 released Oct 6 (family 107); the Nov 24 paper proves equality over every field."
-  },
-  {
-    "id": "strongly-polynomial-lp",
-    "title": "Strongly polynomial linear programming",
-    "category": "DISCOVERY",
-    "field": "Optimization",
+    "field": "Algebraic geometry",
     "organizations": [
       "OpenAI"
     ],
@@ -900,111 +1022,15 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-11-24",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf"
-    ],
-    "notes": "Resolves Smale's 9th problem. Lean covers rational data; the paper also treats real coefficients."
-  },
-  {
-    "id": "vp-vnp",
-    "title": "VP differs from VNP",
-    "category": "DISCOVERY",
-    "field": "Computational complexity",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "NEW_THEOREM",
-    "publication_status": "PREPRINT",
     "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-11-23",
+    "publication_date": "2026-10-06",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/Paths-trees-and-grids-separate-Valiants-hierarchy-November-24-2026/paper.pdf",
-      "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/The-rational-Hodge-conjecture-for-CM-abelian-varieties-October-6-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/032.md"
     ],
-    "notes": "Algebraic analogue of P vs NP. First released Nov 23; subsumed by the Nov 24 paper. Explicit lower bounds are not formalized."
-  },
-  {
-    "id": "grh-dirichlet",
-    "title": "Riemann Hypothesis and GRH for Dirichlet L-functions",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude"
-    ],
-    "human_contributors": [
-      "Levent Alpoge",
-      "Luke Sernau"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "ANNOUNCED",
-    "formal_verification": "INDEPENDENTLY_RECHECKED",
-    "proof_assistant": "Lean",
-    "autonomy": "HUMAN_AI_COLLABORATION",
-    "publication_date": "2026-11-20",
-    "sources": [
-      "https://github.com/lsernau/grh-lean",
-      "https://alpo.ge/remark.pdf",
-      "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "https://math.mit.edu/~drew/grh/"
-    ],
-    "notes": "17.4M lines, reduced to 76K/300K; confirmed by the Lean FRO and Mathlib Initiative, and rechecked by Sutherland (MIT)."
-  },
-  {
-    "id": "eth-false",
-    "title": "Exponential Time Hypothesis is false",
-    "category": "DISCOVERY",
-    "field": "Computational complexity",
-    "organizations": [
-      "OpenAI"
-    ],
-    "systems": [
-      "internal model"
-    ],
-    "contribution": "NEW_THEOREM",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-10-26",
-    "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
-    ],
-    "notes": "Subexponential 3-SAT algorithm. Lean proves a slightly weaker time bound than the paper, sufficient to refute ETH."
-  },
-  {
-    "id": "cfsg",
-    "title": "Classification of Finite Simple Groups, formalized",
-    "category": "FORMALIZATION",
-    "field": "Group theory",
-    "organizations": [
-      "Axiom Math"
-    ],
-    "systems": [
-      "Axiom"
-    ],
-    "contribution": "FORMALIZATION",
-    "publication_status": "ANNOUNCED",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-10-26",
-    "sources": [
-      "https://github.com/AxiomMath/CFSG",
-      "https://axiommath.ai/research/the-enormous-theorem-formalized/"
-    ],
-    "notes": "43.1M lines, no sorry placeholders."
+    "notes": "Family 032; Lean formalization added Oct 26. The consequences for the Tate and Hodge standard conjectures are not formalized."
   },
   {
     "id": "quasi-rh-7-8",
@@ -1024,7 +1050,8 @@
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-10-06",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf"
+      "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/003.md"
     ],
     "notes": "Family 003; covers all Dirichlet L-functions. Main result of the family, stronger than the alternate 11/12 proof."
   },
@@ -1046,9 +1073,10 @@
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-10-05",
     "sources": [
-      "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf"
+      "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/003.md"
     ],
-    "notes": "Alternate 11/12 zero-free half-plane proof, flagged alongside Hodge for CM abelian varieties."
+    "notes": "Alternate proof in family 003, edited by humans for readability. The bound follows from the 7/8 result, which is formalized; this proof itself is not."
   },
   {
     "id": "meta-muse-spark",
@@ -1067,28 +1095,30 @@
     "autonomy": "HUMAN_AI_COLLABORATION",
     "publication_date": "2026-10-02",
     "sources": [
-      "https://research.meta.ai/blog/solving-open-research-problems-together"
+      "https://research.meta.ai/blog/solving-open-research-problems-together",
+      "https://ai.meta.com/research/publications/finite-time-blow-up-of-radial-negative-energy-solutions-for-the-mass-critical-biharmonic-nonlinear-schrodinger-equation/"
     ],
     "notes": "Gaussian ellipsoid fitting, mass-critical biharmonic NLS blow-up, semiabelian groups, alpha-cycle relaxation, evolution algebras, string two-point function."
   },
   {
     "id": "ghys-3d",
-    "title": "Ghys conjecture (complex dim 3)",
+    "title": "Ghys conjecture for codimension-one holomorphic Anosov diffeomorphisms",
     "category": "DISCOVERY",
     "field": "Dynamics",
     "organizations": [
-      "Shanghai AI Laboratory"
+      "Shanghai AI Laboratory",
+      "Peking University"
     ],
     "systems": [
-      "Intern-S2"
+      "Intern-S2",
+      "SHEAF"
     ],
     "human_contributors": [
-      "Disheng Xu",
       "Jiesong Zhang"
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
+    "formal_verification": "PARTIAL",
     "proof_assistant": "Lean",
     "autonomy": "HUMAN_AI_COLLABORATION",
     "publication_date": "2026-09-29",
@@ -1096,11 +1126,11 @@
       "https://arxiv.org/abs/2609.37695",
       "https://github.com/frenzymath/HolomorphicAnosov"
     ],
-    "notes": "Lean formalization by a Peking University team."
+    "notes": "Paper by Zhang with Intern-S2; Lean by the SHEAF pipeline of a Peking University team. Theorems A, 1.1, and 1.3 assume homotopy torus rigidity (Hsiang and Wall, 1969)."
   },
   {
     "id": "navier-stokes",
-    "title": "Navier-Stokes (Millennium Prize)",
+    "title": "Navier-Stokes blow-up with smooth forcing (Clay alternatives C and D)",
     "category": "DISCOVERY",
     "field": "Partial differential equations",
     "organizations": [
@@ -1115,11 +1145,66 @@
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-09-08",
     "sources": [
+      "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
       "https://openai.com/index/navier-stokes-solution/",
-      "https://github.com/openai/NavierStokesAndEuler"
+      "https://github.com/openai/NavierStokesAndEuler",
+      "https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf"
     ],
-    "notes": "166-page proof; priority controversy with Alpoge and Buckmaster.",
+    "notes": "Finite-time breakdown on R^3 and on the torus for every positive viscosity; a second paper gives unforced 3D Euler blow-up. OpenAI recognizes the priority of Alpöge and Buckmaster for forced Euler.",
     "proof_assistant": "Lean"
+  },
+  {
+    "id": "alpoge-buckmaster-navier-stokes",
+    "title": "Navier-Stokes and 3D Euler blow-up (Alpöge and Buckmaster)",
+    "category": "DISCOVERY",
+    "field": "Partial differential equations",
+    "organizations": [
+      "Anthropic"
+    ],
+    "systems": [
+      "Claude",
+      "Codex"
+    ],
+    "human_contributors": [
+      "Levent Alpöge",
+      "Tristan Buckmaster",
+      "Matei P. Coiculescu"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "HUMAN_AI_COLLABORATION",
+    "publication_date": "2026-09-08",
+    "sources": [
+      "https://github.com/tristanbuckmaster/navier-stokes/blob/main/paper/finite-time-blow-up-navier-stokes.pdf",
+      "https://github.com/tristanbuckmaster/navier-stokes",
+      "https://arxiv.org/abs/2611.26772",
+      "https://cims.nyu.edu/~tristanb/statement.pdf"
+    ],
+    "notes": "Forced blow-up for porous media, Boussinesq, and Euler made public Sep 8 (Boussinesq and Euler obtained Aug 15); unforced Navier-Stokes preprint and Lean Nov 20; Euler paper with Coiculescu Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate. Buckmaster describes the work as a personal collaboration without employer involvement."
+  },
+  {
+    "id": "nilradical-kourovka",
+    "title": "Kourovka Notebook open problems in group theory",
+    "category": "DISCOVERY",
+    "field": "Group theory",
+    "organizations": [
+      "Nilradical"
+    ],
+    "systems": [
+      "autonomous agent"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2026-09-07",
+    "sources": [
+      "https://github.com/alunik/kourovka-lean"
+    ],
+    "notes": "Standalone Lean projects, 100 of them added in December 2026. The result for Problem 21.35 is conditional, and the audits are run by the project itself."
   },
   {
     "id": "flt-formalization",
@@ -1137,38 +1222,41 @@
     ],
     "contribution": "FORMALIZATION",
     "publication_status": "ANNOUNCED",
-    "formal_verification": "FORMALLY_VERIFIED",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "proof_assistant": "Lean",
     "autonomy": "AI_AUTONOMOUS",
     "autonomy_basis": "Author-reported",
     "publication_date": "2026-09-04",
     "sources": [
       "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
-      "https://github.com/anthropics/fermats-last-theorem"
+      "https://github.com/anthropics/fermats-last-theorem",
+      "https://math.mit.edu/~drew/flt/"
     ],
-    "notes": "First complete computer-checked proof; 13M lines of Lean."
+    "notes": "First complete computer-checked proof; 13M lines of Lean. Every check by Sutherland (MIT) passed."
   },
   {
-    "id": "nilradical-kourovka",
-    "title": "Kourovka Notebook open problems in group theory",
+    "id": "prime-gaps-186",
+    "title": "Bounded gaps between primes, bound of 186",
     "category": "DISCOVERY",
-    "field": "Group theory",
+    "field": "Number theory",
     "organizations": [
-      "Nilradical"
+      "OpenAI"
     ],
     "systems": [
-      "autonomous agent"
+      "GPT-6 Astra"
     ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "contribution": "IMPROVED_BOUND",
     "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
+    "formal_verification": "PARTIAL",
     "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2026-09-07",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-09-03",
     "sources": [
-      "https://github.com/alunik/kourovka-lean"
+      "https://github.com/openai/PrimeGaps186",
+      "https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf"
     ],
-    "notes": "Kernel-checked Lean proofs for multiple Kourovka problems; audited with Lean, Comparator, and Nanoda."
+    "notes": "Improves the bound of 240 by Stadlmann. The Lean proof is conditional on three explicit input axioms."
   },
   {
     "id": "hopf-problem",
@@ -1182,7 +1270,7 @@
       "Claude"
     ],
     "human_contributors": [
-      "Levent Alpoge"
+      "Levent Alpöge"
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
@@ -1200,7 +1288,7 @@
   },
   {
     "id": "caratheodory-counterexample",
-    "title": "Caratheodory conjecture counterexample",
+    "title": "Carathéodory conjecture counterexample",
     "category": "DISCOVERY",
     "field": "Differential geometry",
     "organizations": [
@@ -1210,7 +1298,7 @@
       "Claude"
     ],
     "human_contributors": [
-      "Levent Alpoge",
+      "Levent Alpöge",
       "John-Paul Smith"
     ],
     "contribution": "COUNTEREXAMPLE",
@@ -1225,36 +1313,6 @@
     "notes": "Explicit C-infinity counterexample; Ando and Umehara give a simpler independent construction."
   },
   {
-    "id": "alpoge-buckmaster-navier-stokes",
-    "title": "Navier-Stokes and 3D Euler blow-up (Alpoge and Buckmaster)",
-    "category": "DISCOVERY",
-    "field": "Partial differential equations",
-    "organizations": [
-      "Anthropic"
-    ],
-    "systems": [
-      "Claude",
-      "Codex"
-    ],
-    "human_contributors": [
-      "Levent Alpoge",
-      "Tristan Buckmaster",
-      "Matei P. Coiculescu"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
-    "proof_assistant": "Lean",
-    "autonomy": "HUMAN_AI_COLLABORATION",
-    "publication_date": "2026-09-08",
-    "sources": [
-      "https://github.com/tristanbuckmaster/navier-stokes",
-      "https://arxiv.org/abs/2611.26772",
-      "https://cims.nyu.edu/~tristanb/statement.pdf"
-    ],
-    "notes": "Forced blow-up for porous media, Boussinesq, and Euler made public Sep 8 (Boussinesq and Euler obtained Aug 15); unforced Navier-Stokes preprint and Lean Nov 20; Euler paper with Coiculescu Nov 23. The Lean proof does not cover the interval-arithmetic check of the certificate. Buckmaster describes the work as a personal collaboration without employer involvement."
-  },
-  {
     "id": "hadamard-matrices",
     "title": "Hadamard matrices (12 new orders below 2000)",
     "category": "DISCOVERY",
@@ -1266,7 +1324,7 @@
       "Claude"
     ],
     "human_contributors": [
-      "Levent Alpoge",
+      "Levent Alpöge",
       "Philippe Voinov",
       "Saul Reynolds-Haertle"
     ],
@@ -1279,7 +1337,7 @@
       "https://arxiv.org/abs/2610.27175",
       "https://x.com/__alpoge__/status/2087504785952182273"
     ],
-    "notes": "Computer-verified constructions; independently verified and analyzed by Egan, Kotsireas, London, and O Cathain (no proof assistant)."
+    "notes": "Computer-verified constructions; independently verified and analyzed by Egan, Kotsireas, London, and Ó Catháin (no proof assistant)."
   },
   {
     "id": "riemann-zeta-bound",
@@ -1293,7 +1351,7 @@
       "Claude"
     ],
     "human_contributors": [
-      "Levent Alpoge",
+      "Levent Alpöge",
       "Ralph Furman",
       "Jarred Sumner"
     ],
@@ -1322,7 +1380,7 @@
       "Claude Fable 5"
     ],
     "human_contributors": [
-      "Levent Alpoge"
+      "Levent Alpöge"
     ],
     "contribution": "COUNTEREXAMPLE",
     "publication_status": "ANNOUNCED",
@@ -1348,8 +1406,8 @@
     "systems": [
       "AI agents"
     ],
-    "contribution": "FORMALIZATION",
-    "publication_status": "PREPRINT",
+    "contribution": "FORMAL_LIBRARY",
+    "publication_status": "ANNOUNCED",
     "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
     "autonomy": "AI_AUTONOMOUS",
@@ -1357,7 +1415,7 @@
     "sources": [
       "https://github.com/TauCetiProject/TauCeti"
     ],
-    "notes": "Incubated by Lean FRO; Burnside's theorem, Caratheodory, Schur-Weyl duality; upstream of DeepMind's PaperLib."
+    "notes": "Incubated by the Lean FRO and the Mathlib Initiative; written by AI from human-directed roadmaps. Upstream of DeepMind's PaperLib."
   },
   {
     "id": "meta-autoformbot-atlas",
@@ -1370,7 +1428,7 @@
     "systems": [
       "AutoformBot"
     ],
-    "contribution": "FORMALIZATION",
+    "contribution": "FORMAL_LIBRARY",
     "publication_status": "PREPRINT",
     "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
@@ -1401,11 +1459,12 @@
     "publication_date": "2026-05-21",
     "sources": [
       "https://arxiv.org/abs/2605.22763"
-    ]
+    ],
+    "notes": "Agents write formal proofs that Lean checks; reported cost of a few hundred dollars per Erdős problem."
   },
   {
     "id": "erdos-unit-distance",
-    "title": "Erdos unit distance conjecture, disproved",
+    "title": "Erdős unit distance conjecture, disproved",
     "category": "DISCOVERY",
     "field": "Discrete geometry",
     "organizations": [
@@ -1421,19 +1480,20 @@
     "autonomy_basis": "Author-reported",
     "publication_date": "2026-05-20",
     "sources": [
+      "https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf",
       "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
       "https://arxiv.org/abs/2605.20695"
     ],
-    "notes": "Disproved Erdos's 1946 planar unit distance conjecture; externally checked by Gowers, Alon, Bloom, Shankar, and Tsimerman."
+    "notes": "Disproves the 1946 planar unit distance conjecture. Alon, Bloom, Gowers, and six other mathematicians published a shorter human-verified version."
   },
   {
     "id": "commutative-algebra-anderson",
-    "title": "Commutative algebra (Anderson 2014), automated resolution",
+    "title": "Weakly quasi-complete rings need not be quasi-complete (Anderson 2014)",
     "category": "DISCOVERY",
     "field": "Commutative algebra",
     "organizations": [
-      "Rethlas",
-      "Archon"
+      "Peking University",
+      "IQuest Research"
     ],
     "systems": [
       "Rethlas",
@@ -1443,292 +1503,14 @@
     "publication_status": "PREPRINT",
     "formal_verification": "FORMALLY_VERIFIED",
     "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-04-13",
-    "sources": [
-      "https://arxiv.org/abs/2604.03789"
-    ]
-  },
-  {
-    "id": "deepmind-aletheia",
-    "title": "Aletheia agent and Gemini Deep Think research papers",
-    "category": "DISCOVERY",
-    "field": "Multiple",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "Gemini Deep Think"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
     "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2026-02-11",
+    "publication_date": "2026-04-04",
     "sources": [
-      "https://arxiv.org/abs/2602.10177",
-      "https://arxiv.org/abs/2602.03837"
+      "https://arxiv.org/abs/2604.03789",
+      "https://github.com/frenzymath/Anderson-Conjecture"
     ],
-    "notes": "Umbrella agent paper, eigenweights (2601.23245), independence polynomials (2602.02450), and an 18-problem study disproving a 2015 conjecture."
-  },
-  {
-    "id": "gemini-erdos-survey",
-    "title": "Erdős problems survey (700 surveyed; 5 novel, 8 rediscoveries)",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "Gemini"
-    ],
-    "contribution": "REDISCOVERY",
-    "publication_status": "PREPRINT",
-    "formal_verification": "PARTIAL",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
     "autonomy_basis": "Author-reported",
-    "publication_date": "2026-02-05",
-    "sources": [
-      "https://arxiv.org/abs/2601.22401"
-    ],
-    "notes": "Revised counts in v3."
-  },
-  {
-    "id": "fel-conjecture",
-    "title": "Fel's conjecture",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "Axiom Math"
-    ],
-    "systems": [
-      "Axiom"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2026-02-05",
-    "sources": [
-      "https://axiommath.ai/research/proof-of-concept/"
-    ],
-    "notes": "Announced February 2026."
-  },
-  {
-    "id": "erdos-728",
-    "title": "Erdős Problem #728",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "Harmonic",
-      "OpenAI"
-    ],
-    "systems": [
-      "Aristotle",
-      "GPT-5.2 Pro"
-    ],
-    "human_contributors": [
-      "Kevin Barreto",
-      "Nat Sothanaphan"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
-    "autonomy_basis": "Author-reported",
-    "publication_date": "2026-01-12",
-    "sources": [
-      "https://arxiv.org/abs/2601.07421"
-    ]
-  },
-  {
-    "id": "harmonic-erdos-124",
-    "title": "Erdos problem #124",
-    "category": "DISCOVERY",
-    "field": "Number theory",
-    "organizations": [
-      "Harmonic"
-    ],
-    "systems": [
-      "Aristotle"
-    ],
-    "contribution": "OPEN_PROBLEM_RESOLUTION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2025-12-01",
-    "sources": [
-      "https://www.erdosproblems.com/124"
-    ],
-    "notes": "Kernel-verified, but a debated formalization subtlety relative to the intended problem (statement-mismatch case)."
-  },
-  {
-    "id": "alphaevolve",
-    "title": "Algorithmic discovery (Strassen 49 to 48, kissing numbers)",
-    "category": "DISCOVERY",
-    "field": "Computational complexity",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "AlphaEvolve"
-    ],
-    "contribution": "ALGORITHMIC_DISCOVERY",
-    "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2025-06-16",
-    "sources": [
-      "https://arxiv.org/abs/2506.13131"
-    ]
-  },
-  {
-    "id": "deepseek-prover-v2",
-    "title": "DeepSeek-Prover V2",
-    "category": "INFRASTRUCTURE",
-    "field": "Formal verification",
-    "organizations": [
-      "DeepSeek"
-    ],
-    "systems": [
-      "DeepSeek-Prover"
-    ],
-    "contribution": "FORMALIZATION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2025-04-28",
-    "sources": [
-      "https://arxiv.org/abs/2504.21801"
-    ]
-  },
-  {
-    "id": "alphaproof-imo",
-    "title": "IMO silver-medal level (28/42)",
-    "category": "BENCHMARK",
-    "field": "Olympiad mathematics",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "AlphaProof",
-      "AlphaGeometry 2"
-    ],
-    "contribution": "NEW_PROOF",
-    "publication_status": "PEER_REVIEWED",
-    "formal_verification": "FORMALLY_VERIFIED",
-    "proof_assistant": "Lean",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2024-07-25",
-    "sources": [
-      "https://www.nature.com/articles/s41586-025-09833-y"
-    ]
-  },
-  {
-    "id": "deepseek-prover-v1",
-    "title": "DeepSeek-Prover V1",
-    "category": "INFRASTRUCTURE",
-    "field": "Formal verification",
-    "organizations": [
-      "DeepSeek"
-    ],
-    "systems": [
-      "DeepSeek-Prover"
-    ],
-    "contribution": "FORMALIZATION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
-    "proof_assistant": "Lean",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2024-05-24",
-    "sources": [
-      "https://arxiv.org/abs/2405.14333"
-    ]
-  },
-  {
-    "id": "deepseek-math",
-    "title": "DeepSeek-Math",
-    "category": "INFRASTRUCTURE",
-    "field": "Mathematical reasoning",
-    "organizations": [
-      "DeepSeek"
-    ],
-    "systems": [
-      "DeepSeek-Math"
-    ],
-    "contribution": "FORMALIZATION",
-    "publication_status": "PREPRINT",
-    "formal_verification": "NONE",
-    "autonomy": "UNDISCLOSED",
-    "publication_date": "2024-02-05",
-    "sources": [
-      "https://arxiv.org/abs/2402.03300"
-    ]
-  },
-  {
-    "id": "alphageometry",
-    "title": "IMO geometry (25/30)",
-    "category": "BENCHMARK",
-    "field": "Geometry",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "AlphaGeometry"
-    ],
-    "contribution": "NEW_PROOF",
-    "publication_status": "PEER_REVIEWED",
-    "formal_verification": "NONE",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2024-01-17",
-    "sources": [
-      "https://www.nature.com/articles/s41586-023-06747-5"
-    ]
-  },
-  {
-    "id": "funsearch",
-    "title": "Cap set + bin packing",
-    "category": "DISCOVERY",
-    "field": "Combinatorics",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "FunSearch"
-    ],
-    "contribution": "IMPROVED_BOUND",
-    "publication_status": "PEER_REVIEWED",
-    "formal_verification": "NONE",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2023-12-14",
-    "sources": [
-      "https://www.nature.com/articles/s41586-023-06924-6"
-    ]
-  },
-  {
-    "id": "alphatensor",
-    "title": "Matrix multiplication algorithms",
-    "category": "DISCOVERY",
-    "field": "Computational complexity",
-    "organizations": [
-      "Google DeepMind"
-    ],
-    "systems": [
-      "AlphaTensor"
-    ],
-    "contribution": "ALGORITHMIC_DISCOVERY",
-    "publication_status": "PEER_REVIEWED",
-    "formal_verification": "NONE",
-    "autonomy": "AI_AUTONOMOUS",
-    "publication_date": "2022-10-05",
-    "sources": [
-      "https://www.nature.com/articles/s41586-022-05172-4"
-    ]
+    "notes": "Answers Problem 8a of Cahen, Fontana, Frisch, and Glaz in the negative. The author list also includes several other universities."
   },
   {
     "id": "math-inc-sphere-packing",
@@ -1761,5 +1543,308 @@
       "https://math.inc/sphere-packing"
     ],
     "notes": "About 180,000 lines; dimension 8 completes a human-written blueprint. Includes uniqueness among periodic packings in dimension 24."
+  },
+  {
+    "id": "deepmind-aletheia",
+    "title": "Aletheia agent and Gemini Deep Think research papers",
+    "category": "DISCOVERY",
+    "field": "Multiple",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "Aletheia",
+      "Gemini Deep Think"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2026-02-10",
+    "sources": [
+      "https://arxiv.org/abs/2602.10177",
+      "https://arxiv.org/abs/2602.03837"
+    ],
+    "notes": "Umbrella agent paper, eigenweights (2601.23245), independence polynomials (2602.02450), and an 18-problem study disproving a 2015 conjecture."
+  },
+  {
+    "id": "fel-conjecture",
+    "title": "Fel's conjecture on syzygies of numerical semigroups",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Axiom Math"
+    ],
+    "systems": [
+      "AxiomProver"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PEER_REVIEWED",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2026-02-03",
+    "sources": [
+      "https://doi.org/10.1016/j.jcta.2026.106237",
+      "https://arxiv.org/abs/2602.03716",
+      "https://axiommath.ai/research/proof-of-concept/"
+    ],
+    "notes": "The authors report that AxiomProver produced the Lean proof automatically from a natural-language statement.",
+    "human_contributors": [
+      "Evan Chen",
+      "Kenny Lau",
+      "Ken Ono",
+      "Jujian Zhang"
+    ],
+    "autonomy_basis": "Author-reported"
+  },
+  {
+    "id": "gemini-erdos-survey",
+    "title": "Erdős problems survey (700 surveyed; 2 autonomous resolutions, 2 partial solutions, 9 literature-based results)",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "Aletheia",
+      "Gemini Deep Think"
+    ],
+    "contribution": "MIXED",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "Author-reported; human expert evaluation",
+    "publication_date": "2026-01-29",
+    "sources": [
+      "https://arxiv.org/abs/2601.22401"
+    ],
+    "notes": "Counts from Table 1 of v3: four of the nine literature-based results are independent rediscoveries. Of the resolutions, #1051 was later formalized in Lean 4 by Barreto."
+  },
+  {
+    "id": "erdos-728",
+    "title": "Erdős Problem #728",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Harmonic",
+      "OpenAI"
+    ],
+    "systems": [
+      "Aristotle",
+      "GPT-5.2 Pro"
+    ],
+    "human_contributors": [
+      "Kevin Barreto",
+      "Nat Sothanaphan"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "autonomy_basis": "Author-reported",
+    "publication_date": "2026-01-12",
+    "sources": [
+      "https://arxiv.org/abs/2601.07421"
+    ],
+    "notes": "GPT-5.2 Pro and Aristotle, operated by Barreto, produced the Lean proof; Sothanaphan translated it into a paper."
+  },
+  {
+    "id": "harmonic-erdos-124",
+    "title": "Erdős problem #124, first question",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "Harmonic"
+    ],
+    "systems": [
+      "Aristotle"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2025-12-01",
+    "sources": [
+      "https://www.erdosproblems.com/124"
+    ],
+    "notes": "Kernel-verified proof of the first of two questions. The problem page lists the problem as open and notes ambiguity about the intended statement."
+  },
+  {
+    "id": "alphaevolve",
+    "title": "Algorithmic discovery (Strassen 49 to 48, kissing numbers)",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "AlphaEvolve"
+    ],
+    "contribution": "ALGORITHMIC_DISCOVERY",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2025-05-14",
+    "sources": [
+      "https://arxiv.org/abs/2506.13131",
+      "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    ],
+    "notes": "Multiplies 4x4 complex matrices with 48 scalar multiplications and raises the kissing number lower bound in dimension 11 to 593."
+  },
+  {
+    "id": "deepseek-prover-v2",
+    "title": "DeepSeek-Prover V2",
+    "category": "INFRASTRUCTURE",
+    "field": "Formal verification",
+    "organizations": [
+      "DeepSeek"
+    ],
+    "systems": [
+      "DeepSeek-Prover"
+    ],
+    "contribution": "THEOREM_PROVER",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2025-04-30",
+    "sources": [
+      "https://arxiv.org/abs/2504.21801"
+    ],
+    "notes": "Open-weight Lean 4 prover trained by reinforcement learning on subgoal decomposition."
+  },
+  {
+    "id": "alphaproof-imo",
+    "title": "IMO silver-medal level (28/42)",
+    "category": "BENCHMARK",
+    "field": "Olympiad mathematics",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "AlphaProof",
+      "AlphaGeometry 2"
+    ],
+    "contribution": "NEW_PROOF",
+    "publication_status": "PEER_REVIEWED",
+    "formal_verification": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2024-07-25",
+    "sources": [
+      "https://www.nature.com/articles/s41586-025-09833-y",
+      "https://deepmind.google/blog/ai-solves-imo-problems-at-silver-medal-level/"
+    ],
+    "notes": "AlphaProof solved three problems with Lean proofs; AlphaGeometry 2 solved the geometry problem with its own symbolic engine."
+  },
+  {
+    "id": "deepseek-prover-v1",
+    "title": "DeepSeek-Prover V1",
+    "category": "INFRASTRUCTURE",
+    "field": "Formal verification",
+    "organizations": [
+      "DeepSeek"
+    ],
+    "systems": [
+      "DeepSeek-Prover"
+    ],
+    "contribution": "THEOREM_PROVER",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2024-05-23",
+    "sources": [
+      "https://arxiv.org/abs/2405.14333"
+    ],
+    "notes": "Lean 4 prover trained on 8 million synthetic formal statements with proofs."
+  },
+  {
+    "id": "deepseek-math",
+    "title": "DeepSeekMath",
+    "category": "INFRASTRUCTURE",
+    "field": "Mathematical reasoning",
+    "organizations": [
+      "DeepSeek"
+    ],
+    "systems": [
+      "DeepSeekMath"
+    ],
+    "contribution": "REASONING_MODEL",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2024-02-05",
+    "sources": [
+      "https://arxiv.org/abs/2402.03300"
+    ],
+    "notes": "7B model trained on about 120 billion math tokens; introduces the GRPO training method. Not a theorem prover."
+  },
+  {
+    "id": "alphageometry",
+    "title": "IMO geometry (25/30)",
+    "category": "BENCHMARK",
+    "field": "Geometry",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "AlphaGeometry"
+    ],
+    "contribution": "NEW_PROOF",
+    "publication_status": "PEER_REVIEWED",
+    "formal_verification": "NONE",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2024-01-17",
+    "sources": [
+      "https://www.nature.com/articles/s41586-023-06747-5"
+    ],
+    "notes": "Proofs are generated and checked by a symbolic geometry engine, not by a proof assistant."
+  },
+  {
+    "id": "funsearch",
+    "title": "Cap set + bin packing",
+    "category": "DISCOVERY",
+    "field": "Combinatorics",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "FunSearch"
+    ],
+    "contribution": "IMPROVED_BOUND",
+    "publication_status": "PEER_REVIEWED",
+    "formal_verification": "NONE",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2023-12-14",
+    "sources": [
+      "https://www.nature.com/articles/s41586-023-06924-6"
+    ],
+    "notes": "Larger cap sets, including in dimension 8, and new heuristics for online bin packing, found by evolving programs."
+  },
+  {
+    "id": "alphatensor",
+    "title": "Matrix multiplication algorithms",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "Google DeepMind"
+    ],
+    "systems": [
+      "AlphaTensor"
+    ],
+    "contribution": "ALGORITHMIC_DISCOVERY",
+    "publication_status": "PEER_REVIEWED",
+    "formal_verification": "NONE",
+    "autonomy": "AI_AUTONOMOUS",
+    "publication_date": "2022-10-05",
+    "sources": [
+      "https://www.nature.com/articles/s41586-022-05172-4"
+    ],
+    "notes": "Finds matrix multiplication algorithms by reinforcement learning, including 4x4 matrices over Z/2 with 47 multiplications."
   }
 ]
