@@ -4,12 +4,36 @@ This file tracks corrections, rediscoveries, retractions, and disputes. Most AI 
 
 ## Entries
 
+### Review of this list, December 31, 2026
+
+Two external audits and a follow-up review were checked against primary sources. These entries were wrong or incomplete in this list; the results themselves did not change.
+
+- Gemini Erdős survey (Google DeepMind): the counts came from the abstract, not from the revised paper. See the entry below.
+- Ghys conjecture: the sole author is Jiesong Zhang; Disheng Xu is acknowledged, not an author. The theorem covers codimension one in general, not only complex dimension three, and the Lean proof assumes one classical theorem.
+- Weakly quasi-complete rings: Rethlas and Archon are systems, not organizations. The authors are at Peking University, IQuest Research, and other institutions.
+- Resolution of singularities: no source documents that AI found the proof. The entry is now marked as unconfirmed provenance and left out of discovery counts.
+- Erdős problem #124: the proof covers the first of two questions. The problem is still listed as open.
+- Fel's conjecture (Axiom Math): now listed as peer reviewed, with the journal reference.
+- Fermat's Last Theorem (Anthropic) and four-dimensional Yang-Mills (OpenAI): independent checks exist and are now credited in the verification status.
+- SU(2) Yang-Mills (Sussman and Alpöge) and the IMO 2024 result (Google DeepMind): changed from formally verified to partial. Lean covers one observable in the first and three of the four solved problems in the second.
+- Exponential Time Hypothesis, VP and VNP, matrix multiplication, and exotic four-spheres: the contribution type now matches across labs.
+
+### Conditional formal proofs
+
+These Lean proofs are complete, but only relative to mathematical results that they assume. This list previously marked the last three as formally verified.
+
+- Bounded gaps between primes (OpenAI): three explicit input axioms.
+- Extended Riemann Hypothesis for totally real and CM fields (Axiom Math): three published theorems, on the averaged Colmez and Brumer-Stark conjectures.
+- Log-concavity of stack-sorting fibers (Axiom Math): results of Brändén and Huh, among others. The counterexample in the same paper is unconditional.
+- Ghys conjecture (Zhang, Peking University): homotopy torus rigidity, proved by Hsiang and Wall in 1969.
+- Sources: [PrimeGaps186](https://github.com/openai/PrimeGaps186), [erh-totally-real](https://github.com/AxiomMath/erh-totally-real), [LogNarayana](https://github.com/AxiomMath/LogNarayana), [HolomorphicAnosov](https://github.com/frenzymath/HolomorphicAnosov)
+
 ### Google DeepMind, Gemini Erdős survey
 
 - Original claim: 700 problems surveyed, 4 proved.
-- Correction: the revised paper (arXiv v3) reports 5 seemingly novel autonomous solutions and 8 previously existing solutions identified.
-- Reason: the authors revised their classification after identifying an independent rediscovery.
-- Source: [arXiv:2601.22401 v3](https://arxiv.org/abs/2601.22401)
+- Correction: Table 1 of the revised paper (arXiv v3) reports 13 problems: 2 autonomous resolutions (#652, #1051), 2 partial solutions (#654, #1040), 4 independent rediscoveries, and 5 solutions identified in the literature.
+- Note: the arXiv abstract still says 5 novel and 8 existing solutions. This list used those numbers until December 31, 2026.
+- Source: [arXiv:2601.22401 v3](https://arxiv.org/abs/2601.22401v3)
 
 ### Anthropic, abc / Vojta / ERH (December 2026)
 
@@ -28,7 +52,7 @@ This file tracks corrections, rediscoveries, retractions, and disputes. Most AI 
 
 ### Lean scope narrower than the paper
 
-- Birch and Swinnerton-Dyer (OpenAI): the rank equality over Q only. The leading coefficient is undetermined in general.
+- Birch and Swinnerton-Dyer, December 19 (OpenAI): the rank equality over Q only. The December 25 release proves the full formula over number fields.
 - Riemann hypothesis for elliptic curves (OpenAI): higher symmetric powers are not formalized.
 - Tate conjecture for divisors (OpenAI): formalized in dimension at most two over finite fields.
 - Mumford-Tate for abelian varieties (OpenAI): not covered by the Lean formalization. This list previously marked it as partial.
@@ -57,19 +81,30 @@ This file tracks corrections, rediscoveries, retractions, and disputes. Most AI 
 
 ### OpenAI, October 2026 retractions
 
-- OpenAI withdrew three papers on October 7, 2026 due to a sign error in Weil classes.
+- OpenAI withdrew three papers on October 7, 2026 due to a sign error in Weil classes. They covered Weil classes on split abelian eightfolds, Kuga-Satake correspondences for K3 surfaces, and the rational Hodge conjecture for products of K3 surfaces.
 - Source: [openai/math history.md](https://github.com/openai/math/blob/main/history.md)
+
+### OpenAI, finiteness of Tate-Shafarevich groups
+
+- On December 25, 2026 OpenAI corrected one sentence, a generator count in the proof of Proposition 18.3. The theorem is unchanged.
+- Source: [openai/math history.md](https://github.com/openai/math/blob/main/history.md)
+
+### Kernel checks that did not finish
+
+- Birch and Swinnerton-Dyer over number fields (OpenAI): on the published commit, Lean's own kernel ran out of memory on nine of eleven challenges. With two author patches to solution files all 88 checks passed. The statements are the same.
+- Schanuel's conjecture and Zilber-Pink (OpenAI): one full replay with Lean's own kernel did not finish. The same replay with lean4lean passed, and nothing was rejected.
+- Sources: [full BSD](https://math.mit.edu/~drew/full-bsd/), [Schanuel](https://math.mit.edu/~drew/schanuel/), [Zilber-Pink](https://math.mit.edu/~drew/zilber-pink/)
 
 ### Millennium Prize Problems
 
-- The Clay Mathematics Institute still lists the Riemann Hypothesis and Navier-Stokes as active problems, and the Poincare conjecture as solved.
-- Proposed AI solutions to RH, Navier-Stokes, and the Birch and Swinnerton-Dyer rank conjecture do not have official Millennium Prize recognition.
+- The Clay Mathematics Institute still lists the Riemann Hypothesis and Navier-Stokes as active problems, and the Poincaré conjecture as solved.
+- Proposed AI solutions to RH, Navier-Stokes, and the Birch and Swinnerton-Dyer conjecture do not have official Millennium Prize recognition.
 - CMI issued official statements on September 10 and 11, 2026 (Navier-Stokes) and December 4, 2026, calling Alpöge's RH announcement "a moment of enormous historic significance" while reaffirming that formal verification does not bypass CMI's requirement for rigorous human understanding and unhurried evaluation.
 - Sources: [CMI update (Dec 4)](https://www.claymath.org/news/millennium-prize-problems-update/), [Navier-Stokes announcement (Sep 11)](https://www.claymath.org/news/navier-stokes-announcement/), [Millennium Prize Problems](https://www.claymath.org/millennium-problems/)
 
 ### Harmonic, Erdős problem #124
 
-- Status: statement mismatch. The Lean proof is kernel-verified, but there is a debated formalization subtlety relative to the intended problem.
+- Status: partial resolution. The kernel-verified proof answers the first of two questions. The problem page lists the problem as open and notes ambiguity about which statement Erdős intended.
 - Source: [erdosproblems.com/124](https://www.erdosproblems.com/124)
 
 ## Categories tracked

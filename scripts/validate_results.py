@@ -1,101 +1,122 @@
 #!/usr/bin/env python3
-"""Validate data/results.json against the contract in data/schema.json.
+"""Validate data/results.json.
 
-Checks required fields, enum values, date and id formats, unique ids, and URL
-schemes. No external dependencies. Exits 0 on success, 1 on failure.
+Field names and allowed values come from data/schema.json. The rules below cover
+what a schema cannot express: agreement between fields. No external
+dependencies. Exits 0 on success, 1 on failure.
 """
 import json
 import re
 import sys
+from datetime import date
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+DATA = Path(__file__).resolve().parent.parent / "data"
 
-ENUMS = {
-    "category": ["DISCOVERY", "FORMALIZATION", "BENCHMARK", "INFRASTRUCTURE"],
-    "contribution": [
-        "NEW_THEOREM", "OPEN_PROBLEM_RESOLUTION", "COUNTEREXAMPLE",
-        "IMPROVED_BOUND", "NEW_PROOF", "FORMALIZATION", "REDISCOVERY",
-        "ALGORITHMIC_DISCOVERY",
-    ],
-    "publication_status": [
-        "ANNOUNCED", "PREPRINT", "UNDER_REVIEW", "PEER_REVIEWED", "WITHDRAWN",
-    ],
-    "formal_verification": [
-        "NONE", "STATEMENT_ONLY", "PARTIAL", "FORMALLY_VERIFIED",
-        "INDEPENDENTLY_RECHECKED",
-    ],
-    "autonomy": [
-        "AI_AUTONOMOUS", "AI_LED", "HUMAN_AI_COLLABORATION",
-        "HUMAN_LED_AI_ASSISTED", "AI_FORMALIZATION_ONLY", "UNDISCLOSED",
-    ],
+SCOPES = {
+    "NONE": {None},
+    "STATEMENT_ONLY": {"STATEMENT_ONLY"},
+    "PARTIAL": {"PARTIAL", "CONDITIONAL"},
+    "FORMALLY_VERIFIED": {"FULL"},
+    "INDEPENDENTLY_RECHECKED": {"FULL"},
 }
+MANUSCRIPTS = {"PREPRINT", "TECHNICAL_REPORT", "JOURNAL_ARTICLE"}
+ARXIV_RE = re.compile(r"arxiv\.org/abs/(\d{4}\.\d{5})")
 
-REQUIRED = [
-    "id", "title", "category", "organizations", "contribution",
-    "publication_status", "formal_verification", "autonomy",
-    "publication_date", "sources",
-]
 
-DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-ID_RE = re.compile(r"^[a-z0-9-]+$")
+def load(name):
+    return json.loads((DATA / name).read_text(encoding="utf-8"))
+
+
+def check_fields(obj, schema):
+    """Check required and unknown fields, enums, and patterns."""
+    props = schema["properties"]
+    for key in schema["required"]:
+        if obj.get(key) in (None, "", []):
+            yield f"missing required field '{key}'"
+    for key, value in obj.items():
+        if key not in props:
+            yield f"unknown field '{key}'"
+            continue
+        allowed = props[key].get("enum")
+        if allowed and value not in allowed:
+            yield f"{key} '{value}' not in {allowed}"
+        pattern = props[key].get("pattern")
+        if pattern and not re.search(pattern, str(value)):
+            yield f"{key} '{value}' must match {pattern}"
+
+
+def check_reference(ref):
+    url, doi = ref.get("url", ""), ref.get("doi")
+    if not url.startswith(("http://", "https://")):
+        yield f"'{url}' is not an http(s) URL"
+    arxiv = ARXIV_RE.search(url)
+    if arxiv and doi != f"10.48550/arXiv.{arxiv[1]}":
+        yield f"{url} needs doi 10.48550/arXiv.{arxiv[1]}"
+    if ref.get("type") == "JOURNAL_ARTICLE" and not doi:
+        yield f"{url} is a journal article without a doi"
+    if doi and not ref.get("title"):
+        yield f"{url} has a doi but no title"
+
+
+def check_result(item, organizations):
+    """Check that the fields of one result agree with each other."""
+    refs = item.get("references", [])
+    roles = {r.get("role") for r in refs}
+    primary = {r.get("type") for r in refs if r.get("role") == "PRIMARY_RESEARCH"}
+    status = item.get("publication_status")
+    formal = item.get("formal_verification")
+
+    for name in item.get("organizations", []):
+        if name not in organizations:
+            yield f"organization '{name}' is not in organizations.json"
+    try:
+        date.fromisoformat(item.get("publication_date", ""))
+    except ValueError:
+        yield "publication_date is not a calendar date"
+    if item.get("sources") != [r.get("url") for r in refs]:
+        yield "sources must list the reference URLs in the same order"
+
+    if formal in SCOPES and item.get("verification_scope") not in SCOPES[formal]:
+        yield f"verification_scope '{item.get('verification_scope')}' does not fit {formal}"
+    if formal == "INDEPENDENTLY_RECHECKED" and "INDEPENDENT_VERIFICATION" not in roles:
+        yield f"{formal} needs an INDEPENDENT_VERIFICATION reference"
+
+    if status == "PEER_REVIEWED" and "JOURNAL_ARTICLE" not in primary:
+        yield f"{status} needs a JOURNAL_ARTICLE with role PRIMARY_RESEARCH"
+    if status == "PREPRINT" and not primary & MANUSCRIPTS:
+        yield f"{status} needs a manuscript with role PRIMARY_RESEARCH"
+    if status == "ANNOUNCED" and primary & MANUSCRIPTS:
+        yield f"{status} conflicts with a manuscript with role PRIMARY_RESEARCH"
+
+
+def validate(results, schema, organizations):
+    ref_schema = schema["properties"]["references"]["items"]
+    seen, previous = set(), "9999"
+    for item in results:
+        rid = item.get("id", "?")
+        errors = [*check_fields(item, schema), *check_result(item, organizations)]
+        for ref in item.get("references", []):
+            errors += [*check_fields(ref, ref_schema), *check_reference(ref)]
+        if rid in seen:
+            errors.append("duplicate id")
+        if item.get("publication_date", "") > previous:
+            errors.append("out of order, newest results come first")
+        seen.add(rid)
+        previous = item.get("publication_date", "")
+        yield from (f"{rid}: {error}" for error in errors)
 
 
 def main() -> int:
-    results_path = ROOT / "data" / "results.json"
-    try:
-        data = json.loads(results_path.read_text())
-    except json.JSONDecodeError as exc:
-        print(f"ERROR: results.json is not valid JSON: {exc}")
-        return 1
-
-    if not isinstance(data, list):
-        print("ERROR: results.json must be a JSON array")
-        return 1
-
-    errors = []
-    seen_ids = set()
-
-    for i, item in enumerate(data):
-        loc = f"results[{i}] ({item.get('id', '?')})"
-        if not isinstance(item, dict):
-            errors.append(f"{loc}: not an object")
-            continue
-
-        for key in REQUIRED:
-            if key not in item or item[key] in ("", None, []):
-                errors.append(f"{loc}: missing required field '{key}'")
-
-        rid = item.get("id", "")
-        if rid and not ID_RE.match(rid):
-            errors.append(f"{loc}: id '{rid}' must match {ID_RE.pattern}")
-        if rid and rid in seen_ids:
-            errors.append(f"{loc}: duplicate id '{rid}'")
-        if rid:
-            seen_ids.add(rid)
-
-        for key, allowed in ENUMS.items():
-            if key in item and item[key] not in allowed:
-                errors.append(f"{loc}: {key} '{item[key]}' not in {allowed}")
-
-        date = item.get("publication_date", "")
-        if date and not DATE_RE.match(date):
-            errors.append(f"{loc}: publication_date '{date}' must be YYYY-MM-DD")
-
-        for src in item.get("sources", []):
-            if not (src.startswith("http://") or src.startswith("https://")):
-                errors.append(f"{loc}: source '{src}' is not an http(s) URL")
-
-        if not isinstance(item.get("organizations"), list) or not item.get("organizations"):
-            errors.append(f"{loc}: organizations must be a non-empty list")
-
+    results = load("results.json")
+    organizations = {o["name"] for o in load("organizations.json")}
+    errors = list(validate(results, load("schema.json"), organizations))
     if errors:
         print(f"VALIDATION FAILED: {len(errors)} error(s)")
         for error in errors:
             print(f"  - {error}")
         return 1
-
-    print(f"OK: {len(data)} results valid")
+    print(f"OK: {len(results)} results valid")
     return 0
 
 

@@ -11,8 +11,8 @@ Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) workin
 1. Verify against a primary source first. Check the arXiv abstract page, the Nature article, or the lab's announcement. Confirm the title, arXiv ID or DOI, date, and authors before adding anything.
 2. Never fabricate. Do not invent a paper, arXiv ID, DOI, date, or result. If you cannot find a real source, do not add the entry. Report that you could not verify it.
 3. Confirm it is research mathematics (an open problem or a significant formalization), not a benchmark or competition score.
-4. Add one entry to [`data/results.json`](data/results.json), matching the schema in [`data/schema.json`](data/schema.json), then regenerate tables with `python3 scripts/generate_readme.py`.
-5. Link the canonical source (arXiv abs page, Nature DOI, or the official GitHub repo), not a secondary blog.
+4. Add one entry to [`data/results.json`](data/results.json), matching the schema in [`data/schema.json`](data/schema.json), then regenerate the README tables with `python3 scripts/generate_readme.py`. Do not edit text between `begin:` and `end:` markers by hand.
+5. Link the canonical source (arXiv abs page, Nature DOI, or the official GitHub repo), not a secondary blog. Give each reference a `type` and a `role`, and copy its URL to `sources`. References with a DOI also need the registered `title`.
 6. Mark verification status honestly using the four dimensions in [`METHODOLOGY.md`](METHODOLOGY.md): publication, formal verification, mathematical contribution, and human involvement.
 7. Update the Comparison table only if the change moves a dimension.
 
@@ -43,9 +43,10 @@ Guidance for AI agents (Claude Code, Cursor, Copilot, Codex, and similar) workin
 Before reporting a change complete, confirm:
 
 - `python3 scripts/validate_results.py` passes.
-- `README.md` still renders as valid markdown (tables intact).
+- `python3 scripts/generate_readme.py --check` passes.
+- The `Check DOIs` workflow passes. It needs network access to doi.org.
 - Every link points to a real, reachable source.
 - Dates use `YYYY-MM-DD` format.
-- The new row appears under the correct lab, in chronological order.
+- The new row appears under the correct lab, newest first.
 
 If anything is unverifiable, say so instead of implying success.

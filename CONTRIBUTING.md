@@ -12,8 +12,8 @@ A benchmark score or competition-problem solution on its own does not belong her
 
 1. Fork the repository and create a branch.
 2. Add or edit an entry in [`data/results.json`](data/results.json), matching [`data/schema.json`](data/schema.json).
-3. Run `python3 scripts/validate_results.py` and confirm it passes.
-4. Link a primary source: arXiv, Nature, the lab's own blog, or an official GitHub repository.
+3. Link a primary source: arXiv, Nature, the lab's own blog, or an official GitHub repository. Add the DOI and its registered title if the work has one.
+4. Run `python3 scripts/validate_results.py`, then `python3 scripts/generate_readme.py` to update the README tables.
 5. Mark the verification status honestly.
 6. Open a pull request with a short description.
 
