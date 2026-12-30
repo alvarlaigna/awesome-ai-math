@@ -786,9 +786,6 @@
     "organizations": [
       "Anonymous (hosted at IAS)"
     ],
-    "systems": [
-      "undisclosed"
-    ],
     "provenance": "UNCONFIRMED",
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "ANNOUNCED",
@@ -2765,7 +2762,7 @@
   },
   {
     "id": "erdos-728",
-    "title": "Erdős Problem #728",
+    "title": "Erdős problem #728",
     "category": "DISCOVERY",
     "field": "Number theory",
     "organizations": [

@@ -1,74 +1,105 @@
 #!/usr/bin/env python3
-"""Generate markdown tables from data/results.json, grouped by organization.
+"""Generate the result tables and counts in README.md from data/results.json.
 
-The JSON dataset in data/results.json is the source of truth. This script emits
-the per-organization tables so the README can stay in sync with the data.
+Text between a `<!-- begin:NAME -->` and `<!-- end:NAME -->` marker is replaced.
+Everything else in the README is written by hand.
 
 Usage:
-    python3 scripts/generate_readme.py            # print tables to stdout
-    python3 scripts/generate_readme.py --write    # write generated/tables.md
+    python3 scripts/generate_readme.py            # update README.md
+    python3 scripts/generate_readme.py --check    # exit 1 if README.md is stale
 """
 import json
+import re
 import sys
-from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+README = ROOT / "README.md"
 
-ORG_ORDER = [
-    "OpenAI", "Anthropic", "Google DeepMind", "Axiom Math",
-    "Harmonic", "Shanghai AI Laboratory", "DeepSeek", "Rethlas", "Archon",
-]
+# Labs with their own README section. All other results go to the "other" table.
+SECTIONS = ["OpenAI", "Anthropic", "Google DeepMind", "Axiom Math", "Meta"]
 
-
-def load():
-    results = json.loads((ROOT / "data" / "results.json").read_text())
-    orgs = json.loads((ROOT / "data" / "organizations.json").read_text())
-    return results, {o["name"]: o for o in orgs}
-
-
-def group_by_org(results):
-    grouped = defaultdict(list)
-    for result in results:
-        primary = result["organizations"][0]
-        grouped[primary].append(result)
-    return grouped
+VERIFICATION = {
+    "NONE": "None",
+    "STATEMENT_ONLY": "Statement only",
+    "PARTIAL": "Partial",
+    "FORMALLY_VERIFIED": "Verified",
+    "INDEPENDENTLY_RECHECKED": "Rechecked",
+}
 
 
-def render(results, orgs):
-    grouped = group_by_org(results)
-    lines = []
-    # Orgs missing from ORG_ORDER are appended alphabetically, never dropped.
-    for org_name in ORG_ORDER + sorted(set(grouped) - set(ORG_ORDER)):
-        entries = grouped.get(org_name, [])
-        if not entries:
-            continue
-        entries.sort(key=lambda r: r["publication_date"], reverse=True)
-        lines.append(f"## {org_name}\n")
-        lines.append("| Result | Date | Reference | Verification |")
-        lines.append("|---|---|---|---|")
-        for entry in entries:
-            title = entry["title"]
-            date = entry["publication_date"]
-            source = entry["sources"][0]
-            verification = entry["formal_verification"].replace("_", " ").title()
-            lines.append(f"| {title} | {date} | [source]({source}) | {verification} |")
-        lines.append("")
-    return "\n".join(lines)
+def verification(result):
+    if result.get("verification_scope") == "CONDITIONAL":
+        return "Conditional"
+    return VERIFICATION[result["formal_verification"]]
 
 
-def main():
-    write = "--write" in sys.argv
-    results, orgs = load()
-    output = render(results, orgs)
-    if write:
-        out_dir = ROOT / "generated"
-        out_dir.mkdir(exist_ok=True)
-        (out_dir / "tables.md").write_text(output)
-        print(f"Wrote {out_dir / 'tables.md'}")
-    else:
-        print(output)
+def credit(result, with_organizations):
+    people = result.get("human_contributors", [])
+    if len(people) > 3:
+        people = [f"{people[0]} et al."]
+    systems = result.get("systems", [])
+    if result.get("provenance") == "UNCONFIRMED":
+        systems = ["AI use unconfirmed"]
+    parts = [people, systems]
+    if with_organizations:
+        parts.insert(0, result["organizations"])
+    return " / ".join(", ".join(part) for part in parts if part)
+
+
+def reference(ref):
+    link = f"[{ref['label']}]({ref['url']})"
+    if "doi" in ref:
+        link += f" ([DOI](https://doi.org/{ref['doi']}))"
+    return link
+
+
+def table(results, with_organizations=False):
+    lead = "Organization / People / System" if with_organizations else "People / System"
+    lines = [f"| Result | Date | {lead} | Verification | References |", "|---|---|---|---|---|"]
+    for r in results:
+        cells = [
+            r["title"], r["publication_date"], credit(r, with_organizations),
+            verification(r), ", ".join(map(reference, r["references"])),
+        ]
+        lines.append(f"| {' | '.join(cells)} |")
+    return "\n" + "\n".join(lines) + "\n"
+
+
+def blocks(results):
+    out = {"count": str(len(results))}
+    for name in SECTIONS:
+        out[name] = table([r for r in results if r["organizations"][0] == name])
+    out["other"] = table(
+        [r for r in results if r["organizations"][0] not in SECTIONS],
+        with_organizations=True,
+    )
+    return out
+
+
+def render(text, results):
+    for name, body in blocks(results).items():
+        pattern = rf"(<!-- begin:{re.escape(name)} -->).*?(<!-- end:{re.escape(name)} -->)"
+        text, found = re.subn(pattern, lambda m: m[1] + body + m[2], text, flags=re.S)
+        if found != 1:
+            raise SystemExit(f"README.md needs exactly one '{name}' block, found {found}")
+    return text
+
+
+def main() -> int:
+    results = json.loads((ROOT / "data" / "results.json").read_text(encoding="utf-8"))
+    current = README.read_text(encoding="utf-8")
+    updated = render(current, results)
+    if "--check" in sys.argv:
+        if updated != current:
+            print("README.md is stale. Run: python3 scripts/generate_readme.py")
+            return 1
+        print("OK: README.md matches data/results.json")
+        return 0
+    README.write_text(updated, encoding="utf-8")
+    print(f"Updated README.md from {len(results)} results")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
