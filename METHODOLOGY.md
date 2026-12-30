@@ -11,7 +11,7 @@ A result qualifies if it was produced with a frontier AI system and it either:
 
 Benchmark scores and competition-problem solutions on their own do not qualify. This list is about frontier research mathematics.
 
-Exception: if a significant result has no documented AI origin but is widely discussed as AI-assisted, it can be listed with `provenance: UNCONFIRMED`. Such entries are left out of discovery counts.
+One listed result, the resolution of singularities, has no documented AI origin. It carries `provenance: UNCONFIRMED` and is left out of discovery counts.
 
 Note on categories: the dataset also carries `BENCHMARK` and `INFRASTRUCTURE` entries (for example, IMO results and theorem-proving systems). These are context, not discoveries. The core index is the `DISCOVERY` and `FORMALIZATION` entries; benchmarks and infrastructure are kept for completeness and are marked as such.
 

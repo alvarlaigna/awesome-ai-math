@@ -54,7 +54,7 @@
     color: var(--text);
   }
   .controls input { flex: 1; min-width: 220px; }
-  .controls select { min-width: 160px; }
+  .controls select { flex: 0 1 150px; min-width: 0; }
   main { max-width: 900px; margin: 0 auto; padding: 20px 24px 60px; }
   .result {
     background: var(--card);
@@ -78,12 +78,16 @@
   .badge.verified { background: #dafbe1; border-color: #aceebb; color: var(--green); }
   .badge.partial { background: #fff8c5; border-color: #d4a72c; color: var(--amber); }
   .badge.none { background: #ffebe9; border-color: #ffcecb; color: var(--red); }
-  .badge.statement { background: #fff8c5; border-color: #d4a72c; color: var(--amber); }
   .badge.discovery { background: #ddf4ff; border-color: #54aeff; color: var(--blue); }
   .org { font-weight: 600; }
   .sources a { color: var(--accent); text-decoration: none; margin-right: 10px; font-size: 13px; }
   .sources a:hover { text-decoration: underline; }
   .notes { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  @media (max-width: 640px) {
+    .controls { position: static; }
+    .controls input { flex-basis: 100%; }
+    .controls select { flex: 1 1 40%; }
+  }
   .empty { color: var(--muted); text-align: center; padding: 40px; }
   a.gh-link { color: var(--accent); }
 </style>
@@ -97,23 +101,12 @@
 </header>
 
 <div class="controls">
-  <input id="search" type="text" placeholder="Search results, fields, labs, models, contributors">
-  <select id="org-filter"><option value="">All labs</option></select>
-  <select id="category-filter">
-    <option value="">All categories</option>
-    <option value="DISCOVERY">Discovery</option>
-    <option value="FORMALIZATION">Formalization</option>
-    <option value="BENCHMARK">Benchmark</option>
-    <option value="INFRASTRUCTURE">Infrastructure</option>
-  </select>
-  <select id="verification-filter">
-    <option value="">All verification</option>
-    <option value="FORMALLY_VERIFIED">Formally verified</option>
-    <option value="INDEPENDENTLY_RECHECKED">Independently rechecked</option>
-    <option value="PARTIAL">Partial</option>
-    <option value="STATEMENT_ONLY">Statement only</option>
-    <option value="NONE">None</option>
-  </select>
+  <input id="search" type="text" aria-label="Search" placeholder="Search results, fields, labs, models, contributors">
+  <select id="organization" aria-label="Organization"><option value="">All organizations</option></select>
+  <select id="category" aria-label="Category"><option value="">All categories</option></select>
+  <select id="verification" aria-label="Formal verification"><option value="">All verification</option></select>
+  <select id="contribution" aria-label="Contribution"><option value="">All contributions</option></select>
+  <select id="autonomy" aria-label="AI involvement"><option value="">All AI roles</option></select>
 </div>
 
 <main id="results"></main>
@@ -124,18 +117,49 @@ let allResults = [];
 
 const $ = (id) => document.getElementById(id);
 
-function label(enumValue) {
-  return (enumValue || "")
-    .toLowerCase()
-    .split("_")
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(" ");
+// Each filter maps a result to the values it can be filtered by.
+const FILTERS = {
+  organization: (r) => r.organizations,
+  category: (r) => [r.category],
+  verification: (r) => [verification(r)],
+  contribution: (r) => [r.contribution],
+  autonomy: (r) => [r.autonomy],
+};
+
+const LABELS = {
+  AI_AUTONOMOUS: "AI autonomous",
+  AI_LED: "AI led",
+  HUMAN_AI_COLLABORATION: "Human-AI collaboration",
+  HUMAN_LED_AI_ASSISTED: "Human led, AI assisted",
+  AI_FORMALIZATION_ONLY: "AI formalization only",
+  UNDISCLOSED: "AI role undisclosed",
+  NONE: "No formal proof",
+};
+
+const BADGE_CLASS = {
+  FORMALLY_VERIFIED: "verified",
+  INDEPENDENTLY_RECHECKED: "verified",
+  CONDITIONAL: "partial",
+  PARTIAL: "partial",
+  STATEMENT_ONLY: "partial",
+  NONE: "none",
+};
+
+function verification(r) {
+  return r.verification_scope === "CONDITIONAL" ? "CONDITIONAL" : r.formal_verification;
 }
 
-function verificationClass(value) {
-  if (value === "FORMALLY_VERIFIED" || value === "INDEPENDENTLY_RECHECKED") return "verified";
-  if (value === "PARTIAL" || value === "STATEMENT_ONLY") return "partial";
-  return "none";
+function label(value) {
+  const text = value.replaceAll("_", " ").toLowerCase();
+  return LABELS[value] || text.charAt(0).toUpperCase() + text.slice(1);
+}
+
+function escapeHtml(text) {
+  return String(text).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
+function norm(s) {
+  return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 }
 
 async function load() {
@@ -144,6 +168,7 @@ async function load() {
     if (!res.ok) throw new Error(res.status);
     allResults = await res.json();
     populateFilters();
+    renderStats();
     render();
   } catch (err) {
     $("results").innerHTML = '<div class="empty">Could not load data. Check the console for details.</div>';
@@ -152,91 +177,79 @@ async function load() {
 }
 
 function populateFilters() {
-  const orgs = [...new Set(allResults.flatMap((r) => r.organizations || []))].sort();
-  const orgSel = $("org-filter");
-  orgs.forEach((o) => {
-    const opt = document.createElement("option");
-    opt.value = o;
-    opt.textContent = o;
-    orgSel.appendChild(opt);
-  });
+  for (const [id, values] of Object.entries(FILTERS)) {
+    const text = id === "organization" ? (v) => v : label;
+    [...new Set(allResults.flatMap(values))]
+      .sort((a, b) => text(a).localeCompare(text(b)))
+      .forEach((v) => $(id).add(new Option(text(v), v)));
+  }
 }
 
-function norm(s) {
-  return (s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+function renderStats() {
+  const count = (test) => allResults.filter(test).length;
+  const discoveries = count((r) =>
+    r.category === "DISCOVERY" && !r.provenance && r.autonomy !== "AI_FORMALIZATION_ONLY");
+  const rechecked = count((r) => r.formal_verification === "INDEPENDENTLY_RECHECKED");
+  const complete = rechecked + count((r) => r.formal_verification === "FORMALLY_VERIFIED");
+  $("stats").textContent =
+    `${allResults.length} results, including ${discoveries} AI-assisted discoveries. ` +
+    `${complete} are fully formalized, ${rechecked} of them independently rechecked.`;
 }
 
 function matches(r, query) {
-  const hay = [
+  const text = [
     r.title, r.field, r.notes,
-    ...(r.organizations || []),
-    ...(r.systems || []),
-    ...(r.human_contributors || []),
+    ...r.organizations, ...(r.systems || []), ...(r.human_contributors || []),
   ].join(" ");
-  return norm(hay).includes(norm(query));
+  return norm(text).includes(norm(query));
+}
+
+function badge(text, cls = "") {
+  return `<span class="badge ${cls}">${escapeHtml(text)}</span>`;
+}
+
+function link(url, text, title = "") {
+  return `<a href="${escapeHtml(url)}" title="${escapeHtml(title)}" target="_blank" rel="noopener">${escapeHtml(text)}</a>`;
+}
+
+function reference(ref) {
+  const main = link(ref.url, ref.label, ref.title || label(ref.role));
+  return ref.doi ? main + link(`https://doi.org/${ref.doi}`, "DOI", ref.doi) : main;
+}
+
+function card(r) {
+  const badges = [
+    badge(label(r.category), ["DISCOVERY", "FORMALIZATION"].includes(r.category) ? "discovery" : ""),
+    badge(label(verification(r)), BADGE_CLASS[verification(r)]),
+    badge(label(r.publication_status)),
+    badge(label(r.contribution)),
+    r.provenance ? badge("AI use unconfirmed", "partial") : badge(label(r.autonomy)),
+  ];
+  const credits = [r.systems, r.human_contributors].filter(Boolean).map((names) => " - " + escapeHtml(names.join(", ")));
+  return `
+    <div class="result">
+      <h3>${escapeHtml(r.title)}</h3>
+      <div class="meta">${escapeHtml([r.publication_date, r.field].filter(Boolean).join(" - "))}</div>
+      <div class="badges">${badges.join("")}</div>
+      <div class="meta"><span class="org">${escapeHtml(r.organizations.join(", "))}</span>${credits.join("")}</div>
+      <div class="sources">${(r.references || []).map(reference).join("")}</div>
+      ${r.notes ? `<div class="notes">${escapeHtml(r.notes)}</div>` : ""}
+    </div>`;
 }
 
 function render() {
-  const q = $("search").value.trim();
-  const org = $("org-filter").value;
-  const cat = $("category-filter").value;
-  const ver = $("verification-filter").value;
+  const query = $("search").value.trim();
+  const shown = allResults.filter((r) =>
+    (!query || matches(r, query)) &&
+    Object.entries(FILTERS).every(([id, values]) => !$(id).value || values(r).includes($(id).value)));
 
-  const filtered = allResults.filter((r) => {
-    if (q && !matches(r, q)) return false;
-    if (org && !(r.organizations || []).includes(org)) return false;
-    if (cat && r.category !== cat) return false;
-    if (ver && r.formal_verification !== ver) return false;
-    return true;
-  });
-
-  filtered.sort((a, b) => b.publication_date.localeCompare(a.publication_date));
-
-  const stats = `${allResults.length} results, ${new Set(allResults.map((r) => r.organizations[0])).size} labs, ` +
-    `${allResults.filter((r) => r.formal_verification === "FORMALLY_VERIFIED" || r.formal_verification === "INDEPENDENTLY_RECHECKED").length} machine-verified`;
-  $("stats").textContent = stats;
-
-  const resultsEl = $("results");
-  if (filtered.length === 0) {
-    resultsEl.innerHTML = '<div class="empty">No results match your filters.</div>';
-    return;
-  }
-
-  resultsEl.innerHTML = filtered.map((r) => {
-    const badges = [];
-    if (r.category === "DISCOVERY") badges.push('<span class="badge discovery">Discovery</span>');
-    if (r.category === "FORMALIZATION") badges.push('<span class="badge discovery">Formalization</span>');
-    if (r.category === "BENCHMARK") badges.push('<span class="badge">Benchmark</span>');
-    if (r.category === "INFRASTRUCTURE") badges.push('<span class="badge">Infrastructure</span>');
-    badges.push(`<span class="badge ${verificationClass(r.formal_verification)}">${label(r.formal_verification)}</span>`);
-    badges.push(`<span class="badge">${label(r.contribution)}</span>`);
-    if (r.autonomy && r.autonomy !== "UNDISCLOSED") {
-      badges.push(`<span class="badge">${label(r.autonomy)}</span>`);
-    }
-
-    const orgs = (r.organizations || []).map((o) => `<span class="org">${o}</span>`).join(", ");
-    const systems = (r.systems || []).length ? ` - ${r.systems.join(", ")}` : "";
-    const contributors = (r.human_contributors || []).length
-      ? ` - ${r.human_contributors.join(", ")}` : "";
-    const sources = (r.sources || []).map((s, i) => `<a href="${s}" target="_blank" rel="noopener">source ${i + 1}</a>`).join("");
-    const notes = r.notes ? `<div class="notes">${r.notes}</div>` : "";
-
-    return `
-      <div class="result">
-        <h3>${r.title}</h3>
-        <div class="meta">${r.publication_date}${r.field ? " - " + r.field : ""}</div>
-        <div class="badges">${badges.join("")}</div>
-        <div class="meta">${orgs}${systems}${contributors}</div>
-        <div class="sources">${sources}</div>
-        ${notes}
-      </div>`;
-  }).join("");
+  $("results").innerHTML = shown.length
+    ? shown.map(card).join("")
+    : '<div class="empty">No results match your filters.</div>';
 }
 
 $("search").addEventListener("input", render);
-$("org-filter").addEventListener("change", render);
-$("category-filter").addEventListener("change", render);
-$("verification-filter").addEventListener("change", render);
+Object.keys(FILTERS).forEach((id) => $(id).addEventListener("change", render));
 
 load();
 </script>
