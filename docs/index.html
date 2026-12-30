@@ -123,7 +123,7 @@ const FILTERS = {
   category: (r) => [r.category],
   verification: (r) => [verification(r)],
   contribution: (r) => [r.contribution],
-  autonomy: (r) => [r.autonomy],
+  autonomy: (r) => [autonomy(r)],
 };
 
 const LABELS = {
@@ -133,6 +133,7 @@ const LABELS = {
   HUMAN_LED_AI_ASSISTED: "Human led, AI assisted",
   AI_FORMALIZATION_ONLY: "AI formalization only",
   UNDISCLOSED: "AI role undisclosed",
+  UNCONFIRMED: "AI use unconfirmed",
   NONE: "No formal proof",
 };
 
@@ -147,6 +148,10 @@ const BADGE_CLASS = {
 
 function verification(r) {
   return r.verification_scope === "CONDITIONAL" ? "CONDITIONAL" : r.formal_verification;
+}
+
+function autonomy(r) {
+  return r.provenance || r.autonomy;
 }
 
 function label(value) {
@@ -187,13 +192,14 @@ function populateFilters() {
 
 function renderStats() {
   const count = (test) => allResults.filter(test).length;
-  const discoveries = count((r) =>
-    r.category === "DISCOVERY" && !r.provenance && r.autonomy !== "AI_FORMALIZATION_ONLY");
+  const discoveries = count((r) => r.category === "DISCOVERY");
+  const documented = count((r) => r.category === "DISCOVERY" && !r.provenance);
   const rechecked = count((r) => r.formal_verification === "INDEPENDENTLY_RECHECKED");
   const complete = rechecked + count((r) => r.formal_verification === "FORMALLY_VERIFIED");
   $("stats").textContent =
-    `${allResults.length} results, including ${discoveries} AI-assisted discoveries. ` +
-    `${complete} are fully formalized, ${rechecked} of them independently rechecked.`;
+    `${allResults.length} records: ${discoveries} discoveries, ${documented} of them with documented AI use. ` +
+    `${complete} are fully formalized, ${rechecked} of them independently rechecked. ` +
+    "Some records cover several papers or parallel solutions.";
 }
 
 function matches(r, query) {
@@ -214,7 +220,8 @@ function link(url, text, title = "") {
 
 function reference(ref) {
   const main = link(ref.url, ref.label, ref.title || label(ref.role));
-  return ref.doi ? main + link(`https://doi.org/${ref.doi}`, "DOI", ref.doi) : main;
+  const doiUrl = ref.doi ? `https://doi.org/${ref.doi}` : ref.url;
+  return doiUrl === ref.url ? main : main + link(doiUrl, "DOI", ref.doi);
 }
 
 function card(r) {
@@ -223,7 +230,7 @@ function card(r) {
     badge(label(verification(r)), BADGE_CLASS[verification(r)]),
     badge(label(r.publication_status)),
     badge(label(r.contribution)),
-    r.provenance ? badge("AI use unconfirmed", "partial") : badge(label(r.autonomy)),
+    badge(label(autonomy(r)), r.provenance ? "partial" : ""),
   ];
   const credits = [r.systems, r.human_contributors].filter(Boolean).map((names) => " - " + escapeHtml(names.join(", ")));
   return `
