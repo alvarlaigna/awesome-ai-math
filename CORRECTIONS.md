@@ -14,7 +14,7 @@ Two external audits and a follow-up review were checked against primary sources.
 - Resolution of singularities: no source documents that AI found the proof. The entry is now marked as unconfirmed provenance and left out of discovery counts.
 - Erdős problem #124: the proof covers the first of two questions. The problem is still listed as open.
 - Fel's conjecture (Axiom Math): now listed as peer reviewed, with the journal reference.
-- Fermat's Last Theorem (Anthropic) and four-dimensional Yang-Mills (OpenAI): independent checks were missing and are now linked.
+- Fermat's Last Theorem (Anthropic) and four-dimensional Yang-Mills (OpenAI): independent checks exist and are now credited in the verification status.
 - SU(2) Yang-Mills (Sussman and Alpöge) and the IMO 2024 result (Google DeepMind): changed from formally verified to partial. Lean covers one observable in the first and three of the four solved problems in the second.
 - Exponential Time Hypothesis, VP and VNP, matrix multiplication, and exotic four-spheres: the contribution type now matches across labs.
 
