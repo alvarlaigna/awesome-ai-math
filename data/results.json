@@ -10,7 +10,7 @@
     "systems": [
       "internal model"
     ],
-    "contribution": "COUNTEREXAMPLE",
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
     "formal_verification": "FORMALLY_VERIFIED",
     "verification_scope": "FULL",
@@ -2968,7 +2968,7 @@
         "title": "Optimal bounds for the length and number of unit fraction representations"
       }
     ],
-    "notes": "Family 025. The longest shortest expansion at denominator b has length of order log log b. Bloom and van Doorn rewrote and simplified the proofs."
+    "notes": "Family 025. The largest minimum length at denominator b has order log log b. Bloom and van Doorn rewrote and simplified the proofs."
   },
   {
     "id": "nagata-conjecture",
@@ -4673,7 +4673,7 @@
         "title": "Dictators are most informative"
       }
     ],
-    "notes": "Joint work with the Chinese University of Hong Kong, released at the same time as independent proofs. OpenAI's family 119 also covers the conjecture."
+    "notes": "Joint work with the Chinese University of Hong Kong, released at about the same time as independent proofs. OpenAI's family 119 also covers the conjecture."
   },
   {
     "id": "navier-stokes",
@@ -4794,7 +4794,7 @@
         "role": "ORIGINAL_ANNOUNCEMENT"
       }
     ],
-    "notes": "Forced blow-up for porous media, Boussinesq, and Euler made public Sep 8 (Boussinesq and Euler obtained Aug 15); unforced Navier-Stokes preprint and Lean Nov 20; Euler paper with Coiculescu Nov 19. The program that checks the numerical certificate with interval arithmetic was published Dec 31; the authors report a complete run that passed, outside Lean. Buckmaster describes the work as a personal collaboration without employer involvement."
+    "notes": "Forced Euler and Boussinesq blow-up made public Sep 8, unforced Navier-Stokes Nov 20, Euler paper with Coiculescu Nov 19. Lean does not cover the numerical certificate; its interval-arithmetic checker was published Dec 31, and the authors report a complete run that passed. Buckmaster describes the work as a personal collaboration without employer involvement."
   },
   {
     "id": "nilradical-kourovka",
@@ -5027,7 +5027,7 @@
         "title": "Erdős-Sós via random cyclic orderings"
       }
     ],
-    "notes": "Erdős problem 548, solved in Epoch AI's FrontierMath Erdős benchmark. Riordan and Scott later shortened the proof."
+    "notes": "Erdős problem 548, solved in Epoch AI's FrontierMath Erdős benchmark. Riordan and Scott later gave a simplified proof."
   },
   {
     "id": "percolation-zd",
@@ -5902,7 +5902,7 @@
         "title": "Short proofs in combinatorics and number theory"
       }
     ],
-    "notes": "On small prime factors of binomial coefficients, splitting additive bases, and the distribution of multiples of primes."
+    "notes": "On small prime factors of binomial coefficients, splitting additive bases, and the distribution of a fixed irrational number times the primes."
   },
   {
     "id": "math-inc-sphere-packing",
