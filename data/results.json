@@ -957,14 +957,15 @@
     ],
     "contribution": "OPEN_PROBLEM_RESOLUTION",
     "publication_status": "PREPRINT",
-    "formal_verification": "FORMALLY_VERIFIED",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
     "verification_scope": "FULL",
     "proof_assistant": "Lean",
     "autonomy": "UNDISCLOSED",
     "publication_date": "2026-12-12",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-      "https://github.com/openai/math/blob/main/lean/docs/382.md"
+      "https://github.com/openai/math/blob/main/lean/docs/382.md",
+      "https://math.mit.edu/~drew/leopoldt/"
     ],
     "references": [
       {
@@ -978,9 +979,60 @@
         "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
         "type": "REPOSITORY",
         "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "recheck by Sutherland",
+        "url": "https://math.mit.edu/~drew/leopoldt/",
+        "type": "TECHNICAL_REPORT",
+        "role": "INDEPENDENT_VERIFICATION"
       }
     ],
-    "notes": "Family 382; pi and the odd zeta values are shown to be jointly algebraically independent."
+    "notes": "Family 382; pi and the odd zeta values are shown to be jointly algebraically independent. Sutherland rechecked this statement together with Leopoldt's conjecture."
+  },
+  {
+    "id": "leopoldt",
+    "title": "Leopoldt's conjecture and the Gross-Kuz'min conjecture",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-12",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/382.md",
+      "https://math.mit.edu/~drew/leopoldt/"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/382.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "recheck by Sutherland",
+        "url": "https://math.mit.edu/~drew/leopoldt/",
+        "type": "TECHNICAL_REPORT",
+        "role": "INDEPENDENT_VERIFICATION"
+      }
+    ],
+    "notes": "Family 382. For every number field and every prime. Gross's leading-term formula is not formalized."
   },
   {
     "id": "abc-vojta-statements",
@@ -1342,7 +1394,9 @@
     "publication_date": "2026-11-24",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-      "https://github.com/openai/math/blob/main/lean/docs/107.md"
+      "https://github.com/openai/math/blob/main/lean/docs/107.md",
+      "https://arxiv.org/abs/2610.28627",
+      "https://arxiv.org/abs/2611.09716"
     ],
     "references": [
       {
@@ -1356,6 +1410,22 @@
         "url": "https://github.com/openai/math/blob/main/lean/docs/107.md",
         "type": "REPOSITORY",
         "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "constructive proof of the upper bound, arXiv:2610.28627",
+        "url": "https://arxiv.org/abs/2610.28627",
+        "type": "PREPRINT",
+        "role": "RELATED_WORK",
+        "doi": "10.48550/arXiv.2610.28627",
+        "title": "Matrix Multiplication from Polynomial Packings: A Constructive and Elementary Proof of $ω\\le9/4$"
+      },
+      {
+        "label": "exposition, arXiv:2611.09716",
+        "url": "https://arxiv.org/abs/2611.09716",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.09716",
+        "title": "Tensor value and the 9/4 bound for matrix multiplication"
       }
     ],
     "notes": "Family 107. Equality over every field, for division-free programs that compute formal polynomial identities. The upper bound was released on October 6."
@@ -1380,7 +1450,8 @@
     "publication_date": "2026-11-24",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf",
-      "https://github.com/openai/math/blob/main/lean/docs/380.md"
+      "https://github.com/openai/math/blob/main/lean/docs/380.md",
+      "https://arxiv.org/abs/2612.02217"
     ],
     "references": [
       {
@@ -1394,6 +1465,14 @@
         "url": "https://github.com/openai/math/blob/main/lean/docs/380.md",
         "type": "REPOSITORY",
         "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2612.02217",
+        "url": "https://arxiv.org/abs/2612.02217",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.02217",
+        "title": "How OpenAI Solved the $L_\\infty$-Norm Contraction Problem in Polynomial Time"
       }
     ],
     "notes": "Resolves Smale's 9th problem. Lean covers rational data; the paper also treats real coefficients."
@@ -1809,7 +1888,8 @@
     "publication_date": "2026-10-26",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/Local-smoothing-for-the-Euclidean-wave-equation-October-25-2026/paper.pdf",
-      "https://github.com/openai/math/blob/main/lean/docs/079.md"
+      "https://github.com/openai/math/blob/main/lean/docs/079.md",
+      "https://arxiv.org/abs/2611.30274"
     ],
     "references": [
       {
@@ -1823,6 +1903,14 @@
         "url": "https://github.com/openai/math/blob/main/lean/docs/079.md",
         "type": "REPOSITORY",
         "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.30274",
+        "url": "https://arxiv.org/abs/2611.30274",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.30274",
+        "title": "OpenAI's proof of the local smoothing conjecture: A harmonic analytic perspective"
       }
     ],
     "notes": "Family 079. Restriction and Bochner-Riesz bounds hold in the interior of the conjectured ranges."
@@ -1847,7 +1935,8 @@
     "publication_date": "2026-10-26",
     "sources": [
       "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
-      "https://github.com/openai/math/blob/main/lean/docs/378.md"
+      "https://github.com/openai/math/blob/main/lean/docs/378.md",
+      "https://arxiv.org/abs/2611.00517"
     ],
     "references": [
       {
@@ -1861,6 +1950,14 @@
         "url": "https://github.com/openai/math/blob/main/lean/docs/378.md",
         "type": "REPOSITORY",
         "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.00517",
+        "url": "https://arxiv.org/abs/2611.00517",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.00517",
+        "title": "Limits and Constants of OpenAI's Claimed ETH Refutation"
       }
     ],
     "notes": "Subexponential 3-SAT algorithm. Lean proves a slightly weaker time bound than the paper, sufficient to refute ETH."
@@ -2033,6 +2130,73 @@
     "notes": "Uniform over all number fields; the bound is weaker than the December ERH results."
   },
   {
+    "id": "selmer-converse",
+    "title": "Selmer converse for elliptic curves at every prime",
+    "category": "DISCOVERY",
+    "field": "Arithmetic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-07",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf",
+      "https://arxiv.org/abs/2612.09147"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "exposition, arXiv:2612.09147",
+        "url": "https://arxiv.org/abs/2612.09147",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.09147",
+        "title": "Notes on the $p$-converse to the Gross--Zagier and Kolyvagin theorem for odd $p$, as announced by OpenAI"
+      }
+    ],
+    "notes": "Family 002. If a p-power Selmer group has corank 0 or 1, the curve has that analytic rank and Mordell-Weil rank. The cited notes treat odd primes and take the automorphic lower bound from the announced proof."
+  },
+  {
+    "id": "hilbert-tenth-q",
+    "title": "Hilbert's tenth problem over the rational numbers",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-07",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/main.pdf"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-October-6-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      }
+    ],
+    "notes": "Family 004. No algorithm decides whether a polynomial with integer coefficients has a rational zero."
+  },
+  {
     "id": "hodge-cm-abelian",
     "title": "Rational Hodge conjecture for CM abelian varieties",
     "category": "DISCOVERY",
@@ -2107,6 +2271,1713 @@
       }
     ],
     "notes": "Family 003; covers all Dirichlet L-functions. Main result of the family, stronger than the alternate 11/12 proof."
+  },
+  {
+    "id": "siegel-zeros",
+    "title": "Landau-Siegel zeros do not exist",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/003.md",
+      "https://arxiv.org/abs/2610.15483",
+      "https://arxiv.org/abs/2610.21099"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Uniform-exclusion-of-Landau-Siegel-zeros-October-1-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/003.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.15483",
+        "url": "https://arxiv.org/abs/2610.15483",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.15483",
+        "title": "On the OpenAI proof that Landau-Siegel zeros do not exist"
+      },
+      {
+        "label": "exposition, arXiv:2610.21099",
+        "url": "https://arxiv.org/abs/2610.21099",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.21099",
+        "title": "A simpler proof that there are no Landau--Siegel zeros"
+      }
+    ],
+    "notes": "Family 003. One absolute constant keeps the real zeros of all real primitive Dirichlet L-functions away from 1."
+  },
+  {
+    "id": "two-point-chowla",
+    "title": "Two-point Chowla conjecture and corrected Elliott conjecture",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/007.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/007.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 007. Ordinary averages, without logarithmic weights, for two-point correlations of multiplicative functions."
+  },
+  {
+    "id": "deligne-drinfeld",
+    "title": "Deligne-Drinfeld conjecture",
+    "category": "DISCOVERY",
+    "field": "Algebraic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/008.md",
+      "https://arxiv.org/abs/2610.15592"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Deligne-Drinfeld-conjecture-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/008.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.15592",
+        "url": "https://arxiv.org/abs/2610.15592",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.15592",
+        "title": "The Deligne--Drinfeld conjecture after OpenAI"
+      }
+    ],
+    "notes": "Family 008. The rational Grothendieck-Teichmüller Lie algebra is free with one generator in each odd weight from 3. The graph-complex consequences are not formalized."
+  },
+  {
+    "id": "irrationality-exponent-pi",
+    "title": "The irrationality exponent of pi is 2",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/017.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-irrationality-exponent-of-pi-is-2-September-24-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/017.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 017. The consequence for the Flint Hills series is not formalized."
+  },
+  {
+    "id": "short-egyptian-fractions",
+    "title": "Optimal length of Egyptian fractions",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/025.md",
+      "https://arxiv.org/abs/2611.33241"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Short-Egyptian-fractions-September-25-2026/Short-Egyptian-fractions-September-25-2026.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/025.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.33241",
+        "url": "https://arxiv.org/abs/2611.33241",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.33241",
+        "title": "Optimal bounds for the length and number of unit fraction representations"
+      }
+    ],
+    "notes": "Family 025. The longest shortest expansion at denominator b has length of order log log b. Bloom and van Doorn rewrote and simplified the proofs."
+  },
+  {
+    "id": "nagata-conjecture",
+    "title": "Nagata's conjecture on plane curves",
+    "category": "DISCOVERY",
+    "field": "Algebraic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/039.md",
+      "https://arxiv.org/abs/2610.30050",
+      "https://arxiv.org/abs/2612.12634"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Nagatas-Conjecture-for-Plane-Curves-September-23-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/039.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.30050",
+        "url": "https://arxiv.org/abs/2610.30050",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.30050",
+        "title": "On OpenAI's proof of the Nagata conjecture"
+      },
+      {
+        "label": "exposition, arXiv:2612.12634",
+        "url": "https://arxiv.org/abs/2612.12634",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.12634",
+        "title": "Nagata's conjecture and multipoint Seshadri constants via Newton--Okounkov bodies"
+      }
+    ],
+    "notes": "Family 039. A second paper extends the result to maximal Seshadri constants on polarized surfaces."
+  },
+  {
+    "id": "lagrangian-fibrations",
+    "title": "Bases of Lagrangian fibrations are projective spaces",
+    "category": "DISCOVERY",
+    "field": "Algebraic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Projective-Space-Bases-of-Lagrangian-Fibrations-September-23-2026/main.pdf",
+      "https://arxiv.org/abs/2611.29056"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Projective-Space-Bases-of-Lagrangian-Fibrations-September-23-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "exposition, arXiv:2611.29056",
+        "url": "https://arxiv.org/abs/2611.29056",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.29056",
+        "title": "Note on OpenAI's proof of the base of Lagrangian fibrations"
+      }
+    ],
+    "notes": "Family 041. For projective Lagrangian fibrations with normal projective base; a companion paper proves the strong hyperkähler SYZ conjecture. The cited note covers the last section of the first paper."
+  },
+  {
+    "id": "kobayashi-ampleness",
+    "title": "Kobayashi's canonical-ampleness conjecture",
+    "category": "DISCOVERY",
+    "field": "Algebraic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Canonical-ampleness-of-compact-hyperbolic-Kahler-manifolds-September-23-2026/canonical-ampleness.pdf",
+      "https://arxiv.org/abs/2611.35597",
+      "https://arxiv.org/abs/2611.26524"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Canonical-ampleness-of-compact-hyperbolic-Kahler-manifolds-September-23-2026/canonical-ampleness.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "exposition, arXiv:2611.35597",
+        "url": "https://arxiv.org/abs/2611.35597",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.35597",
+        "title": "An exposition of Kobayashi's canonical ampleness conjecture"
+      },
+      {
+        "label": "exposition, arXiv:2611.26524",
+        "url": "https://arxiv.org/abs/2611.26524",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.26524",
+        "title": "Remark on Kobayashi's conjecture: a volume Schwarz lemma"
+      }
+    ],
+    "notes": "Family 051. Compact Kähler manifolds without nonconstant entire curves have ample canonical bundle."
+  },
+  {
+    "id": "falconer-distance",
+    "title": "Falconer distance conjecture in all dimensions",
+    "category": "DISCOVERY",
+    "field": "Harmonic analysis",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/073.md",
+      "https://arxiv.org/abs/2611.13789"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Falconer-distance-conjecture-in-all-dimensions-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/073.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.13789",
+        "url": "https://arxiv.org/abs/2611.13789",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.13789",
+        "title": "On the proof of Falconer distance conjecture"
+      }
+    ],
+    "notes": "Family 073. Compact sets of Hausdorff dimension above d/2 have distance sets of positive measure."
+  },
+  {
+    "id": "erdos-similarity-geometric",
+    "title": "Erdős similarity conjecture for geometric progressions",
+    "category": "DISCOVERY",
+    "field": "Harmonic analysis",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "verification_scope": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-geometric-case-of-the-Erdos-similarity-conjecture-October-5-2026/geometric-erdos-similarity.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/084.md",
+      "https://arxiv.org/abs/2611.02454"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-geometric-case-of-the-Erdos-similarity-conjecture-October-5-2026/geometric-erdos-similarity.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/084.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.02454",
+        "url": "https://arxiv.org/abs/2611.02454",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.02454",
+        "title": "The geometric case of the Erdős Similarity Conjecture. A human exposition of the OpenAI proof"
+      }
+    ],
+    "notes": "Family 084. The paper treats every ratio q between 0 and 1; Lean covers the dyadic case q = 1/2."
+  },
+  {
+    "id": "mahler-conjectures",
+    "title": "Symmetric and general Mahler conjectures",
+    "category": "DISCOVERY",
+    "field": "Geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/087.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Mahler-Conjecture-for-General-Convex-Bodies-September-22-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/087.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 087. Includes the equality cases in every dimension. The functional inequalities are not formalized."
+  },
+  {
+    "id": "propeller-conjecture",
+    "title": "Gaussian propeller conjecture in every dimension",
+    "category": "DISCOVERY",
+    "field": "Geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Gaussian-Propeller-Bound-in-Every-Dimension-September-24-2026/main.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/096.md",
+      "https://arxiv.org/abs/2610.32158"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Gaussian-Propeller-Bound-in-Every-Dimension-September-24-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/096.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.32158",
+        "url": "https://arxiv.org/abs/2610.32158",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.32158",
+        "title": "On the Propeller Conjecture"
+      }
+    ],
+    "notes": "Family 096. Heilman later simplified and improved the proof."
+  },
+  {
+    "id": "unique-games",
+    "title": "Unique Games Conjecture",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/102.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Unique-Games-Theorem-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/102.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 102. Further papers in the family derive optimal hardness for Max-Cut and Vertex Cover."
+  },
+  {
+    "id": "l-equals-bpl",
+    "title": "Derandomization of logarithmic space: L = RL = BPL",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/103.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/103.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 103. Lean proves that the language classes are equal; the explicit running-time bounds are not stated separately."
+  },
+  {
+    "id": "counting-perfect-matchings",
+    "title": "Approximate counting of perfect matchings in general graphs",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/main.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/113.md",
+      "https://arxiv.org/abs/2610.26803"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/A-Fully-Polynomial-Randomized-Approximation-Scheme-for-Perfect-Matchings-in-General-Graphs-September-23-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/113.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.26803",
+        "url": "https://arxiv.org/abs/2610.26803",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.26803",
+        "title": "A simplified proof of the FPRAS for counting perfect matchings"
+      }
+    ],
+    "notes": "Family 113. Fully polynomial randomized approximation scheme; Liu and Meng later gave a simplified proof."
+  },
+  {
+    "id": "almost-linear-matching",
+    "title": "Maximum matching in general graphs in almost-linear time",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "ALGORITHMIC_DISCOVERY",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026/main.pdf",
+      "https://arxiv.org/abs/2612.48720"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Almost-Linear-Time-Maximum-Cardinality-Matching-in-Sparse-General-Graphs-September-24-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "exposition, arXiv:2612.48720",
+        "url": "https://arxiv.org/abs/2612.48720",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.48720",
+        "title": "Maximum Matching in General Graphs in Almost-Linear Time: An Exposition of an OpenAI Result"
+      }
+    ],
+    "notes": "Family 120. Randomized algorithm. Chuzhoy, Khanna, and Song checked and rewrote the proof, and obtained a deterministic version."
+  },
+  {
+    "id": "hilbert-sixteenth-bounds",
+    "title": "Uniform bounds for limit cycles (second part of Hilbert's sixteenth problem)",
+    "category": "DISCOVERY",
+    "field": "Dynamics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "verification_scope": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/143.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026/uniform-bounds-for-planar-polynomial-limit-cycles-September-24-2026.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/143.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 143. The number of limit cycles is bounded in terms of the degree only. Lean covers the exact bound of two for quintic Liénard systems, not the general theorem."
+  },
+  {
+    "id": "hadwiger-conjecture",
+    "title": "Hadwiger's conjecture, disproved",
+    "category": "DISCOVERY",
+    "field": "Combinatorics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/157.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Hadwigers-conjecture-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/157.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 157. Arbitrarily large counterexamples with independence number at most two. The fractional version is not formalized."
+  },
+  {
+    "id": "erdos-reciprocal-sums",
+    "title": "Erdős conjecture on arithmetic progressions",
+    "category": "DISCOVERY",
+    "field": "Combinatorics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/159.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Quasipolynomial-Bounds-for-Arithmetic-Progressions-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/159.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 159. Sets of positive integers with divergent reciprocal sum contain arbitrarily long progressions. The quantitative bound in the paper is not formalized."
+  },
+  {
+    "id": "crossing-numbers",
+    "title": "Harary-Hill and Zarankiewicz crossing-number conjectures",
+    "category": "DISCOVERY",
+    "field": "Combinatorics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-crossing-number-of-complete-graphs-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/165.md",
+      "https://arxiv.org/abs/2610.34444"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-crossing-number-of-complete-graphs-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/165.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.34444",
+        "url": "https://arxiv.org/abs/2610.34444",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.34444",
+        "title": "Proof of the Harary--Hill conjecture: an exposition"
+      }
+    ],
+    "notes": "Family 165. Two papers, for complete graphs and complete bipartite graphs. Balko's exposition treats the first."
+  },
+  {
+    "id": "talagrand-thresholds",
+    "title": "Talagrand's conjecture on expectation thresholds",
+    "category": "DISCOVERY",
+    "field": "Combinatorics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Integral-and-fractional-expectation-thresholds-are-equivalent-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/175.md",
+      "https://arxiv.org/abs/2612.46441"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Integral-and-fractional-expectation-thresholds-are-equivalent-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/175.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2612.46441",
+        "url": "https://arxiv.org/abs/2612.46441",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.46441",
+        "title": "Fractional vs. expectation thresholds: An exposition of a variation of OpenAI's proof of Talagrand's Conjecture"
+      }
+    ],
+    "notes": "Family 175. The fractional and integral thresholds agree up to an absolute constant; Fischer and Person later improved the constant."
+  },
+  {
+    "id": "barnette-conjecture",
+    "title": "Barnette's conjecture on Hamiltonian cycles",
+    "category": "DISCOVERY",
+    "field": "Combinatorics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/180.md",
+      "https://arxiv.org/abs/2610.30490"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Paired-states-and-Hamiltonian-cycles-in-cubic-bipartite-planar-graphs-September-24-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/180.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.30490",
+        "url": "https://arxiv.org/abs/2610.30490",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.30490",
+        "title": "A note on the proof of Barnette's conjecture"
+      }
+    ],
+    "notes": "Family 180. Every 3-connected cubic bipartite planar graph has a Hamiltonian cycle."
+  },
+  {
+    "id": "serre-positivity",
+    "title": "Serre's positivity conjecture on intersection multiplicities",
+    "category": "DISCOVERY",
+    "field": "Commutative algebra",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf",
+      "https://arxiv.org/abs/2612.34277"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "exposition, arXiv:2612.34277",
+        "url": "https://arxiv.org/abs/2612.34277",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.34277",
+        "title": "Serre's positivity conjecture via normalized lengths and asymptotic complexes"
+      }
+    ],
+    "notes": "Family 193. For all regular local rings, including ramified mixed characteristic."
+  },
+  {
+    "id": "kaplansky-zero-divisors",
+    "title": "Kaplansky's zero-divisor conjecture, disproved",
+    "category": "DISCOVERY",
+    "field": "Group theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/196.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/A-Torsion-Free-Group-Algebra-with-Zero-Divisors-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/196.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 196. A finitely presented torsion-free group whose group algebra over the field with two elements has zero divisors."
+  },
+  {
+    "id": "kaplansky-direct-finiteness",
+    "title": "Kaplansky's direct-finiteness conjecture, disproved",
+    "category": "DISCOVERY",
+    "field": "Group theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/197.md",
+      "https://arxiv.org/abs/2611.08268"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/A-Counterexample-to-Kaplanskys-Direct-Finiteness-Conjecture-in-Characteristic-Two-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/197.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.08268",
+        "url": "https://arxiv.org/abs/2611.08268",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.08268",
+        "title": "A Note on the OpenAI Construction of Counterexamples to the Kaplansky Direct-Finiteness Conjecture"
+      }
+    ],
+    "notes": "Family 197. Counterexamples in characteristic two and in one odd characteristic. The conclusion that the group is not sofic is not formalized."
+  },
+  {
+    "id": "saxl-conjecture",
+    "title": "Saxl's conjecture on Kronecker coefficients",
+    "category": "DISCOVERY",
+    "field": "Representation theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/205.md",
+      "https://arxiv.org/abs/2612.02906"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/A-Cyclic-Polytabloid-Proof-of-Saxls-Conjecture-September-24-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/205.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2612.02906",
+        "url": "https://arxiv.org/abs/2612.02906",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.02906",
+        "title": "The Saxl conjecture"
+      }
+    ],
+    "notes": "Family 205. A second paper constructs a universal tensor square for symmetric groups of every degree except 2, 4, and 9."
+  },
+  {
+    "id": "critical-percolation",
+    "title": "No percolation at criticality on quasi-transitive graphs",
+    "category": "DISCOVERY",
+    "field": "Probability",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/213.md",
+      "https://arxiv.org/abs/2610.30063"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/No-percolation-at-criticality-on-quasi-transitive-graphs-September-24-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/213.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.30063",
+        "url": "https://arxiv.org/abs/2610.30063",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.30063",
+        "title": "On the proof of the Kozma-Nitzan conjecture"
+      }
+    ],
+    "notes": "Family 213. Bond percolation; includes the cubic lattice. Justin Leder and Claude released a Lean proof for the lattices Z^d on August 28."
+  },
+  {
+    "id": "mezard-parisi",
+    "title": "Mézard-Parisi formula for diluted spin glasses",
+    "category": "DISCOVERY",
+    "field": "Mathematical physics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/221.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-Mezard-Parisi-formula-for-diluted-spin-glasses-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/221.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 221. For even-arity Ising models in the class treated by Panchenko and Talagrand."
+  },
+  {
+    "id": "random-ksat-threshold",
+    "title": "Satisfiability threshold for random k-SAT",
+    "category": "DISCOVERY",
+    "field": "Probability",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/article.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/235.md",
+      "https://arxiv.org/abs/2611.10139"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/A-Limiting-Satisfiability-Threshold-for-Every-Fixed-Clause-Size-September-25-2026/article.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/235.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.10139",
+        "url": "https://arxiv.org/abs/2611.10139",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.10139",
+        "title": "The satisfiability conjecture for random k-SAT formulas. Human-friendly exposition of the recent OpenAI resolution"
+      }
+    ],
+    "notes": "Family 235. For every fixed clause size from 3. Gamarnik credits an earlier resolution to Carenini."
+  },
+  {
+    "id": "thompson-group-f",
+    "title": "Thompson's group F is not amenable",
+    "category": "DISCOVERY",
+    "field": "Group theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/248.md",
+      "https://arxiv.org/abs/2610.18360",
+      "https://arxiv.org/abs/2612.04474"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Thompsons-group-F-is-nonamenable-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/248.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2610.18360",
+        "url": "https://arxiv.org/abs/2610.18360",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2610.18360",
+        "title": "A note on the proof of nonamenability of F"
+      },
+      {
+        "label": "exposition, arXiv:2612.04474",
+        "url": "https://arxiv.org/abs/2612.04474",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.04474",
+        "title": "A note on non-amenability of Thompson's group $F$"
+      }
+    ],
+    "notes": "Family 248. Two independent groups published expositions of the proof."
+  },
+  {
+    "id": "dixmier-unitarizability",
+    "title": "Dixmier's unitarizability problem",
+    "category": "DISCOVERY",
+    "field": "Group theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/251.md",
+      "https://arxiv.org/abs/2612.48798"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Unitarizability-Implies-Amenability-for-Countable-Groups-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/251.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2612.48798",
+        "url": "https://arxiv.org/abs/2612.48798",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.48798",
+        "title": "A geometric account of the solution to the Dixmier unitarisability problem"
+      }
+    ],
+    "notes": "Family 251. A discrete group is amenable exactly when every uniformly bounded representation is similar to a unitary one."
+  },
+  {
+    "id": "heisenberg-magnetization",
+    "title": "Spontaneous magnetization in the quantum Heisenberg ferromagnet",
+    "category": "DISCOVERY",
+    "field": "Mathematical physics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Spontaneous-magnetization-in-the-quantum-Heisenberg-ferromagnet-September-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/271.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Spontaneous-magnetization-in-the-quantum-Heisenberg-ferromagnet-September-24-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/271.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 271. Nearest-neighbor model in dimension three and higher, for every spin. Bloch's law, from the same family, is not formalized."
+  },
+  {
+    "id": "parity-qac0",
+    "title": "Parity is not in QAC0",
+    "category": "DISCOVERY",
+    "field": "Computational complexity",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/274.md",
+      "https://arxiv.org/abs/2612.13040"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Product-projection-localization-and-the-QAC0-parity-lower-bound-September-24-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/274.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2612.13040",
+        "url": "https://arxiv.org/abs/2612.13040",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.13040",
+        "title": "How OpenAI Proved Parity $\\notin$ QAC$^0$ and the State of Quantum Circuit Complexity"
+      }
+    ],
+    "notes": "Family 274. Constant-depth quantum circuits of polynomial size cannot compute parity with bounded error."
+  },
+  {
+    "id": "free-group-factors",
+    "title": "Isomorphism of the free group factors",
+    "category": "DISCOVERY",
+    "field": "Functional analysis",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/287.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/An-isomorphism-of-the-free-group-factors-September-23-2026/An-isomorphism-of-the-free-group-factors-September-23-2026.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/287.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 287. All interpolated free group factors are isomorphic, including the infinite parameter."
+  },
+  {
+    "id": "quasitrace-problem",
+    "title": "Kaplansky's quasitrace conjecture, disproved",
+    "category": "DISCOVERY",
+    "field": "Functional analysis",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/294.md",
+      "https://arxiv.org/abs/2612.08292"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/A-counterexample-to-Kaplanskys-quasitrace-conjecture-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/294.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2612.08292",
+        "url": "https://arxiv.org/abs/2612.08292",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.08292",
+        "title": "On the OpenAI resolution of the quasitrace problem for C*-algebras"
+      }
+    ],
+    "notes": "Family 294. A C*-algebra with a 2-quasitrace that is not a trace."
+  },
+  {
+    "id": "separable-quotient",
+    "title": "Independence of the separable quotient problem",
+    "category": "DISCOVERY",
+    "field": "Functional analysis",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "verification_scope": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Relative-independence-of-the-separable-quotient-problem-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/323.md",
+      "https://arxiv.org/abs/2611.21328"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Relative-independence-of-the-separable-quotient-problem-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/323.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.21328",
+        "url": "https://arxiv.org/abs/2611.21328",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.21328",
+        "title": "A description of the space with no separable quotient presented by OpenAI"
+      }
+    ],
+    "notes": "Family 323. Lean covers the counterexample under the continuum hypothesis, not the opposite consistency direction."
+  },
+  {
+    "id": "vlasov-maxwell",
+    "title": "Global smooth solutions of the 3D relativistic Vlasov-Maxwell system",
+    "category": "DISCOVERY",
+    "field": "Partial differential equations",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system-September-23-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/362.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Global-classical-solutions-of-the-three-dimensional-relativistic-Vlasov-Maxwell-system-September-23-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/362.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 362. One particle species, compactly supported smooth initial density of any size."
+  },
+  {
+    "id": "hot-spots",
+    "title": "Hot spots conjecture for simply connected planar domains",
+    "category": "DISCOVERY",
+    "field": "Partial differential equations",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Strict-hot-spots-and-absence-of-interior-critical-points-on-smooth-simply-connected-planar-domains-September-24-2026/main.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/369.md",
+      "https://arxiv.org/abs/2611.41068"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Strict-hot-spots-and-absence-of-interior-critical-points-on-smooth-simply-connected-planar-domains-September-24-2026/main.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/369.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "exposition, arXiv:2611.41068",
+        "url": "https://arxiv.org/abs/2611.41068",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2611.41068",
+        "title": "An Exposition of OpenAI's Planar Hot Spots Theorem"
+      }
+    ],
+    "notes": "Family 369. For smooth bounded domains: the first Neumann eigenfunctions have no interior critical points."
+  },
+  {
+    "id": "infinity-harmonic",
+    "title": "Interior regularity of infinity-harmonic functions",
+    "category": "DISCOVERY",
+    "field": "Partial differential equations",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "NONE",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-10-06",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/interior-c1-infinity-harmonic.pdf",
+      "https://arxiv.org/abs/2612.45934"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/interior-c1-infinity-harmonic.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "exposition, arXiv:2612.45934",
+        "url": "https://arxiv.org/abs/2612.45934",
+        "type": "PREPRINT",
+        "role": "INDEPENDENT_EXPOSITION",
+        "doi": "10.48550/arXiv.2612.45934",
+        "title": "Classical rigidity and interior regularity for the infinity Laplacian"
+      }
+    ],
+    "notes": "Family 377. Uniform interior C^(1,alpha) estimates in every dimension from 3; the exponent is not explicit."
   },
   {
     "id": "re-s-11-12",
@@ -2249,7 +4120,8 @@
       "https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf",
       "https://openai.com/index/navier-stokes-solution/",
       "https://github.com/openai/NavierStokesAndEuler",
-      "https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf"
+      "https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf",
+      "https://arxiv.org/abs/2611.41379"
     ],
     "references": [
       {
@@ -2275,6 +4147,14 @@
         "url": "https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf",
         "type": "PREPRINT",
         "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "simplified proof by Lei and Ren, arXiv:2611.41379",
+        "url": "https://arxiv.org/abs/2611.41379",
+        "type": "PREPRINT",
+        "role": "RELATED_WORK",
+        "doi": "10.48550/arXiv.2611.41379",
+        "title": "A Simplified Proof of Finite-time Blowup of Navier-Stokes with Smooth Forcing"
       }
     ],
     "notes": "Finite-time breakdown on R^3 and on the torus for every positive viscosity; a second paper gives unforced 3D Euler blow-up. OpenAI recognizes the priority of Alpöge and Buckmaster for forced Euler. The unforced Navier-Stokes case followed on December 31."
