@@ -15,6 +15,8 @@ One listed result, the resolution of singularities, has no documented AI origin.
 
 Note on categories: the dataset also carries `BENCHMARK` and `INFRASTRUCTURE` entries (for example, IMO results and theorem-proving systems). These are context, not discoveries. The core index is the `DISCOVERY` and `FORMALIZATION` entries; benchmarks and infrastructure are kept for completeness and are marked as such.
 
+Large collections are not listed in full. A result from one gets its own record if outside mathematicians have rechecked it or explained it in a paper, if the lab highlights it, or if the problem is widely known. The README links to the complete index of each collection.
+
 Records are not a count of distinct discoveries. Independent solutions of the same problem and alternative proofs have their own records, and one record can cover a study with several results.
 
 ## Verification dimensions

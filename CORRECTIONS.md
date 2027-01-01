@@ -4,6 +4,19 @@ This file tracks corrections, rediscoveries, retractions, and disputes. Most AI 
 
 ## Entries
 
+### January 2027 update
+
+Checked on January 1, 2027 against repositories, papers, and recheck pages.
+
+- Missing results: this list had left out several results from 2026, among them the cycle double cover, Erdős-Sós, Sendov, Crouzeix, Köthe, Courtade-Kumar, and Aaronson-Ambainis conjectures, 3SUM and APSP, the ten advances by OpenAI, most of OpenAI's October release, and the Cogentic papers by Google. They are now included.
+- Independence of odd zeta values (OpenAI): changed from formally verified to rechecked. Sutherland's page on Leopoldt's conjecture also covers this statement.
+- Schanuel's conjecture (OpenAI): the same page shows that the p-adic form passed every check. The previous entry said that only the complex form had been rechecked.
+- Arithmetic tensor curve (OpenAI): all 88 of Sutherland's checks passed on January 1. They cover eleven formal statements. He does not assess whether these statements say what the papers claim.
+- Navier-Stokes (Alpöge and Buckmaster): the program that checks the numerical certificate is now public. The check uses interval arithmetic outside Lean, so the record stays partial.
+- Random k-SAT threshold (OpenAI): David Gamarnik's exposition credits an earlier resolution to Carenini.
+- Erdős-Hajnal conjecture for paths (Google): the authors state that Tung Nguyen was first.
+- Sources: [Leopoldt recheck](https://math.mit.edu/~drew/leopoldt/), [arithmetic tensor curve recheck](https://math.mit.edu/~drew/arithmetic-tensor-curve/), [certificate](https://github.com/tristanbuckmaster/navier-stokes/tree/main/certificate), [arXiv:2611.10139](https://arxiv.org/abs/2611.10139), [Erdős-Hajnal notes](https://github.com/google-deepmind/superhuman/blob/main/FutureMath/Erdos-Hajnal/README.md)
+
 ### Review of this list, December 31, 2026
 
 Two external audits and a follow-up review were checked against primary sources. These entries were wrong or incomplete in this list; the results themselves did not change.
@@ -119,7 +132,7 @@ These Lean proofs are complete, but only relative to mathematical results that t
 
 - The Clay Mathematics Institute still lists the Riemann Hypothesis and Navier-Stokes as active problems, and the Poincaré conjecture as solved.
 - Proposed AI solutions to RH, Navier-Stokes, and the Birch and Swinnerton-Dyer conjecture do not have official Millennium Prize recognition.
-- CMI issued statements on September 10 and 11, 2026 (Navier-Stokes) and an update now dated December 23, 2026. The update calls Alpöge's RH announcement "a moment of enormous historic significance" and OpenAI's December 19 BSD release comparable in importance. It says that rigorous human understanding still has to be established. It predates OpenAI's December 25 release of the full BSD formula.
+- CMI issued statements on September 10 and 11, 2026 (Navier-Stokes) and an update now dated December 23, 2026. The update calls Alpöge's RH announcement "a moment of enormous historic significance" and OpenAI's December 19 BSD release comparable in importance. It says that rigorous human understanding still has to be established. It predates OpenAI's releases of December 25 (full BSD formula) and December 31 (unforced Navier-Stokes).
 - Sources: [CMI update (Dec 23)](https://www.claymath.org/news/millennium-prize-problems-update/), [Navier-Stokes announcement (Sep 11)](https://www.claymath.org/news/navier-stokes-announcement/), [Millennium Prize Problems](https://www.claymath.org/millennium-problems/)
 
 ### Harmonic, Erdős problem #124

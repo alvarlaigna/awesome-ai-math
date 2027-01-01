@@ -96,5 +96,26 @@
     "type": "lab",
     "website": "",
     "note": "Rethlas and Archon"
+  },
+  {
+    "id": "google-research",
+    "name": "Google Research",
+    "type": "lab",
+    "website": "https://research.google",
+    "note": "Cogentic, Gemini"
+  },
+  {
+    "id": "epoch-ai",
+    "name": "Epoch AI",
+    "type": "independent",
+    "website": "https://epoch.ai",
+    "note": "FrontierMath benchmarks"
+  },
+  {
+    "id": "physical-superintelligence",
+    "name": "Physical Superintelligence",
+    "type": "lab",
+    "website": "https://github.com/physical-superintelligence",
+    "note": "Aaronson-Ambainis conjecture"
   }
 ]

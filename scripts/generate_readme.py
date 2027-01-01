@@ -16,8 +16,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 
-# Labs with their own README section. All other results go to the "other" table.
-SECTIONS = ["OpenAI", "Anthropic", "Google DeepMind", "Axiom Math", "Meta"]
+# README sections and the organizations they list. All other results go to the "other" table.
+SECTIONS = {
+    "OpenAI": ["OpenAI"],
+    "Anthropic": ["Anthropic"],
+    "Google": ["Google DeepMind", "Google Research"],
+    "Axiom Math": ["Axiom Math"],
+    "Meta": ["Meta"],
+}
 
 VERIFICATION = {
     "NONE": "None",
@@ -67,10 +73,12 @@ def table(results, with_organizations=False):
 
 def blocks(results):
     out = {"count": str(len(results))}
-    for name in SECTIONS:
-        out[name] = table([r for r in results if r["organizations"][0] == name])
+    listed = set()
+    for name, organizations in SECTIONS.items():
+        out[name] = table([r for r in results if r["organizations"][0] in organizations])
+        listed.update(organizations)
     out["other"] = table(
-        [r for r in results if r["organizations"][0] not in SECTIONS],
+        [r for r in results if r["organizations"][0] not in listed],
         with_organizations=True,
     )
     return out

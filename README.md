@@ -12,7 +12,7 @@ See [`METHODOLOGY.md`](METHODOLOGY.md) for how results are classified and [`CORR
 
 Live searchable index: https://alvarlaigna.github.io/awesome-ai-math/
 
-The complete, machine-readable dataset (<!-- begin:count -->124<!-- end:count --> records) lives in [`data/results.json`](data/results.json). The tables below are generated from it. A record is not always one distinct discovery: some cover several papers, and some problems were solved independently by more than one group.
+The complete, machine-readable dataset (<!-- begin:count -->147<!-- end:count --> records) lives in [`data/results.json`](data/results.json). The tables below are generated from it. A record is not always one distinct discovery: some cover several papers, and some problems were solved independently by more than one group.
 
 The Verification column describes what a proof assistant has checked, not whether the mathematics has been reviewed by experts:
 
@@ -28,7 +28,7 @@ Most results are preprints or announcements. DOI links identify a publication; t
 
 - [OpenAI](#openai)
 - [Anthropic](#anthropic)
-- [Google DeepMind](#google-deepmind)
+- [Google](#google)
 - [Axiom Math](#axiom-math)
 - [Meta](#meta)
 - [Other Labs & Collaborations](#other-labs--collaborations)
@@ -65,7 +65,7 @@ Most results are preprints or announcements. DOI links identify a publication; t
 | abc conjecture (explicit bound) | 2026-12-12 | internal model | Rechecked | [paper](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/383.md), [recheck by Sutherland](https://math.mit.edu/~drew/abc/) |
 | Vojta's conjecture / Bombieri-Lang | 2026-12-12 | internal model | Rechecked | [paper](https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/383.md), [recheck by Sutherland](https://math.mit.edu/~drew/vojta/) |
 | Effective Zilber-Pink for mixed Shimura varieties | 2026-12-12 | internal model | Rechecked | [paper](https://github.com/openai/math/blob/main/preprints/Effective-Zilber-Pink-for-mixed-Shimura-varieties-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/383.md), [recheck by Sutherland](https://math.mit.edu/~drew/zilber-pink/) |
-| Schanuel's conjecture | 2026-12-12 | internal model | Rechecked | [paper](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/382.md), [recheck by Sutherland](https://math.mit.edu/~drew/schanuel/) |
+| Schanuel's conjecture | 2026-12-12 | internal model | Rechecked | [paper](https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/382.md), [recheck by Sutherland](https://math.mit.edu/~drew/schanuel/), [recheck of the p-adic form](https://math.mit.edu/~drew/leopoldt/) |
 | Mumford-Tate for abelian varieties | 2026-12-12 | internal model | None | [paper](https://github.com/openai/math/blob/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/382.md) |
 | Independence of odd zeta values | 2026-12-12 | internal model | Rechecked | [paper](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/382.md), [recheck by Sutherland](https://math.mit.edu/~drew/leopoldt/) |
 | Leopoldt's conjecture and the Gross-Kuz'min conjecture | 2026-12-12 | internal model | Rechecked | [paper](https://github.com/openai/math/blob/main/preprints/The-conjectures-of-Leopoldt-and-Gross-Kuzmin-December-11-2026/paper.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/382.md), [recheck by Sutherland](https://math.mit.edu/~drew/leopoldt/) |
@@ -121,50 +121,71 @@ Most results are preprints or announcements. DOI links identify a publication; t
 | Interior regularity of infinity-harmonic functions | 2026-10-06 | internal model | None | [paper](https://github.com/openai/math/blob/main/preprints/Uniform-Interior-C1alpha-Estimates-for-Infinity-Harmonic-Functions-October-4-2026/interior-c1-infinity-harmonic.pdf), [exposition, arXiv:2612.45934](https://arxiv.org/abs/2612.45934) ([DOI](https://doi.org/10.48550/arXiv.2612.45934)) |
 | Zero-free region Re(s) > 11/12 for the zeta function, alternative proof | 2026-10-05 | internal model | Partial | [paper](https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf), [Lean scope](https://github.com/openai/math/blob/main/lean/docs/003.md) |
 | Navier-Stokes blow-up with smooth forcing (Clay alternatives C and D) | 2026-09-08 | internal model | Verified | [paper](https://cdn.openai.com/pdf/32d9f210-8b73-45e0-91bc-82a30aef8a9a/navier-stokes.pdf), [announcement](https://openai.com/index/navier-stokes-solution/), [Lean proof](https://github.com/openai/NavierStokesAndEuler), [Euler paper](https://cdn.openai.com/pdf/315b36cd-ec98-4023-8342-93345194ece1/euler.pdf), [simplified proof by Lei and Ren, arXiv:2611.41379](https://arxiv.org/abs/2611.41379) ([DOI](https://doi.org/10.48550/arXiv.2611.41379)) |
+| Köthe's conjecture, disproved | 2026-09-07 | Tom Adamczewski, Bernhard Böhmler, René Marczinzik / GPT-6 Astra | Partial | [arXiv:2609.07996](https://arxiv.org/abs/2609.07996) ([DOI](https://doi.org/10.48550/arXiv.2609.07996)), [Lean proof](https://github.com/tadamcz/koethe) |
 | Bounded gaps between primes, bound of 186 | 2026-09-03 | GPT-6 Astra | Conditional | [Lean proof](https://github.com/openai/PrimeGaps186), [paper](https://cdn.openai.com/pdf/51126fac-1b68-4128-9666-c908bcc16033/short_gaps.pdf), [model announcement](https://openai.com/blog/gpt-6-astra/) |
+| Erdős-Sós conjecture on trees in graphs | 2026-09-03 | GPT-6 Astra | Verified | [Lean proof](https://github.com/tadamcz/erdos548), [exposition, arXiv:2609.15893](https://arxiv.org/abs/2609.15893) ([DOI](https://doi.org/10.48550/arXiv.2609.15893)), [exposition, arXiv:2609.17877](https://arxiv.org/abs/2609.17877) ([DOI](https://doi.org/10.48550/arXiv.2609.17877)), [exposition, arXiv:2609.21159](https://arxiv.org/abs/2609.21159) ([DOI](https://doi.org/10.48550/arXiv.2609.21159)) |
+| Sendov's conjecture on critical points of polynomials | 2026-08-05 | Lech Mazur / GPT-5.6 Pro | Verified | [paper](https://www.proofatlas.ai/papers/sendov-conjecture/SENDOV_CONJECTURE_PROOF_AUGUST_5_2026.pdf), [project page](https://www.proofatlas.ai/formalizations/sendov-conjecture/), [Lean proof by Tao](https://github.com/teorth/sendov) |
+| Ten advances: non-sofic groups, Connes rigidity, Ehrhart volume, sphere packing, and others | 2026-08-01 | internal Astra model | Verified | [paper](https://cdn.openai.com/pdf/ten-proofs-oai.pdf), [announcement](https://openai.com/index/ten-advances-in-mathematics/), [Lean proof](https://github.com/openai/ten-proofs) |
+| Crouzeix's conjecture on the numerical range | 2026-07-27 | Shanmu Jin / GPT-5.6 Sol | None | [paper](https://www.preprints.org/manuscript/202607.1919) ([DOI](https://doi.org/10.20944/preprints202607.1919.v1)), [separate proof by Lorist and Schwenninger, arXiv:2608.03841](https://arxiv.org/abs/2608.03841) ([DOI](https://doi.org/10.48550/arXiv.2608.03841)), [Lean proof of the complete version](https://github.com/openai/math/blob/main/lean/docs/325.md) |
+| Cycle double cover conjecture | 2026-07-10 | GPT-5.6 Sol Ultra, Codex | Verified | [paper](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf), [Lean proof](https://github.com/openai/cdc-lean), [exposition, arXiv:2607.16356](https://arxiv.org/abs/2607.16356) ([DOI](https://doi.org/10.48550/arXiv.2607.16356)), [exposition, arXiv:2607.15399](https://arxiv.org/abs/2607.15399) ([DOI](https://doi.org/10.48550/arXiv.2607.15399)) |
 | Erdős unit distance conjecture, disproved | 2026-05-20 | internal model | None | [paper](https://cdn.openai.com/pdf/74c24085-19b0-4534-9c90-465b8e29ad73/unit-distance-proof.pdf), [announcement](https://openai.com/index/model-disproves-discrete-geometry-conjecture/), [human-verified version, arXiv:2605.20695](https://arxiv.org/abs/2605.20695) ([DOI](https://doi.org/10.48550/arXiv.2605.20695)) |
+| Three short proofs of questions by Erdős | 2026-03-31 | Boris Alexeev et al. / internal model | None | [arXiv:2603.29961](https://arxiv.org/abs/2603.29961) ([DOI](https://doi.org/10.48550/arXiv.2603.29961)) |
 <!-- end:OpenAI -->
 
 A Lean check covers the formal statement, which can be narrower than the paper. OpenAI's scope notes in [`lean/docs`](https://github.com/openai/math/tree/main/lean/docs) list what is and is not formalized. Independent kernel rechecks are published by [Andrew Sutherland (MIT)](https://math.mit.edu/~drew/).
 
 ## Anthropic
 
-Claude is used for both formalization (machine-checking existing proofs) and novel results.
+Claude is used for both formalization (machine-checking existing proofs) and novel results. The repository [`anthropics/crypto-notes`](https://github.com/anthropics/crypto-notes) holds 222 notes by Claude on cryptography and complexity (December 22, 2026), released as rough notes without warranty. The table lists four of them.
 
 <!-- begin:Anthropic -->
 | Result | Date | People / System | Verification | References |
 |---|---|---|---|---|
+| Lean library for quantum topology | 2026-12-23 | David Jordan, Shayne Longpre / Claude Opus 5.5, Claude Opus 5.6, Claude Fable 5.2 | Partial | [announcement](https://www.anthropic.com/research/tools-for-a-golden-library), [Lean library](https://github.com/formal-math-library/quantum-topology) |
+| Superlinear circuit lower bound for a problem in P | 2026-12-22 | Claude | Verified | [paper](https://github.com/anthropics/crypto-notes/blob/main/notes/000139-p-needs-superlinear-circuits/p-needs-superlinear-circuits.pdf), [Lean proof](https://github.com/anthropics/crypto-notes/tree/main/notes/000139-p-needs-superlinear-circuits/lean) |
+| Additive basis conjecture | 2026-12-22 | Claude | Verified | [paper](https://github.com/anthropics/crypto-notes/blob/main/notes/000213-additive-basis-conjecture-proof/additive-basis-conjecture-proof.pdf), [Lean proof](https://github.com/anthropics/crypto-notes/tree/main/notes/000213-additive-basis-conjecture-proof/lean) |
+| No algorithm recognizes the 4-sphere | 2026-12-22 | Claude | Verified | [paper](https://github.com/anthropics/crypto-notes/blob/main/notes/000142-four-sphere-recognition-undecidable/four-sphere-recognition-undecidable.pdf), [Lean proof](https://github.com/anthropics/crypto-notes/tree/main/notes/000142-four-sphere-recognition-undecidable/lean) |
+| Graph isomorphism in time n^O(log n) | 2026-12-22 | Claude | Conditional | [paper](https://github.com/anthropics/crypto-notes/blob/main/notes/000178-graph-isomorphism-n-log-n/graph-isomorphism-n-log-n.pdf), [Lean proof](https://github.com/anthropics/crypto-notes/tree/main/notes/000178-graph-isomorphism-n-log-n/lean) |
 | abc, Vojta, Zilber-Pink, and ERH (41 statements, Lean proofs) | 2026-12-07 | Levent Alpöge, anonymous colleague / Claude | Rechecked | [Lean proof, readable edition](https://github.com/AndrewVSutherland/alpoge-anon-claude), [recheck by Sutherland](https://math.mit.edu/~drew/alpoge-anon-claude/), [shorter rewrite](https://github.com/lsernau/abc-lean), [announcement on X](https://x.com/__alpoge__/status/2130080183470411888) |
 | Exotic four-sphere, second construction | 2026-12-06 | Levent Alpöge / Claude | Rechecked | [paper](https://github.com/manolesc/ExoticFourSphere/blob/main/exotic4sphere.pdf), [Lean proof](https://github.com/manolesc/ExoticFourSphere), [recheck by Sutherland](https://math.mit.edu/~drew/exotic4sphere/) |
-| Counterexample to the invariant subspace problem on Hilbert space | 2026-12-02 | Claude | Verified | [paper](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf), [Lean proof](https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces) |
+| Counterexample to the invariant subspace problem on Hilbert space | 2026-12-02 | Claude | Verified | [paper](https://github.com/anthropics/formal-math/blob/main/isp-hilbert-spaces/paper.pdf), [Lean proof](https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces), [exposition by Tao, arXiv:2612.21477](https://arxiv.org/abs/2612.21477) ([DOI](https://doi.org/10.48550/arXiv.2612.21477)) |
 | Four papers on lattice problems and lattice-based cryptography | 2026-11-30 | Claude | Verified | [papers](https://github.com/anthropics/formal-math/tree/main/lattices/papers), [Lean proof](https://github.com/anthropics/formal-math/tree/main/lattices) |
 | VP differs from VNP over every field | 2026-11-23 | Claude | Verified | [paper](https://github.com/anthropics/formal-math/blob/main/vp-vnp/paper.pdf), [Lean proof](https://github.com/anthropics/formal-math/tree/main/vp-vnp) |
 | SU(2) Yang-Mills continuum limit in four dimensions (no mass gap) | 2026-11-20 | Ethan Sussman, Levent Alpöge / Claude, Codex | Partial | [manuscript](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment/blob/main/YM4/YM4_1400.pdf), [Lean proof](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment) |
-| Riemann Hypothesis and GRH for Dirichlet L-functions | 2026-11-20 | Levent Alpöge, Luke Sernau / Claude | Rechecked | [Lean proof](https://github.com/lsernau/grh-lean), [remark](https://alpo.ge/remark.pdf), [Lean FRO and Mathlib Initiative](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), [recheck by Sutherland](https://math.mit.edu/~drew/grh/) |
+| Riemann Hypothesis and GRH for Dirichlet L-functions | 2026-11-20 | Levent Alpöge, Luke Sernau / Claude | Rechecked | [Lean proof](https://github.com/lsernau/grh-lean), [remark](https://alpo.ge/remark.pdf), [Lean FRO and Mathlib Initiative](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/), [recheck by Sutherland](https://math.mit.edu/~drew/grh/), [exposition, arXiv:2612.09198](https://arxiv.org/abs/2612.09198) ([DOI](https://doi.org/10.48550/arXiv.2612.09198)) |
 | A 2^o(n) time algorithm for 3-SAT (refutes ETH) | 2026-10-27 | Claude | Verified | [Hexagon:2610.00577](https://hexagonmath.org/2610.00577), [Lean proof](https://github.com/anthropics/formal-math/tree/main/eth) |
+| 3SUM and APSP hypotheses refuted | 2026-10-05 | Josh Alman, Virginia Vassilevska Williams / Claude | Verified | [arXiv:2610.06783](https://arxiv.org/abs/2610.06783) ([DOI](https://doi.org/10.48550/arXiv.2610.06783)), [Lean proof](https://github.com/anthropics/formal-math/tree/main/3sum-apsp) |
 | Navier-Stokes and 3D Euler blow-up (Alpöge and Buckmaster) | 2026-09-08 | Levent Alpöge, Tristan Buckmaster, Matei P. Coiculescu / Claude, Codex | Partial | [Navier-Stokes paper](https://github.com/tristanbuckmaster/navier-stokes/blob/main/paper/finite-time-blow-up-navier-stokes.pdf), [Lean proof](https://github.com/tristanbuckmaster/navier-stokes), [Euler paper, arXiv:2611.26772](https://arxiv.org/abs/2611.26772) ([DOI](https://doi.org/10.48550/arXiv.2611.26772)), [statement by Buckmaster](https://cims.nyu.edu/~tristanb/statement.pdf) |
 | Fermat's Last Theorem, formalized | 2026-09-04 | Tianyi Peng / Claude | Rechecked | [announcement](https://www.anthropic.com/research/formalizing-fermats-last-theorem), [Lean proof](https://github.com/anthropics/fermats-last-theorem), [recheck by Sutherland](https://math.mit.edu/~drew/flt/) |
+| No percolation at criticality on Z^d in every dimension | 2026-08-28 | Justin Leder / Claude | Verified | [Lean proof](https://github.com/anthropics/formal-math/tree/795efb86f191735c5481675763537cfb4ff37e55/percolation), [exposition, arXiv:2610.10502](https://arxiv.org/abs/2610.10502) ([DOI](https://doi.org/10.48550/arXiv.2610.10502)) |
 | Hopf's problem (complex structure on S6) | 2026-08-23 | Levent Alpöge / Claude | Verified | [paper](https://alpo.ge/s6.pdf), [third-party Lean proof](https://github.com/plby/HopfProblem), [exposition by Engel, arXiv:2609.38442](https://arxiv.org/abs/2609.38442) ([DOI](https://doi.org/10.48550/arXiv.2609.38442)), [announcement on X](https://x.com/__alpoge__/status/2091639597193368014) |
+| Elliptic curves over Q of rank at least 30 and 31 | 2026-08-20 | Levent Alpöge, Ava Howell / Claude | None | [curve of rank 30](https://elliptic-rank.icarm.cloud/curve/273), [curve of rank 31](https://elliptic-rank.icarm.cloud/curve/302), [Epoch AI problem page](https://epoch.ai/frontiermath/open-problems/elliptic-curve-rank) |
 | Carathéodory conjecture counterexample | 2026-08-19 | Levent Alpöge, John-Paul Smith / Claude | None | [independent construction, arXiv:2610.34036](https://arxiv.org/abs/2610.34036) ([DOI](https://doi.org/10.48550/arXiv.2610.34036)), [announcement on X](https://x.com/__alpoge__/status/2089971359921156203) |
 | Hadamard matrices (12 new orders below 2000) | 2026-08-12 | Levent Alpöge, Philippe Voinov, Saul Reynolds-Haertle / Claude | None | [independent check, arXiv:2610.27175](https://arxiv.org/abs/2610.27175) ([DOI](https://doi.org/10.48550/arXiv.2610.27175)), [announcement on X](https://x.com/__alpoge__/status/2087504785952182273) |
-| Riemann zeta zero bound 41.6% to 67.2% | 2026-08-10 | Levent Alpöge, Ralph Furman, Jarred Sumner / Claude | Verified | [arXiv:2608.13637](https://arxiv.org/abs/2608.13637) ([DOI](https://doi.org/10.48550/arXiv.2608.13637)), [announcement](https://www.anthropic.com/research/riemann-zeta), [Lean proof](https://github.com/anthropics/formal-math/tree/main/zeta23), [different proof by Lamzouri, arXiv:2609.02882](https://arxiv.org/abs/2609.02882) ([DOI](https://doi.org/10.48550/arXiv.2609.02882)) |
+| Riemann zeta zero bound 41.6% to 67.2% | 2026-08-10 | Levent Alpöge, Ralph Furman, Jarred Sumner / Claude | Verified | [arXiv:2608.13637](https://arxiv.org/abs/2608.13637) ([DOI](https://doi.org/10.48550/arXiv.2608.13637)), [announcement](https://www.anthropic.com/research/riemann-zeta), [Lean proof](https://github.com/anthropics/formal-math/tree/main/zeta23), [different proof by Lamzouri, arXiv:2609.02882](https://arxiv.org/abs/2609.02882) ([DOI](https://doi.org/10.48550/arXiv.2609.02882)), [exposition, arXiv:2610.24612](https://arxiv.org/abs/2610.24612) ([DOI](https://doi.org/10.48550/arXiv.2610.24612)) |
 | Jacobian conjecture counterexample (dim 3) | 2026-07-20 | Levent Alpöge / Claude Fable 5 | Rechecked | [independent Isabelle proof](https://www.isa-afp.org/entries/Jacobian_Counterexample.html), [derivation by van den Essen, arXiv:2609.17795](https://arxiv.org/abs/2609.17795) ([DOI](https://doi.org/10.48550/arXiv.2609.17795)), [announcement on X](https://x.com/__alpoge__/status/2079028340955197566) |
 <!-- end:Anthropic -->
 
 Note: Buckmaster describes the Navier-Stokes and Euler work with Alpöge as a personal collaboration without employer involvement ([statement](https://cims.nyu.edu/~tristanb/statement.pdf)). It is listed here because Alpöge works at Anthropic and Claude was used.
 
-Repositories: [`anthropics/fermats-last-theorem`](https://github.com/anthropics/fermats-last-theorem), [`anthropics/formal-math`](https://github.com/anthropics/formal-math), [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean), [`rh-lean-roadmap/rh-lean-roadmap`](https://github.com/rh-lean-roadmap/rh-lean-roadmap)
+Repositories: [`anthropics/fermats-last-theorem`](https://github.com/anthropics/fermats-last-theorem), [`anthropics/formal-math`](https://github.com/anthropics/formal-math), [`anthropics/crypto-notes`](https://github.com/anthropics/crypto-notes), [`lsernau/grh-lean`](https://github.com/lsernau/grh-lean), [`rh-lean-roadmap/rh-lean-roadmap`](https://github.com/rh-lean-roadmap/rh-lean-roadmap)
 
 Key figure: [Levent Alpöge](https://en.wikipedia.org/wiki/Levent_Alp%C3%B6ge) (Anthropic since 2024), credited with GRH, Jacobian, Hadamard, Hopf, Carathéodory, and Navier-Stokes (with Tristan Buckmaster).
 
-## Google DeepMind
+## Google
 
-A neuro-symbolic approach (RL + Lean; LLM + symbolic engine), spanning both formalization infrastructure and open-problem work.
+Google DeepMind and Google Research. A neuro-symbolic approach (RL + Lean; LLM + symbolic engine), spanning both formalization infrastructure and open-problem work.
 
-<!-- begin:Google DeepMind -->
+<!-- begin:Google -->
 | Result | Date | People / System | Verification | References |
 |---|---|---|---|---|
+| Symmetric q-stability conjecture for Boolean functions | 2026-12-07 | Adel Javanmard, Vahab Mirrokni, David P. Woodruff / Gemini 4, Google Antigravity | Verified | [arXiv:2612.11578](https://arxiv.org/abs/2612.11578) ([DOI](https://doi.org/10.48550/arXiv.2612.11578)), [Lean proof](https://github.com/google-research/symmetric-q-stability-lean) |
 | Formal Papers and PaperLib (tens of thousands of Lean formalizations) | 2026-12-05 | Gemini | Conditional | [repository](https://github.com/google-deepmind/formal-papers), [website](https://google-deepmind.github.io/formal-papers/) |
+| Average 5-torsion and second moment of 3-torsion in class groups of quadratic fields | 2026-12-02 | Carlo Pagano / Cogentic, Aletheia 2, Gemini 4 | Partial | [5-torsion paper](https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/average_5_torsion.pdf), [3-torsion paper](https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/second_moment_3_torsion.pdf), [Lean proof](https://github.com/google-deepmind/superhuman/tree/main/cohen_lenstra) |
+| Six Cogentic papers: integer factoring, discrete logarithms, log-rank, and others | 2026-11-25 | Cogentic, Gemini 4 | None | [papers](https://github.com/google-research/google-research/tree/master/cogentic_research_papers), [system paper, arXiv:2609.40324](https://arxiv.org/abs/2609.40324) ([DOI](https://doi.org/10.48550/arXiv.2609.40324)) |
+| Erdős-Hajnal conjecture for paths and related graphs | 2026-10-18 | Cogentic, Gemini 4 | Verified | [paper](https://github.com/google-deepmind/superhuman/blob/main/FutureMath/Erdos-Hajnal/Erdos_Hajnal.pdf), [Lean proof](https://github.com/google-deepmind/superhuman/tree/main/FutureMath/Erdos-Hajnal), [earlier proof for paths by Nguyen, arXiv:2610.24887](https://arxiv.org/abs/2610.24887) ([DOI](https://doi.org/10.48550/arXiv.2610.24887)) |
+| Courtade-Kumar conjecture on the most informative Boolean function | 2026-09-21 | Zijie Chen et al. / Gemini, Stellar Colosseum | Verified | [arXiv:2609.24931](https://arxiv.org/abs/2609.24931) ([DOI](https://doi.org/10.48550/arXiv.2609.24931)), [Lean proof](https://github.com/dpwoodru/general-courtade-kumar-lean), [independent proof, arXiv:2609.24184](https://arxiv.org/abs/2609.24184) ([DOI](https://doi.org/10.48550/arXiv.2609.24184)) |
+| Matrix multiplication exponent below 2.371177 | 2026-08-17 | Emilien Dupont et al. / AlphaEvolve | None | [arXiv:2608.16884](https://arxiv.org/abs/2608.16884) ([DOI](https://doi.org/10.48550/arXiv.2608.16884)) |
 | 9 of 353 Erdős problems, 44 of 492 OEIS conjectures | 2026-05-21 | AlphaProof Nexus | Verified | [arXiv:2605.22763](https://arxiv.org/abs/2605.22763) ([DOI](https://doi.org/10.48550/arXiv.2605.22763)) |
 | Aletheia agent and Gemini Deep Think research papers | 2026-02-10 | Aletheia, Gemini Deep Think | None | [agent paper, arXiv:2602.10177](https://arxiv.org/abs/2602.10177) ([DOI](https://doi.org/10.48550/arXiv.2602.10177)), [case studies, arXiv:2602.03837](https://arxiv.org/abs/2602.03837) ([DOI](https://doi.org/10.48550/arXiv.2602.03837)), [eigenweights, arXiv:2601.23245](https://arxiv.org/abs/2601.23245) ([DOI](https://doi.org/10.48550/arXiv.2601.23245)), [independence polynomials, arXiv:2602.02450](https://arxiv.org/abs/2602.02450) ([DOI](https://doi.org/10.48550/arXiv.2602.02450)) |
 | Erdős problems survey (700 surveyed; 2 autonomous resolutions, 2 partial solutions, 9 literature-based results) | 2026-01-29 | Aletheia, Gemini Deep Think | Partial | [arXiv:2601.22401v3](https://arxiv.org/abs/2601.22401v3) ([DOI](https://doi.org/10.48550/arXiv.2601.22401)) |
@@ -173,11 +194,13 @@ A neuro-symbolic approach (RL + Lean; LLM + symbolic engine), spanning both form
 | IMO geometry (25/30) | 2024-01-17 | AlphaGeometry | None | [Nature](https://www.nature.com/articles/s41586-023-06747-5) ([DOI](https://doi.org/10.1038/s41586-023-06747-5)) |
 | Cap set + bin packing | 2023-12-14 | FunSearch | None | [Nature](https://www.nature.com/articles/s41586-023-06924-6) ([DOI](https://doi.org/10.1038/s41586-023-06924-6)) |
 | Matrix multiplication algorithms | 2022-10-05 | AlphaTensor | None | [Nature](https://www.nature.com/articles/s41586-022-05172-4) ([DOI](https://doi.org/10.1038/s41586-022-05172-4)) |
-<!-- end:Google DeepMind -->
+<!-- end:Google -->
 
-Repositories: [`google-deepmind/alphatensor`](https://github.com/google-deepmind/alphatensor), [`google-deepmind/funsearch`](https://github.com/google-deepmind/funsearch), [`google-deepmind/alphageometry`](https://github.com/google-deepmind/alphageometry), [`google-deepmind/alphaevolve`](https://github.com/google-deepmind/alphaevolve), [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers)
+Repositories: [`google-deepmind/alphatensor`](https://github.com/google-deepmind/alphatensor), [`google-deepmind/funsearch`](https://github.com/google-deepmind/funsearch), [`google-deepmind/alphageometry`](https://github.com/google-deepmind/alphageometry), [`google-deepmind/alphaevolve`](https://github.com/google-deepmind/alphaevolve), [`google-deepmind/formal-papers`](https://github.com/google-deepmind/formal-papers), [`google-deepmind/superhuman`](https://github.com/google-deepmind/superhuman), [`google-research/symmetric-q-stability-lean`](https://github.com/google-research/symmetric-q-stability-lean)
 
 ## Axiom Math
+
+The table is a selection. A search for AxiomProver on [arXiv](https://arxiv.org/search/?query=AxiomProver&searchtype=all) returned 38 papers on January 1, 2027.
 
 <!-- begin:Axiom Math -->
 | Result | Date | People / System | Verification | References |
@@ -216,8 +239,10 @@ Results from additional organizations, and collaborations spanning multiple comp
 | Result | Date | Organization / People / System | Verification | References |
 |---|---|---|---|---|
 | Resolution of singularities in positive and mixed characteristic | 2026-12-06 | Anonymous (hosted at IAS) / AI use unconfirmed | Verified | [project page with Lean proof](https://www.math.ias.edu/~bhatt/resolutions/index.html), [related work, arXiv:2612.13506](https://arxiv.org/abs/2612.13506) ([DOI](https://doi.org/10.48550/arXiv.2612.13506)) |
+| Aaronson-Ambainis conjecture | 2026-11-06 | Physical Superintelligence, Anthropic / David Turturean / non-public Claude model | Verified | [arXiv:2611.09773](https://arxiv.org/abs/2611.09773) ([DOI](https://doi.org/10.48550/arXiv.2611.09773)), [Lean proof](https://github.com/physical-superintelligence/aaronson-ambainis), [exposition, arXiv:2611.11626](https://arxiv.org/abs/2611.11626) ([DOI](https://doi.org/10.48550/arXiv.2611.11626)), [second proof by Claude](https://github.com/anthropics/crypto-notes/blob/main/notes/000140-aaronson-ambainis-proof/aaronson-ambainis-proof.pdf) |
 | Ghys conjecture for codimension-one holomorphic Anosov diffeomorphisms | 2026-09-29 | Shanghai AI Laboratory, Peking University / Jiesong Zhang / Intern-S2, SHEAF | Conditional | [arXiv:2609.37695](https://arxiv.org/abs/2609.37695) ([DOI](https://doi.org/10.48550/arXiv.2609.37695)), [Lean proof](https://github.com/frenzymath/HolomorphicAnosov) |
 | Kourovka Notebook open problems in group theory | 2026-09-07 | Nilradical / autonomous agent | Partial | [Lean proofs](https://github.com/alunik/kourovka-lean) |
+| Eight problems from the Kourovka Notebook | 2026-07-20 | Harmonic / Wouter van Doorn et al. / Aristotle | Verified | [arXiv:2607.17477](https://arxiv.org/abs/2607.17477) ([DOI](https://doi.org/10.48550/arXiv.2607.17477)), [Lean proof](https://github.com/pitmonticone/Kourovka) |
 | Tau Ceti (AI-written Lean 4 library) | 2026-06-01 | Tau Ceti / AI agents | Verified | [repository](https://github.com/TauCetiProject/TauCeti) |
 | Weakly quasi-complete rings need not be quasi-complete (Anderson 2014) | 2026-04-04 | Peking University, IQuest Research / Rethlas, Archon | Verified | [arXiv:2604.03789](https://arxiv.org/abs/2604.03789) ([DOI](https://doi.org/10.48550/arXiv.2604.03789)), [Lean proof](https://github.com/frenzymath/Anderson-Conjecture) |
 | Sphere packing in dimensions 8 and 24, formalized | 2026-03-02 | Math, Inc. / Sidharth Hariharan et al. / Gauss | Verified | [Lean proof](https://github.com/math-inc/Sphere-Packing-Lean), [announcement](https://math.inc/sphere-packing) |
@@ -232,20 +257,20 @@ Repositories: [`deepseek-ai/DeepSeek-Prover-V1.5`](https://github.com/deepseek-a
 
 ## Excluded
 
-- SpaceX / xAI / Grok (SpaceX Super Intelligence): no qualifying public result was found as of December 31, 2026, meaning an open-problem resolution or a significant Lean, Coq, or Isabelle formalization. Corrections with a primary source are welcome. Excluded per [`METHODOLOGY.md`](METHODOLOGY.md).
+- SpaceX / xAI / Grok (SpaceX Super Intelligence): no qualifying public result was found as of January 1, 2027, meaning an open-problem resolution or a significant Lean, Coq, or Isabelle formalization. Corrections with a primary source are welcome. Excluded per [`METHODOLOGY.md`](METHODOLOGY.md).
 
 ## Not Listed Yet
 
-- Langlands reciprocity for GL(n) over number fields: an anonymous Lean repository, [`constantterm/gln`](https://github.com/constantterm/gln), has been public since December 2026. It has no paper and does not mention AI. [Independent checks](https://math.mit.edu/~drew/gln/) by Andrew Sutherland (MIT) passed 6 of 8 as of December 30, 2026. The other two gave no verdict because the export is too large for that checker, and nothing was rejected. Not listed until its AI origin is documented.
+- Langlands reciprocity for GL(n) over number fields: an anonymous Lean repository, [`constantterm/gln`](https://github.com/constantterm/gln), has been public since December 2026. It has no paper and does not mention AI. [Independent checks](https://math.mit.edu/~drew/gln/) by Andrew Sutherland (MIT) passed 6 of 8 as of January 1, 2027. The other two gave no verdict because the export is too large for that checker, and nothing was rejected. OpenAI released its own proofs of overlapping results on December 31, which are listed above. This repository is not listed until its AI origin is documented.
 
 ## Comparison
 
-| Dimension | OpenAI | Anthropic | Google DeepMind | Axiom Math | Meta |
+| Dimension | OpenAI | Anthropic | Google | Axiom Math | Meta |
 |---|---|---|---|---|---|
 | Style | LLM depth + scale | LLM depth, verified | Neuro-symbolic breadth | Formalization at scale | Human-AI collaboration |
-| Headline | ERH, abc, BSD, smooth 4D Poincaré (disproved) | RH and GRH, abc, FLT | AlphaProof Nexus, Erdős | CFSG | Muse Spark papers |
+| Headline | GRH for GL(n), Langlands for GL(n), abc, BSD, smooth 4D Poincaré (disproved) | RH and GRH, abc, FLT | AlphaProof Nexus, Cohen-Lenstra, Cogentic papers | CFSG | Muse Spark papers |
 | Millennium Prize | Navier-Stokes, RH, BSD (proposed); Yang-Mills (partial) | RH, Navier-Stokes (proposed); Yang-Mills (partial) | - | - | - |
-| Lean formalized | ~42% of results | FLT, GRH, abc, ETH | AlphaProof, Nexus, Formal Papers | CFSG | AutoformBot, Atlas |
+| Lean formalized | ~42% of results | FLT, GRH, abc, ETH | AlphaProof, Nexus, Formal Papers, q-stability | CFSG | AutoformBot, Atlas |
 
 Note: Millennium Prize entries reflect proposed solutions, not official Clay Mathematics Institute recognition. See [`CORRECTIONS.md`](CORRECTIONS.md).
 
