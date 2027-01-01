@@ -1,5 +1,313 @@
 [
   {
+    "id": "navier-stokes-unforced",
+    "title": "Stable blow-up for unforced 3D Navier-Stokes (Clay alternatives A and B disproved)",
+    "category": "DISCOVERY",
+    "field": "Partial differential equations",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/388.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/388.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 388. Five papers. Smooth unforced data on R^3 and on the torus lose smoothness for every positive viscosity, and blow-up on R^3 persists under small changes of the data. Alpöge and Buckmaster posted an unforced blow-up on November 20. No independent recheck was public on January 1, 2027."
+  },
+  {
+    "id": "grand-riemann-hypothesis",
+    "title": "Grand Riemann Hypothesis and generalized Ramanujan conjecture for GL(n)",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/389.md",
+      "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+      "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/389.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "recheck by Sutherland",
+        "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+        "type": "TECHNICAL_REPORT",
+        "role": "INDEPENDENT_VERIFICATION"
+      },
+      {
+        "label": "reading guide",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+        "type": "TECHNICAL_REPORT",
+        "role": "SUPPORTING_EVIDENCE"
+      }
+    ],
+    "notes": "Family 389. Unitary cuspidal representations over number fields, for standard and Rankin-Selberg L-functions. All of Sutherland's checks passed on January 1, 2027. OpenAI says parts of the series were proved elsewhere and claims no priority for those."
+  },
+  {
+    "id": "langlands-gln",
+    "title": "Langlands reciprocity and functoriality for GL(n) over number fields",
+    "category": "DISCOVERY",
+    "field": "Number theory",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "INDEPENDENTLY_RECHECKED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/389.md",
+      "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+      "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/389.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "recheck by Sutherland",
+        "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+        "type": "TECHNICAL_REPORT",
+        "role": "INDEPENDENT_VERIFICATION"
+      },
+      {
+        "label": "reading guide",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+        "type": "TECHNICAL_REPORT",
+        "role": "SUPPORTING_EVIDENCE"
+      }
+    ],
+    "notes": "Family 389. Lean covers Galois reciprocity, functorial transfer for products of GL(n), strong Artin, and the Hasse-Weil continuation. An anonymous repository, constantterm/gln, contains separate Lean proofs of overlapping results."
+  },
+  {
+    "id": "bloch-kato",
+    "title": "Bloch-Kato conjecture on orders of vanishing",
+    "category": "DISCOVERY",
+    "field": "Arithmetic geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "PARTIAL",
+    "verification_scope": "PARTIAL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/389.md",
+      "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+      "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/389.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "recheck by Sutherland",
+        "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+        "type": "TECHNICAL_REPORT",
+        "role": "INDEPENDENT_VERIFICATION"
+      },
+      {
+        "label": "reading guide",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+        "type": "TECHNICAL_REPORT",
+        "role": "SUPPORTING_EVIDENCE"
+      }
+    ],
+    "notes": "Family 389. The paper treats all geometric Galois representations over number fields; Lean covers weight -1, and Sutherland rechecked that statement."
+  },
+  {
+    "id": "cosmic-censorship",
+    "title": "Weak and strong cosmic censorship fail in vacuum",
+    "category": "DISCOVERY",
+    "field": "Mathematical physics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/390.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/390.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 390. Six papers. Both conjectures fail on the same open set of smooth, asymptotically flat vacuum data in four spacetime dimensions."
+  },
+  {
+    "id": "newtonian-explosions",
+    "title": "Newtonian n-body problem: Simon's conjecture on almost-everywhere global motion",
+    "category": "DISCOVERY",
+    "field": "Dynamics",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/391.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/391.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 391. Five papers. Almost every motion of two to five bodies is global; from six bodies on, escape to infinity in finite time has positive phase volume."
+  },
+  {
+    "id": "hadwiger-nelson",
+    "title": "The chromatic number of the plane is seven (Hadwiger-Nelson problem)",
+    "category": "DISCOVERY",
+    "field": "Discrete geometry",
+    "organizations": [
+      "OpenAI"
+    ],
+    "systems": [
+      "internal model"
+    ],
+    "contribution": "OPEN_PROBLEM_RESOLUTION",
+    "publication_status": "PREPRINT",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "UNDISCLOSED",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+      "https://github.com/openai/math/blob/main/lean/docs/158.md"
+    ],
+    "references": [
+      {
+        "label": "paper",
+        "url": "https://github.com/openai/math/blob/main/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+        "type": "PREPRINT",
+        "role": "PRIMARY_RESEARCH"
+      },
+      {
+        "label": "Lean scope",
+        "url": "https://github.com/openai/math/blob/main/lean/docs/158.md",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      }
+    ],
+    "notes": "Family 158. The paper is dated December 9 and was added in the December 31 release. A proof that five colors are not enough was released on October 6."
+  },
+  {
     "id": "bsd-number-fields",
     "title": "Birch and Swinnerton-Dyer conjecture for abelian varieties over number fields",
     "category": "DISCOVERY",
@@ -418,7 +726,7 @@
         "role": "INDEPENDENT_VERIFICATION"
       }
     ],
-    "notes": "Family 384; implies RH over the rationals."
+    "notes": "Family 384; implies RH over the rationals. The December 31 release extends this to standard L-functions of GL(n)."
   },
   {
     "id": "abc-conjecture",
@@ -1969,7 +2277,7 @@
         "role": "PRIMARY_RESEARCH"
       }
     ],
-    "notes": "Finite-time breakdown on R^3 and on the torus for every positive viscosity; a second paper gives unforced 3D Euler blow-up. OpenAI recognizes the priority of Alpöge and Buckmaster for forced Euler."
+    "notes": "Finite-time breakdown on R^3 and on the torus for every positive viscosity; a second paper gives unforced 3D Euler blow-up. OpenAI recognizes the priority of Alpöge and Buckmaster for forced Euler. The unforced Navier-Stokes case followed on December 31."
   },
   {
     "id": "alpoge-buckmaster-navier-stokes",
