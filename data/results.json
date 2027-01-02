@@ -1,5 +1,68 @@
 [
   {
+    "id": "graph-tangle-decider",
+    "title": "A graph tangle with no vertex-set decider",
+    "category": "DISCOVERY",
+    "field": "Graph theory",
+    "organizations": [
+      "WestlakeNLP"
+    ],
+    "systems": [
+      "GPT-6.3 Astra",
+      "TheoremOS"
+    ],
+    "contribution": "COUNTEREXAMPLE",
+    "publication_status": "ANNOUNCED",
+    "formal_verification": "FORMALLY_VERIFIED",
+    "verification_scope": "FULL",
+    "proof_assistant": "Lean",
+    "autonomy": "AI_LED",
+    "autonomy_basis": "The project reports that GPT-6.3 Astra generated the Lean proof in TheoremOS. The team restored the benchmark import and ran the checks locally.",
+    "publication_date": "2026-12-31",
+    "sources": [
+      "https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/Submission/P066_DISPROVE.lean",
+      "https://github.com/HuggingMath/theorem-os-harness/discussions/178",
+      "https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/P066-verification.json",
+      "https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/P066-note.pdf",
+      "https://arxiv.org/abs/1110.6207"
+    ],
+    "references": [
+      {
+        "label": "Lean proof",
+        "url": "https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/Submission/P066_DISPROVE.lean",
+        "type": "REPOSITORY",
+        "role": "FORMAL_PROOF"
+      },
+      {
+        "label": "announcement",
+        "url": "https://github.com/HuggingMath/theorem-os-harness/discussions/178",
+        "type": "ANNOUNCEMENT",
+        "role": "ORIGINAL_ANNOUNCEMENT"
+      },
+      {
+        "label": "local checks",
+        "url": "https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/P066-verification.json",
+        "type": "REPOSITORY",
+        "role": "SUPPORTING_EVIDENCE"
+      },
+      {
+        "label": "proof guide",
+        "url": "https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/P066-note.pdf",
+        "type": "TECHNICAL_REPORT",
+        "role": "SUPPORTING_EVIDENCE"
+      },
+      {
+        "label": "original question, Section 7",
+        "url": "https://arxiv.org/abs/1110.6207",
+        "type": "JOURNAL_ARTICLE",
+        "role": "RELATED_WORK",
+        "doi": "10.1007/s00493-017-3595-y",
+        "title": "Profiles of Separations: in Graphs, Matroids, and Beyond"
+      }
+    ],
+    "notes": "Diestel, Hundertmark and Lemanczyk asked whether a fixed vertex set can induce every choice of a graph tangle by strict majority. The Lean proof of LPBench P066 gives a finite graph and a tangle for which every vertex set fails on some separation. The project reports local QEDRank proof and comparator checks. LPBench still listed P066 as open on January 2, 2027."
+  },
+  {
     "id": "navier-stokes-unforced",
     "title": "Stable blow-up for unforced 3D Navier-Stokes (Clay alternatives A and B disproved)",
     "category": "DISCOVERY",

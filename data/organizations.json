@@ -117,5 +117,12 @@
     "type": "lab",
     "website": "https://github.com/physical-superintelligence",
     "note": "Aaronson-Ambainis conjecture"
+  },
+  {
+    "id": "westlakenlp",
+    "name": "WestlakeNLP",
+    "type": "lab",
+    "website": "https://github.com/HuggingMath",
+    "note": "Westlake University, TheoremOS"
   }
 ]
