@@ -12,7 +12,7 @@ See [`METHODOLOGY.md`](METHODOLOGY.md) for how results are classified and [`CORR
 
 Live searchable index: https://alvarlaigna.github.io/awesome-ai-math/
 
-The complete, machine-readable dataset (<!-- begin:count -->147<!-- end:count --> records) lives in [`data/results.json`](data/results.json). The tables below are generated from it. A record is not always one distinct discovery: some cover several papers, and some problems were solved independently by more than one group.
+The complete, machine-readable dataset (<!-- begin:count -->148<!-- end:count --> records) lives in [`data/results.json`](data/results.json). The tables below are generated from it. A record is not always one distinct discovery: some cover several papers, and some problems were solved independently by more than one group.
 
 The Verification column describes what a proof assistant has checked, not whether the mathematics has been reviewed by experts:
 
@@ -238,6 +238,7 @@ Results from additional organizations, and collaborations spanning multiple comp
 <!-- begin:other -->
 | Result | Date | Organization / People / System | Verification | References |
 |---|---|---|---|---|
+| A graph tangle with no vertex-set decider | 2026-12-31 | WestlakeNLP / GPT-6.3 Astra, TheoremOS | Verified | [Lean proof](https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/Submission/P066_DISPROVE.lean), [announcement](https://github.com/HuggingMath/theorem-os-harness/discussions/178), [local checks](https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/P066-verification.json), [proof guide](https://github.com/HuggingMath/TheoremOS/blob/b98fcaa0a6443cb14f39e2231000e44550f72a5b/proof-kits/p066/P066-note.pdf), [original question, Section 7](https://arxiv.org/abs/1110.6207) ([DOI](https://doi.org/10.1007/s00493-017-3595-y)) |
 | Resolution of singularities in positive and mixed characteristic | 2026-12-06 | Anonymous (hosted at IAS) / AI use unconfirmed | Verified | [project page with Lean proof](https://www.math.ias.edu/~bhatt/resolutions/index.html), [related work, arXiv:2612.13506](https://arxiv.org/abs/2612.13506) ([DOI](https://doi.org/10.48550/arXiv.2612.13506)) |
 | Aaronson-Ambainis conjecture | 2026-11-06 | Physical Superintelligence, Anthropic / David Turturean / non-public Claude model | Verified | [arXiv:2611.09773](https://arxiv.org/abs/2611.09773) ([DOI](https://doi.org/10.48550/arXiv.2611.09773)), [Lean proof](https://github.com/physical-superintelligence/aaronson-ambainis), [exposition, arXiv:2611.11626](https://arxiv.org/abs/2611.11626) ([DOI](https://doi.org/10.48550/arXiv.2611.11626)), [second proof by Claude](https://github.com/anthropics/crypto-notes/blob/main/notes/000140-aaronson-ambainis-proof/aaronson-ambainis-proof.pdf) |
 | Ghys conjecture for codimension-one holomorphic Anosov diffeomorphisms | 2026-09-29 | Shanghai AI Laboratory, Peking University / Jiesong Zhang / Intern-S2, SHEAF | Conditional | [arXiv:2609.37695](https://arxiv.org/abs/2609.37695) ([DOI](https://doi.org/10.48550/arXiv.2609.37695)), [Lean proof](https://github.com/frenzymath/HolomorphicAnosov) |
